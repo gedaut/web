@@ -1,3 +1,5 @@
+# WARNING: old version (please see czech version)
+
 # Basic Provisions
 
 ## Name of the Sport
