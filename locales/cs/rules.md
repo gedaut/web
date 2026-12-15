@@ -117,7 +117,7 @@ Zahájení *hry* odhozem míče.
 * **Dotknutí imunity:** Porušení podmínky svého stavu imunita.
 * **Zakázané odmražení:** Porušení podmínky svého stavu zmražení.
 * **Pohyb s míčem:** *Hráč* plave, chodí nebo běhá s míčem v horní končetině (od ramene dolů).
-* **Zdržování *hry*:** *Hráč* se dlouho potápí nebo drží míč (hranice je přibližně 5 sekund).
+* **Zdržování *hry*:** *Hráč* se dlouho potápí nebo drží míč (hranice je přibližně 5 sekund), nebo tým dlouho nepřipustí dotek míče jiným týmem (hranice je přibližně 50 sekund).
 * **Nedovolený kontakt:** *Hráč* drží, strká, přitlačuje nebo jinak aktivně omezuje soupeře v pohybu. Faulovaný *tým* je omezen tímto faulem.
 * **Stříkání vody:** *Hráč* úmyslně stříká vodu do očí soupeře. Faulovaný *tým* je omezen tímto faulem.
 
