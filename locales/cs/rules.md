@@ -80,7 +80,7 @@ Základní hrací jednotka, během níž se vyhodnocují *herní* stavy, akce, i
 ## Rozehrávka
 Zahájení *hry* odhozem míče.
 
-* **Podmínka:** Rozehrávající *hráč* musí odhodit míč s trajektorií přibližně na průlet středem bazénu.
+* **Podmínka:** Rozehrávající *hráč* umožní ostatním *hráčům* zaujmout postavení a následně odhodí míč s trajektorií přibližně na průlet středem bazénu.
 * **Následek:** Všechny *týmy* získávají při odhozu stav imunita a *tým* rozehrávajícího *hráče* získává ihned po odhozu stav zmražení, není-li stanoveno jinak.
 
 ## Poslední dotek
