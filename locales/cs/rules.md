@@ -10,24 +10,27 @@ Cílem je zůstat jako poslední *tým* v *kole*.
 
 # Herní vybavení
 
-## Bazén
-Bazén musí být kruhovitého tvaru o průměru přibližně 3 m až 9 m.
+## Hřiště
+Hřiště tvoří jedna z těchto možností:
 
-Bazén nesmí obsahovat nebezpečné a ostré části.
+* Bazén kruhového půdorysu o průměru přibližně 3 m až 9 m.
+* Kruhová plocha o průměru přibližně 10 m až 50 m, ohraničená čárou.
+
+Hřiště nesmí obsahovat nebezpečné a ostré části.
 
 ## Míč
 Míč musí být koulovitého tvaru o průměru přibližně 15 cm až 30 cm.
 
-Míč musí být z voděodolného materiálu a naplněn vzduchem na přiměřenou hodnotu. Míč nesmí zranit ani při prudkých střelách.
+Míč musí být vyroben z vhodného materiálu a naplněn vzduchem na přiměřený tlak. Nesmí způsobit zranění ani při prudkých střelách.
 
 ## Výstroj hráčů
 
 ### Povinná výstroj
-* Spodní díl plavek.
+* Spodní díl oblečení.
 
 ### Zakázaná výstroj
 * Šperky, hodinky, fitness náramky a jiné pevné či ostré předměty.
-* Jakékoli předměty, které by mohly mechanicky poškodit míč nebo stěny bazénu.
+* Jakékoli předměty, které by mohly mechanicky poškodit míč nebo hřiště.
 * Jakákoli výstroj, která má za cíl ovlivňovat trajektorii míče ve prospěch daného *hráče*.
 
 ---
@@ -58,8 +61,14 @@ Soubor her (s přestávkami).
 Základní hrací jednotka, během níž se vyhodnocují *herní* stavy, akce, interakce a fauly.
 
 * **Začátek:** Zahájení vhazováním, které v předchozí *hře* téhož *kola* provádí první vyřazený hráč nebo duch, který provedl záchranu. Není-li stanoveno jinak.
-* **Vhazování:** Osoba vhazuje míč zvenčí bazénu tak, aby se dotkl vodní hladiny, tímto dotekem začne *hra*.
+* **Vhazování:** Osoba vhazuje míč zvenčí hřiště tak, aby se dotkl spodní hranice *prostoru*, tímto dotekem začne *hra*.
 * **Konec:** Vyřazení *hráče* z kola nebo technické přerušení. *Hráči* ztratí své stavy. Vyřazení *hráči* se stávají *duchy*.
+
+## *Prostor*
+Objem ohraničený spodní a boční hranicí včetně nich.
+
+* **Spodní hranice:** Hladina vody nebo zem.
+* **Boční hranice:** Stěna nebo hraniční čára včetně prostoru nad ní.
 
 ---
 
@@ -67,11 +76,11 @@ Základní hrací jednotka, během níž se vyhodnocují *herní* stavy, akce, i
 
 ## Imunita
 * **Podmínka:** Pokud je *hráč* (nebo jeho *tým*) imunní, nesmí být určeným pravidlem posledního doteku, následkem je konec *hry*.
-* **Zánik:** Míč se dotkne vodní hladiny.
+* **Zánik:** Míč se dotkne spodní hranice *prostoru*.
 
 ## Zmražení
 * **Podmínka:** Pokud je *hráč* (nebo jeho *tým*) zmražený, nesmí se dotknout míče horní končetinou (od ramene dolů).
-* **Zánik:** Míč se dotkne stěny bazénu nebo jiného *hráče*.
+* **Zánik:** Míč se dotkne boční hranice *prostoru* nebo jiného *hráče*.
 
 ---
 
@@ -80,15 +89,15 @@ Základní hrací jednotka, během níž se vyhodnocují *herní* stavy, akce, i
 ## Rozehrávka
 Zahájení *hry* odhozem míče.
 
-* **Podmínka:** Rozehrávající *hráč* umožní ostatním *hráčům* zaujmout postavení a následně odhodí míč s trajektorií přibližně na průlet středem bazénu.
+* **Podmínka:** Rozehrávající *hráč* umožní ostatním *hráčům* zaujmout postavení a následně odhodí míč s trajektorií přibližně přes svislou osu procházející středem spodní hranice *prostoru*.
 * **Následek:** Všechny *týmy* získávají při odhozu stav imunita a *tým* rozehrávajícího *hráče* získává ihned po odhozu stav zmražení, není-li stanoveno jinak.
 
 ## Poslední dotek
-* **Podmínka:** Určí se *hráč*, který se míče dotkl jako poslední před jiným dotekem kromě *ducha* mimo bazén.
+* **Podmínka:** Určí se *hráč*, který se míče dotkl jako poslední před následujícím dotekem míče s jiným objektem mimo *prostor*. Nepočítá se dotek s *duchem*, *hráčem*, plynem, kapalinou nebo hranicí *prostoru*.
 * **Následek:** Tento *hráč* je vyřazen z *kola*, není-li stanoveno jinak. V případě sporného doteku se může *hra* opakovat.
 
 ## Záchrana
-* **Podmínka:** *Duch* chytí míč kompletně mimo vzdušný prostor bazénu.
+* **Podmínka:** *Duch* chytí míč kompletně mimo *prostor*.
 * **Následek:** *Hra* končí.
 
 ---
@@ -97,11 +106,11 @@ Zahájení *hry* odhozem míče.
 * **Podmínka:** *Hráč* A a *Hráč* B musí být z jiného *týmu*.
 
 ## Vybití
-* **Podmínka:** Míč se dotkne *hráče* A, následně *hráče* B s výjimkou rukou (od zápěstí dolů) a poté vodní hladiny bez žádného mezidoteku.
+* **Podmínka:** Míč se dotkne *hráče* A, následně *hráče* B s výjimkou rukou (od zápěstí dolů) a poté spodní hranice *prostoru* bez mezidoteku s jiným objektem. Za mezidotyk se nepovažuje kontakt míče s plynem, kapalinou ani hranicí *prostoru*.
 * **Následek:** *Hráč* B získává stav zmražení.
 
 ## Stínění
-* **Podmínka:** Míč se dotýká *Hráče* A a současně se *hráč* B s výjimkou rukou (od zápěstí dolů) dotýká *hráče* A. Oba doteky musí probíhat nad vodní hladinou.
+* **Podmínka:** Míč se dotýká *Hráče* A a současně se *hráč* B s výjimkou rukou (od zápěstí dolů) dotýká *hráče* A. Oba doteky musí probíhat v *prostoru*.
 * **Následek:** *Hráč* B získává stav imunita.
 
 ---
@@ -117,13 +126,13 @@ Zahájení *hry* odhozem míče.
 * **Dotknutí imunity:** Porušení podmínky svého stavu imunita.
 * **Zakázané odmražení:** Porušení podmínky svého stavu zmražení.
 * **Pohyb s míčem:** *Hráč* plave, chodí nebo běhá s míčem v horní končetině (od ramene dolů).
-* **Zdržování *hry*:** *Hráč* se dlouho potápí nebo drží míč (hranice je přibližně 5 sekund), nebo tým dlouho nepřipustí dotek míče jiným týmem (hranice je přibližně 50 sekund).
+* **Zdržování *hry*:** *Hráč* je dlouho celým tělem mimo *prostor* nebo drží míč (hranice je přibližně 5 sekund), nebo tým dlouho nepřipustí dotek míče jiným týmem (hranice je přibližně 50 sekund).
 * **Nedovolený kontakt:** *Hráč* drží, strká, přitlačuje nebo jinak aktivně omezuje soupeře v pohybu. Faulovaný *tým* je omezen tímto faulem.
-* **Stříkání vody:** *Hráč* úmyslně stříká vodu do očí soupeře. Faulovaný *tým* je omezen tímto faulem.
+* **Zasažení očí:** *Hráč* úmyslně použije jakoukoli látku tak, aby se dostala do očí soupeře. Faulovaný *tým* je omezen tímto faulem.
 
 ## Tresty
 * **Okamžitý důsledek:** Každý faulovaný *tým* získává stav imunita.
-* **Konec *hry*:** *Hra* končí dotykem míče s vodní hladinou. Pokud všechny faulovaný *týmy* zároveň faulovaly, *hra* pokračuje beze změny.
+* **Konec *hry*:** *Hra* končí dotykem míče se spodní hranicí *prostoru*. Pokud všechny faulované *týmy* zároveň faulovaly, *hra* pokračuje beze změny.
 * **Následek:** Při rozehrávce následující *hry* téhož *kola* získávají faulované *týmy* při odhozu stav imunita a všechny faulující *týmy* získávají ihned po odhozu stav zmražení. První nevyřazený faulující *hráč* se stává rozehrávajícím.
 * **Vyšší:** Úmyslný faul znamená vyřazení faulujícího *hráče* z daného *kola*.
 
