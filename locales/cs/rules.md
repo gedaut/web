@@ -97,7 +97,7 @@ Zahájení *hry* odhozem míče.
 * **Následek:** Tento *hráč* je vyřazen z *kola*, není-li stanoveno jinak. V případě sporného doteku se může *hra* opakovat.
 
 ## Záchrana
-* **Podmínka:** *Duch* chytí míč kompletně mimo *prostor*.
+* **Podmínka:** *Duch* zpracuje míč.
 * **Následek:** *Hra* končí.
 
 ---
