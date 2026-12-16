@@ -1,10 +1,15 @@
 [package]
 name = "web"
 version = "0.1.0"
-edition = "2021"
+edition = "2024"
 
 [lib]
 crate-type = ["cdylib", "rlib"]
+
+[[bin]]
+name = "web"
+path = "src/main.rs"
+required-features = ["ssr"]
 
 [dependencies]
 leptos = { version = "0.8.0" }
@@ -38,6 +43,13 @@ ssr = [
     "leptos_router/ssr",
     "leptos_i18n/axum",
     "leptos_i18n_build/ssr",
+]
+csr = [
+    "leptos/csr",
+    "dep:console_error_panic_hook",
+    "dep:wasm-bindgen",
+    "leptos_i18n/csr",
+    "leptos_i18n_build/csr",
 ]
 
 # Defines a size-optimized profile for the WASM bundle in release mode
