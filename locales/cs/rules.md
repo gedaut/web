@@ -51,24 +51,24 @@ Fyzická osoba účastnící se v nejširším kontextu soutěže.
 ## *Tým*
 Seskupení jednoho nebo více *účastníků*.
 
-## *Kolo*
-Soubor her (s přestávkami).
+## *Prostor*
+Objem ohraničený spodní a boční hranicí včetně nich.
 
-* **Začátek:** Zahájení první *hry*.
-* **Konec:** Zbývá jeden nebo žádný *tým*.
+* **Spodní hranice:** Hladina vody nebo zem včetně objemu pod ní.
+* **Boční hranice:** Stěna nebo hraniční čára včetně objemu nad a pod ní.
 
 ## *Hra*
 Základní hrací jednotka, během níž se vyhodnocují *herní* stavy, akce, interakce a fauly.
 
 * **Začátek:** Zahájení vhazováním, které v předchozí *hře* téhož *kola* provádí první vyřazený hráč nebo duch, který provedl záchranu. Není-li stanoveno jinak.
-* **Vhazování:** Osoba vhazuje míč zvenčí hřiště tak, aby se dotkl spodní hranice *prostoru*, tímto dotekem začne *hra*.
+* **Vhazování:** Osoba vhazuje míč zvenčí *prostoru* tak, aby se dotkl spodní hranice *prostoru*, tímto dotekem začne *hra*.
 * **Konec:** Vyřazení *hráče* z kola nebo technické přerušení. *Hráči* ztratí své stavy. Vyřazení *hráči* se stávají *duchy*.
 
-## *Prostor*
-Objem ohraničený spodní a boční hranicí včetně nich.
+## *Kolo*
+Soubor her (s přestávkami).
 
-* **Spodní hranice:** Hladina vody nebo zem.
-* **Boční hranice:** Stěna nebo hraniční čára včetně prostoru nad ní.
+* **Začátek:** Zahájení první *hry*.
+* **Konec:** Zbývá jeden nebo žádný *tým*.
 
 ---
 
@@ -93,7 +93,7 @@ Zahájení *hry* odhozem míče.
 * **Následek:** Všechny *týmy* získávají při odhozu stav imunita a *tým* rozehrávajícího *hráče* získává ihned po odhozu stav zmražení, není-li stanoveno jinak.
 
 ## Poslední dotek
-* **Podmínka:** Určí se *hráč*, který se míče dotkl jako poslední před následujícím dotekem míče s jiným objektem mimo *prostor*. Nepočítá se dotek s *duchem*, *hráčem*, plynem, kapalinou nebo hranicí *prostoru*.
+* **Podmínka:** Určí se *hráč*, který se míče dotkl jako poslední před následujícím dotekem míče s jiným objektem mimo *prostor* kromě *ducha*, *hráče*, plynu, kapaliny a *prostoru*.
 * **Následek:** Tento *hráč* je vyřazen z *kola*, není-li stanoveno jinak. V případě sporného doteku se může *hra* opakovat.
 
 ## Záchrana
@@ -106,7 +106,7 @@ Zahájení *hry* odhozem míče.
 * **Podmínka:** *Hráč* A a *Hráč* B musí být z jiného *týmu*.
 
 ## Vybití
-* **Podmínka:** Míč se dotkne *hráče* A, následně *hráče* B s výjimkou rukou (od zápěstí dolů) a poté spodní hranice *prostoru* bez mezidoteku s jiným objektem. Za mezidotyk se nepovažuje kontakt míče s plynem, kapalinou ani hranicí *prostoru*.
+* **Podmínka:** Míč se dotkne *hráče* A, následně *hráče* B s výjimkou rukou (od zápěstí dolů) a poté spodní hranice *prostoru* bez mezidoteku s jiným objektem kromě plynu, kapaliny a *prostoru*.
 * **Následek:** *Hráč* B získává stav zmražení.
 
 ## Stínění
@@ -132,7 +132,7 @@ Zahájení *hry* odhozem míče.
 
 ## Tresty
 * **Okamžitý důsledek:** Každý faulovaný *tým* získává stav imunita.
-* **Konec *hry*:** *Hra* končí dotykem míče se spodní hranicí *prostoru*. Pokud všechny faulované *týmy* zároveň faulovaly, *hra* pokračuje beze změny.
+* **Konec *hry*:** *Hra* končí dotekem míče se spodní hranicí *prostoru*. Pokud všechny faulované *týmy* zároveň faulovaly, *hra* pokračuje beze změny.
 * **Následek:** Při rozehrávce následující *hry* téhož *kola* získávají faulované *týmy* při odhozu stav imunita a všechny faulující *týmy* získávají ihned po odhozu stav zmražení. První nevyřazený faulující *hráč* se stává rozehrávajícím.
 * **Vyšší:** Úmyslný faul znamená vyřazení faulujícího *hráče* z daného *kola*.
 
@@ -144,6 +144,7 @@ Disciplinární fauly se posuzují a trestají bez ohledu na to, zda probíhá *
 ## Druhy
 * **Nebezpečné chování:** *Účastník* úmyslně nebo hrubou nedbalostí ohrožuje zdraví osob nebo poškozuje herní vybavení.
 * **Maření průběhu *hry*:** *Účastník* úmyslně narušuje nebo zdržuje zahájení, průběh nebo ukončení *hry* (např. odmítnutí rozehrávky).
+* **Narušení *prostoru*:** *Účastník* mimo *hráče* zasahuje během *hry* do *prostoru*.
 * **Nesportovní chování:** *Účastník* porušuje fair play, provokuje, uráží ostatní nebo záměrně narušuje sportovní průběh soutěže.
 
 ## Tresty
