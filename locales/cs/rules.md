@@ -52,7 +52,7 @@ Fyzická osoba účastnící se v nejširším kontextu soutěže.
 Seskupení jednoho nebo více *účastníků*.
 
 ## *Prostor*
-Objem ohraničený spodní a boční hranicí včetně nich.
+Objem ohraničený spodní a boční hranicí včetně jejich objemů, jehož vnitřek tyto objemy nezahrnuje.
 
 * **Spodní hranice:** Hladina vody nebo zem včetně objemu pod ní.
 * **Boční hranice:** Stěna nebo hraniční čára včetně objemu nad a pod ní.
@@ -110,7 +110,7 @@ Zahájení *hry* odehráním míče.
 * **Následek:** *Hráč* B získává stav zmražení.
 
 ## Stínění
-* **Podmínka:** Míč se dotýká *Hráče* A a současně se *hráč* B s výjimkou rukou (od zápěstí dolů) dotýká *hráče* A. Oba doteky musí probíhat v *prostoru*.
+* **Podmínka:** Míč se dotýká *Hráče* A a současně se *hráč* B s výjimkou rukou (od zápěstí dolů) dotýká *hráče* A. Oba doteky musí probíhat ve vnitřku *prostoru*.
 * **Následek:** *Hráč* B získává stav imunita.
 
 ---
@@ -126,7 +126,7 @@ Zahájení *hry* odehráním míče.
 * **Dotknutí imunity:** Porušení podmínky svého stavu imunita.
 * **Zakázané odmražení:** Porušení podmínky svého stavu zmražení.
 * **Pohyb s míčem:** *Hráč* plave, chodí nebo běhá s míčem v horní končetině (od ramene dolů).
-* **Zdržování *hry*:** *Hráč* je dlouho celým tělem mimo *prostor* nebo drží míč (hranice je přibližně 5 sekund), nebo *tým* dlouho nepřipustí dotek míče jiným *týmem* (hranice je přibližně 50 sekund).
+* **Zdržování *hry*:** *Hráč* je dlouho celým tělem mimo vnitřek *prostoru* nebo drží míč (hranice je přibližně 5 sekund), nebo *tým* dlouho nepřipustí dotek míče jiným *týmem* (hranice je přibližně 50 sekund).
 * **Nedovolený kontakt:** *Hráč* drží, strká, přitlačuje nebo jinak aktivně omezuje soupeře v pohybu. Faulovaný *tým* je omezen tímto faulem.
 * **Zasažení očí:** *Hráč* úmyslně použije jakoukoli látku tak, aby se dostala do očí soupeře. Faulovaný *tým* je omezen tímto faulem.
 
