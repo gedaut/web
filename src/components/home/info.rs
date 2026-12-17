@@ -1,6 +1,6 @@
+use crate::components::ui::card::Card;
 use crate::i18n::*;
 use leptos::prelude::*;
-use crate::components::ui::card::Card;
 
 #[component]
 pub fn Info() -> impl IntoView {

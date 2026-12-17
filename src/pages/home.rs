@@ -1,6 +1,6 @@
-use leptos::prelude::*;
 use crate::components::home::hero::Hero;
 use crate::components::home::info::Info;
+use leptos::prelude::*;
 
 #[component]
 pub fn Home() -> impl IntoView {

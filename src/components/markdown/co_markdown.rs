@@ -1,5 +1,5 @@
 use leptos::prelude::*;
-use pulldown_cmark::{Parser, Options, html};
+use pulldown_cmark::{Options, Parser, html};
 
 #[component]
 pub fn COMarkdown(#[prop(into)] markdown: &'static str) -> impl IntoView {
