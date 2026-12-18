@@ -1,110 +1,123 @@
-# WARNING: old version (please see czech version)
-
 # Basic Provisions
 
 ## Name of the Sport
 The sport is called Gedaut.
 
 ## Goal of the Game
-The goal is to remain as the last *team* in the *round*.
+The goal is to remain the last *team* in the *round*.
+
+## Scope of the Rules
+These rules define the course of a *round* and its *games*.
+
+They do not cover the organization of competitions, referees, the start of a *round*, technical stoppages, or penalties and other matters beyond the scope of a *round*.
 
 ---
 
 # Game Equipment
 
-## Pool
-The pool must be circular in shape with a diameter of approximately 3 m to 9 m.
+## Playing Field
+The playing field must be one of the following:
 
-The pool must not contain any dangerous or sharp parts.
+* A circular pool, viewed from above, with a diameter of approximately 3 m to 9 m.
+* A circular playing area with a diameter of approximately 10 m to 50 m, bounded by a line.
+
+The playing field must not contain any dangerous or sharp parts.
 
 ## Ball
-The ball must be spherical in shape with a diameter of approximately 15 cm to 30 cm.
+The ball must be spherical, with a diameter of approximately 15 cm to 30 cm.
 
-The ball must be made of waterproof material and inflated with air to an appropriate level. The ball must not cause injury, even during powerful shots.
+The ball must be made of a suitable material and inflated with air to an appropriate pressure. It must not cause injury, even when struck forcefully.
 
 ## Player Equipment
 
 ### Mandatory Equipment
-
-* Swimwear bottoms.
+* Lower-body clothing.
 
 ### Forbidden Equipment
-
 * Jewelry, watches, fitness trackers, and other solid or sharp objects.
-* Any objects that could mechanically damage the ball or the walls of the pool.
-* Any equipment designed to influence the trajectory of the ball in favor of the given *player*.
+* Any objects that could mechanically damage the ball or the playing field.
+* Any equipment designed to influence the trajectory of the ball in favor of a given *player*.
 
 ---
 
 # Definitions
 
 ## *Participant*
-A natural person participating in the competition in the broadest context.
+A natural person participating in the competition in the broadest sense.
 
 ## *Player*
-A *participant* and their equipment actively playing in the current *game*.
+A *participant*, together with their equipment, who is playing in the current *game*.
 
 ## *Ghost*
-A *participant* and their equipment designated as a ghost in the current *round*.
-* **Demise:** This occurs when all *players* of their *team* have been eliminated.
+A *participant*, together with their equipment, designated as a *ghost* in the current *round*.
+
+* **End:** All *players* on their *team* have been eliminated.
 
 ## *Team*
-A grouping of one or more *participants*.
+A group consisting of one or more *participants*.
 
-## *Round*
-A set of *games* (including breaks).
-* **Start:** Initiation of the first *game*.
-* **End:** Only one or zero *teams* remain.
+## *Space*
+A volume bounded by a bottom boundary and side boundaries, including the volumes of those boundaries. The interior of the *space* excludes these boundary volumes.
+
+* **Bottom boundary:** The water surface or the ground, including the volume below it.
+* **Side boundary:** A wall or boundary line, including the volume above and below it.
 
 ## *Game*
 The basic playing unit during which *game* states, actions, interactions, and fouls are evaluated.
-* **Start:** Initiated by a throw-in, unless stated otherwise.
-* **Throw-in:** A person throws the ball from outside the pool so that it touches the water surface; this touch starts the *game*.
-* **End:** The elimination of a *player* from the *round* or a technical stoppage. *Players* lose their active states. Eliminated *players* become *ghosts*, and the first one performs the throw-in in the next *game* of the same *round*.
+
+* **Start:** A *game* begins with a *throw-in* performed by the first *player* eliminated in the preceding *game* of the same *round*, or by a *ghost* who made a *save*, unless otherwise specified.
+* **Throw-in:** A person outside the *space* plays the ball so that it touches the bottom boundary of the *space*. This contact starts the *game*.
+* **End:** A *game* ends when a *player* is eliminated from the *round* or due to a technical stoppage. *Players* lose their states. Eliminated *players* become *ghosts*.
+
+## *Round*
+A set of *games*, including breaks.
+
+* **Start:** The start of the first *game*.
+* **End:** Only one or no *teams* remain.
 
 ---
 
 # *Game* States
 
 ## Immunity
-* **Condition:** If a *player* (or their *team*) is immune, they cannot be targeted by the last touch rule; the consequence is the end of the *game*.
-* **Expiration:** The ball touches the water surface.
+* **Condition:** If a *player* (or their *team*) is immune, they cannot be selected by the *Last Touch* rule. The consequence is the end of the *game*.
+* **Expiration:** The ball touches the bottom boundary of the *space*.
 
 ## Freeze
-
-* **Condition:** If a *player* (or their *team*) is frozen, they must not touch the ball with their upper limb (from the shoulder down).
-* **Expiration:** The ball touches the pool wall or another *player*.
+* **Condition:** If a *player* (or their *team*) is frozen, they must not touch the ball with an upper limb (from the shoulder down).
+* **Expiration:** The ball touches a side boundary of the *space* or another *player*.
 
 ---
 
 # *Game* Actions
 
 ## Serve
-Initiation of the *game* by throwing the ball.
+Initiation of a *game* by playing the ball.
 
-* **Condition:** The primary serving *player* must throw the ball with a trajectory passing approximately through the center of the pool.
-* **Consequence:** All *teams*, unless stated otherwise, gain the Immunity state upon the throw. All serving *teams* gain the Freeze state immediately after the throw.
+* **Condition:** The serving *player* allows the other *players* to take their positions and then plays the ball along a trajectory passing approximately through the vertical axis running through the center of the bottom boundary of the *space*.
+* **Consequence:** All *teams* gain *Immunity* when the ball is played, and the *team* of the serving *player* gains *Freeze* immediately after the ball is played, unless otherwise specified.
 
 ## Last Touch
-* **Condition:** The *player* who touched the ball last before another touch, except for a *ghost* outside the pool, is identified.
-* **Consequence:** This *player* is eliminated from the *round*, unless stated otherwise. In the event of a disputed touch, the *game* may be replayed.
+* **Condition:** The *player* who most recently touched the ball before the ball next touches another object outside the *space* is identified. Contact with a *ghost*, a *player*, gas, liquid, or the *space* itself does not count as such contact.
+* **Consequence:** This *player* is eliminated from the *round*, unless otherwise specified. If the touch is disputed, the *game* may be replayed.
 
 ## Save
-* **Condition:** A *ghost* catches the ball completely outside the airspace of the pool.
-* **Consequence:** The *game* ends. The respective *ghost* performs the throw-in for the next *game* of the same *round*.
+* **Condition:** A *ghost* takes control of the ball (by touching it repeatedly or continuously for approximately 1 second).
+* **Consequence:** The *game* ends.
 
 ---
 
 # *Game* Interactions
+
 * **Condition:** *Player* A and *Player* B must be from different *teams*.
 
 ## Zapping
-* **Condition:** The ball touches *Player* A, then *Player* B (excluding the hands, from the wrist down), and then the water surface without any intermediate touch.
-* **Consequence:** *Player* B gains the Freeze state.
+* **Condition:** The ball touches *Player* A, then *Player* B (excluding the hands, from the wrist down), and then the bottom boundary of the *space*, without touching any other object in between, except for gas, liquid, or the *space* itself.
+* **Consequence:** *Player* B gains *Freeze*.
 
 ## Shielding
-* **Condition:** The ball is touching *Player* A, and simultaneously *Player* B touches *Player* A (excluding the upper limb, from the shoulder down). Both touches must occur above the water surface.
-* **Consequence:** *Player* B gains the Immunity state.
+* **Condition:** The ball touches *Player* A while *Player* B simultaneously touches *Player* A, excluding the hands (from the wrist down). Both contacts must take place in the interior of the *space*.
+* **Consequence:** *Player* B gains *Immunity*.
 
 ---
 
@@ -112,35 +125,37 @@ Initiation of the *game* by throwing the ball.
 
 ## *Teams*
 * **Fouling:** The *team* that committed the foul.
-* **Fouled:** The *team* restricted by the foul. Unless stated otherwise for a specific foul, the fouled entities are all other *teams* in the *game*.
+* **Fouled:** The *team* restricted by the foul. Unless specified otherwise for a particular foul, all other *teams* in the *game* are considered fouled.
 
 ## Types
-* **Illegal Serve:** Violation of the Serve action condition.
-* **Immunity Violation:** Violation of one's own Immunity state condition.
-* **Illegal Unfreeze:** Violation of one's own Freeze state condition.
-* **Traveling:** A *player* swims, walks, or runs while holding the ball in their upper limb (from the shoulder down).
-* **Delay of Game:** A *player* submerges for a long time or holds the ball for too long (the limit is approximately 5 seconds).
+* **Illegal Serve:** Violation of the condition of the *Serve* action.
+* **Immunity Violation:** Violation of the condition of one's own *Immunity* state.
+* **Illegal Unfreeze:** Violation of the condition of one's own *Freeze* state.
+* **Traveling:** A *player* swims, walks, or runs while holding the ball in an upper limb (from the shoulder down).
+* **Delay of *Game*:** A *player* spends too long either entirely outside the interior of the *space* or holding the ball (approximately 5 seconds in either case), or a *team* prevents another *team* from touching the ball for too long (approximately 50 seconds).
 * **Illegal Contact:** A *player* holds, pushes, presses, or otherwise actively restricts an opponent's movement. The fouled *team* is restricted by this foul.
-* **Water Splashing:** A *player* intentionally splashes water into an opponent's eyes. The fouled *team* is restricted by this foul.
+* **Eye Contamination:** A *player* uses any substance in such a way that it gets into an opponent's eyes. The fouled *team* is restricted by this foul.
 
 ## Penalties
-
-* **Immediate Consequence:** Each fouled *team* gains the Immunity state.
-* **End of *Game*:** The *game* ends when the ball touches the water surface. If all fouled *teams* fouled simultaneously, the *game* continues unchanged.
-* **Consequence:** During the serve of the subsequent *game* in the same *round*, the fouled *teams* have Immunity. The first non-eliminated fouling *player* becomes the primary server; other *players* of the fouling *teams* become servers.
-* **Major Penalties:** An intentional foul results in the elimination of the fouling *player* from the given *round*.
+* **Immediate Consequence:** Each fouled *team* gains *Immunity*.
+* **End of the *Game*:** The *game* ends when the ball touches the bottom boundary of the *space*. If all fouled *teams* also commit a foul at the same time, the *game* continues unchanged.
+* **Consequence:** During the *Serve* of the next *game* in the same *round*, the fouled *teams* gain *Immunity* when the ball is played, and all fouling *teams* gain *Freeze* immediately after the ball is played. The first non-eliminated *player* from among the fouling *teams* becomes the server.
+* **Major Penalty:** An intentional foul results in the elimination of the *player* who committed it from the current *round*.
 
 ---
 
 # Disciplinary Fouls
-Disciplinary fouls are assessed and penalized regardless of whether a *game* or *round* is currently in progress.
+
+Disciplinary fouls are assessed and penalized regardless of whether a *game* or a *round* is currently in progress.
 
 ## Types
-* **Dangerous Conduct:** A *participant* intentionally or through gross negligence endangers the health of individuals or damages game equipment.
-* **Obstructing the *Game*:** A *participant* intentionally disrupts or delays the start, progression, or conclusion of a *game* (e.g., refusing to serve).
-* **Unsportsmanlike Conduct:** A *participant* violates fair play, provokes or insults others, or intentionally disrupts the sporting progression of the competition.
+* **Dangerous Conduct:** A *participant* intentionally or through gross negligence endangers the health of people or damages game equipment.
+* **Obstructing the *Game*:** A *participant* intentionally disrupts or delays the start, course, or end of a *game* (e.g. refusing to perform a *Serve*).
+* ***Space* Interference:** A *participant* who is not a *player* intrudes into the *space* during a *game*.
+* ***Ghost* Restriction:** A *participant* other than the *ghost* making a *save* actively restricts a *ghost* during a *game*.
+* **Unsportsmanlike Conduct:** A *participant* violates fair play, provokes or insults others, or intentionally disrupts the sporting course of the competition.
 
 ## Penalties
 * **Warning:** The *participant* is warned.
-* **Elimination:** If the *participant* is in a *round*, they are immediately eliminated from the *round* or cease to be a *ghost*.
-* **Major Penalties:** Penalties extending beyond the scope of the current *round*. The competition organizer has the right to define and issue these.
+* **Elimination:** If the *participant* is participating in a *round*, they are immediately eliminated from the *round* or cease to be a *ghost*.
+* **Higher Penalties:** Penalties extending beyond the scope of the current *round*. The competition organizer has the authority to define and impose them.
