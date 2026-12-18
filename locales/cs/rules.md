@@ -6,6 +6,11 @@ Sport se jmenuje Gedaut.
 ## Cíl hry
 Cílem je zůstat jako poslední *tým* v *kole*.
 
+## Rozsah pravidel
+Pravidla definují průběh *kola* a *her*.
+
+Neřeší organizaci soutěže, rozhodčí, zahájení *kola*, technické přerušení ani tresty a jiné záležitosti nad rámec *kola*.
+
 ---
 
 # Herní vybavení
@@ -60,7 +65,7 @@ Objem ohraničený spodní a boční hranicí včetně jejich objemů, jehož vn
 ## *Hra*
 Základní hrací jednotka, během níž se vyhodnocují *herní* stavy, akce, interakce a fauly.
 
-* **Začátek:** Zahájení vhazováním, které v předchozí *hře* téhož *kola* provádí první vyřazený hráč nebo duch, který provedl záchranu. Není-li stanoveno jinak.
+* **Začátek:** Zahájení vhazováním, které v předchozí *hře* téhož *kola* provádí první vyřazený *hráč* nebo *duch*, který provedl záchranu. Není-li stanoveno jinak.
 * **Vhazování:** Osoba odehraje míč zvenčí *prostoru* tak, aby se dotkl spodní hranice *prostoru*, tímto dotekem začne *hra*.
 * **Konec:** Vyřazení *hráče* z kola nebo technické přerušení. *Hráči* ztratí své stavy. Vyřazení *hráči* se stávají *duchy*.
 
@@ -97,7 +102,7 @@ Zahájení *hry* odehráním míče.
 * **Následek:** Tento *hráč* je vyřazen z *kola*, není-li stanoveno jinak. V případě sporného doteku se může *hra* opakovat.
 
 ## Záchrana
-* **Podmínka:** *Duch* zpracuje míč.
+* **Podmínka:** *Duch* zpracuje míč (dotkne se ho opakovaně nebo souvisle po dobu přibližně 1 sekundy).
 * **Následek:** *Hra* končí.
 
 ---
@@ -143,8 +148,9 @@ Disciplinární fauly se posuzují a trestají bez ohledu na to, zda probíhá *
 
 ## Druhy
 * **Nebezpečné chování:** *Účastník* úmyslně nebo hrubou nedbalostí ohrožuje zdraví osob nebo poškozuje herní vybavení.
-* **Maření průběhu *hry*:** *Účastník* úmyslně narušuje nebo zdržuje zahájení, průběh nebo ukončení *hry* (např. odmítnutí rozehrávky).
+* **Maření *hry*:** *Účastník* úmyslně narušuje nebo zdržuje zahájení, průběh nebo ukončení *hry* (např. odmítnutí rozehrávky).
 * **Narušení *prostoru*:** *Účastník* mimo *hráče* zasahuje během *hry* do *prostoru*.
+* **Omezení ducha:** *Účastník* kromě zachraňujícího *ducha* aktivně omezuje *ducha* během *hry*.
 * **Nesportovní chování:** *Účastník* porušuje fair play, provokuje, uráží ostatní nebo záměrně narušuje sportovní průběh soutěže.
 
 ## Tresty
