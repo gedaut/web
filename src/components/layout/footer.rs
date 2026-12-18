@@ -1,7 +1,7 @@
 use crate::components::layout::logo::Logo;
+use crate::components::ui::localized_a::LocalizedA;
 use crate::i18n::*;
 use leptos::prelude::*;
-use leptos_router::components::A;
 
 #[component]
 pub fn Footer() -> impl IntoView {
@@ -33,15 +33,15 @@ pub fn Footer() -> impl IntoView {
 
                     // Legal links
                 <div class="flex flex-wrap justify-center gap-x-6 gap-y-2">
-                    <A href="/privacy-policy" attr:class="hover:underline">
+                    <LocalizedA href="/privacy-policy" attr:class="hover:underline">
                         {t!(i18n, layout.footer.privacy_policy)}
-                    </A>
-                    <A href="/terms" attr:class="hover:underline">
+                    </LocalizedA>
+                    <LocalizedA href="/terms" attr:class="hover:underline">
                         {t!(i18n, layout.footer.terms_of_service)}
-                    </A>
-                    <A href="/cookies" attr:class="hover:underline">
+                    </LocalizedA>
+                    <LocalizedA href="/cookies" attr:class="hover:underline">
                         {t!(i18n, layout.footer.cookies)}
-                    </A>
+                    </LocalizedA>
                 </div>
 
                     // Copyright

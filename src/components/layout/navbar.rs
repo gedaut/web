@@ -1,5 +1,5 @@
+use crate::components::ui::localized_a::LocalizedA;
 use leptos::prelude::*;
-use leptos_router::components::A;
 
 use crate::components::layout::lang_toggler::LangToggle;
 use crate::components::layout::logo::Logo;
@@ -35,17 +35,17 @@ pub fn Navbar() -> impl IntoView {
                 // ================= DESKTOP =================
                 <div class="hidden md:flex items-center gap-2">
 
-                    <A href="/">
+                    <LocalizedA href="/">
                         <Button kind=ButtonKind::Transparent(Color::Cyan)>
                             {t!(i18n, layout.nav.home)}
                         </Button>
-                    </A>
+                    </LocalizedA>
 
-                    <A href="/rules">
+                    <LocalizedA href="/rules">
                         <Button kind=ButtonKind::Transparent(Color::Cyan)>
                             {t!(i18n, layout.nav.rules)}
                         </Button>
-                    </A>
+                    </LocalizedA>
 
                     <div class="ml-2">
                         <LangToggle/>
@@ -86,17 +86,17 @@ pub fn Navbar() -> impl IntoView {
 
                 <div class="flex flex-col gap-2 px-6 py-3">
 
-                    <A href="/" on:click=close>
+                    <LocalizedA href="/" on:click=close>
                         <Button kind=ButtonKind::Transparent(Color::Cyan)>
                             {t!(i18n, layout.nav.home)}
                         </Button>
-                    </A>
+                    </LocalizedA>
 
-                    <A href="/rules" on:click=close>
+                    <LocalizedA href="/rules" on:click=close>
                         <Button kind=ButtonKind::Transparent(Color::Cyan)>
                             {t!(i18n, layout.nav.rules)}
                         </Button>
-                    </A>
+                    </LocalizedA>
 
                     <div class="pt-2">
                         <LangToggle/>

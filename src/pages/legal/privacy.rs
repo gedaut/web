@@ -2,6 +2,8 @@ use leptos::prelude::*;
 
 use crate::components::layout::reading_container::ReadingContainer;
 use crate::components::markdown::co_markdown::COMarkdown;
+use crate::components::seo::hreflang::HreflangLinks;
+
 use crate::i18n::*;
 
 #[component]
@@ -14,6 +16,7 @@ pub fn Privacy() -> impl IntoView {
     };
 
     view! {
+        <HreflangLinks />
         <ReadingContainer>
             {move || {
                 view! {

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+
+    <!-- Home -->
+    <url>
+        <loc>https://gedaut.org/cs/</loc>
+    </url>
+    <url>
+        <loc>https://gedaut.org/en/</loc>
+    </url>
+
+    <!-- Rules -->
+    <url>
+        <loc>https://gedaut.org/cs/rules</loc>
+    </url>
+    <url>
+        <loc>https://gedaut.org/en/rules</loc>
+    </url>
+
+    <!-- Privacy Policy -->
+    <url>
+        <loc>https://gedaut.org/cs/privacy-policy</loc>
+    </url>
+    <url>
+        <loc>https://gedaut.org/en/privacy-policy</loc>
+    </url>
+
+    <!-- Terms -->
+    <url>
+        <loc>https://gedaut.org/cs/terms</loc>
+    </url>
+    <url>
+        <loc>https://gedaut.org/en/terms</loc>
+    </url>
+
+    <!-- Cookies -->
+    <url>
+        <loc>https://gedaut.org/cs/cookies</loc>
+    </url>
+    <url>
+        <loc>https://gedaut.org/en/cookies</loc>
+    </url>
+
+</urlset>
