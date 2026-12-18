@@ -1,17 +1,53 @@
 {
-    "hero": {
-        "title_1": "ZŮSTAŇ JAKO POSLEDNÍ. ",
-        "title_2": "VLÁDNI BAZÉNU.",
-        "welcome": "VÍTEJTE U GEDAUTu.",
-        "subtitle": "Turnajový management & Live sledování"
+  "hero": {
+    "label": "Týmový míčový sport",
+    "title": "Jeden míč. Týmy proti sobě. Hra plná zvratů.",
+    "description": "Dynamický týmový sport, ve kterém rozhoduje postřeh, spolupráce a správné načasování. Ať už jsi v bazénu, nebo mimo něj.",
+    "rules": "Poznat pravidla",
+    "learn_more": "Co je Gedaut?",
+    "environment_label": "Prostředí",
+    "environment_value": "Voda i souš",
+    "principle_label": "Rozhoduje",
+    "principle_value": "Týmová hra"
+  },
+  "about": {
+    "label": "Seznam se s Gedautem",
+    "title": "Sport, ve kterém záleží na každém okamžiku.",
+    "paragraph_1": "Gedaut je týmový míčový sport, ve kterém se střetává rychlost, přesnost, taktika a spolupráce. Hráči musí sledovat dění kolem sebe, správně reagovat a využívat příležitosti, které se během hry naskytnou.",
+    "paragraph_2": "Nestačí jen dobře zahrát míč. Důležité je také porozumět hře, spolupracovat s týmem a předvídat následující situaci."
+  },
+  "benefits": {
+    "label": "Více než jen míč",
+    "title": "Proč hrát Gedaut?",
+    "teamwork": {
+      "title": "Týmová spolupráce",
+      "description": "Úspěch není jen o jednotlivci. Sleduj svůj tým, komunikuj a hraj společně."
     },
-    "info": {
-        "title": "O CO JDE?",
-        "game_goal_title": "1. Cíl hry:",
-        "game_goal_desc": "Poslední v bazéně.",
-        "equipment_title": "2. Vybavení:",
-        "equipment_desc": "Kruhový bazén & speciální míč.",
-        "fouls_title": "3. Fauly:",
-        "fouls_desc": "Rychlá akce, přísná pravidla."
+    "reflexes": {
+      "title": "Postřeh a rychlost",
+      "description": "Situace se mění a ty musíš být připraven rychle reagovat."
+    },
+    "tactics": {
+      "title": "Taktika a rozhodování",
+      "description": "Rozhoduje nejen to, co uděláš, ale také kdy a jak to uděláš."
     }
+  },
+  "environments": {
+    "label": "Žádné hranice bazénu",
+    "title": "Gedaut se přizpůsobí prostředí.",
+    "description": "Gedaut není omezený pouze na vodní prostředí. Hrát ho můžeš v bazénu i mimo něj.",
+    "water": {
+      "title": "Ve vodě",
+      "description": "Bazénové prostředí nabízí vlastní dynamiku a specifický způsob pohybu při hře."
+    },
+    "land": {
+      "title": "Mimo bazén",
+      "description": "Gedaut lze hrát i na suchu. K jeho hraní tedy nemusíš mít k dispozici bazén."
+    }
+  },
+  "cta": {
+    "title": "Chceš poznat Gedaut?",
+    "description": "Zjisti, jak se hraje, poznej pravidla a připrav se na první hru.",
+    "button": "Přejít na pravidla"
+  }
 }

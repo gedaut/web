@@ -8,7 +8,7 @@ use leptos_router::{
 use crate::i18n::I18nContextProvider;
 
 // import sites
-use crate::pages::home::Home;
+use crate::pages::home::HomePage;
 use crate::pages::legal::cookies::Cookies;
 use crate::pages::legal::privacy::Privacy;
 use crate::pages::legal::terms::Terms;
@@ -58,7 +58,7 @@ pub fn App() -> impl IntoView {
                 </header>
                 <main>
                     <Routes fallback=|| "Page not found.".into_view()>
-                        <Route path=StaticSegment("") view=Home/>
+                        <Route path=StaticSegment("") view=HomePage/>
                         <Route path=StaticSegment("rules") view=Rules/>
 
                         <Route path=StaticSegment("privacy-policy") view=Privacy/>
