@@ -1,6 +1,6 @@
+use crate::components::ui::button::*;
 use crate::i18n::*;
 use leptos::prelude::*;
-use crate::components::ui::button::*;
 
 #[component]
 pub fn LangToggle() -> impl IntoView {
@@ -15,7 +15,7 @@ pub fn LangToggle() -> impl IntoView {
     };
 
     view! {
-        <Button 
+        <Button
             on:click=on_click
             kind=ButtonKind::Solid(Color::Cyan)
         >

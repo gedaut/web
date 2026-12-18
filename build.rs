@@ -7,7 +7,8 @@ fn main() -> Result<(), Box<dyn Error>> {
     let out = PathBuf::from(std::env::var("OUT_DIR")?).join("i18n");
 
     let cfg = Config::new("cs")?
-        .add_locale("en")?.add_namespaces(["layout", "home"])?;
+        .add_locale("en")?
+        .add_namespaces(["layout", "home"])?;
 
     let infos = TranslationsInfos::parse(cfg)?;
     infos.emit_diagnostics();

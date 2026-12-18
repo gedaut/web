@@ -1,7 +1,7 @@
 use leptos::prelude::*;
 
 #[component]
-pub fn PageContainer(children: Children) -> impl IntoView {
+pub fn ReadingContainer(children: Children) -> impl IntoView {
     view! {
         <div class="
             min-h-screen

@@ -1,11 +1,7 @@
 use leptos::prelude::*;
 
 #[component]
-pub fn Card(
-    icon: &'static str,
-    title: impl IntoView,
-    desc: impl IntoView,
-) -> impl IntoView {
+pub fn Card(icon: &'static str, title: impl IntoView, desc: impl IntoView) -> impl IntoView {
     view! {
         <div class="
             flex flex-col items-center

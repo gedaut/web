@@ -23,7 +23,11 @@ pub fn Navbar() -> impl IntoView {
         ">
 
             // ================= TOP BAR =================
-            <div class="max-w-6xl mx-auto flex items-center justify-between px-4 py-3">
+            <div class="
+                mx-auto flex w-full max-w-7xl
+                items-center justify-between
+                px-6 py-3
+            ">
 
                 // LOGO
                 <Logo />
@@ -80,7 +84,7 @@ pub fn Navbar() -> impl IntoView {
                 class:pointer-events-none=move || !open.get()
             >
 
-                <div class="flex flex-col gap-2 px-4 py-3">
+                <div class="flex flex-col gap-2 px-6 py-3">
 
                     <A href="/" on:click=close>
                         <Button kind=ButtonKind::Transparent(Color::Cyan)>

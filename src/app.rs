@@ -1,22 +1,22 @@
 use leptos::prelude::*;
-use leptos_meta::{provide_meta_context, MetaTags, Stylesheet, Title};
+use leptos_meta::{MetaTags, Stylesheet, Title, provide_meta_context};
 use leptos_router::{
-    components::{Route, Router, Routes},
     StaticSegment,
+    components::{Route, Router, Routes},
 };
 
 use crate::i18n::I18nContextProvider;
 
 // import sites
-use crate::pages::home::Home;
-use crate::pages::rules::Rules;
+use crate::pages::home::HomePage;
 use crate::pages::legal::cookies::Cookies;
 use crate::pages::legal::privacy::Privacy;
 use crate::pages::legal::terms::Terms;
+use crate::pages::rules::Rules;
 
 // import layouts
-use crate::components::layout::navbar::Navbar;
 use crate::components::layout::footer::Footer;
+use crate::components::layout::navbar::Navbar;
 
 pub fn shell(options: LeptosOptions) -> impl IntoView {
     view! {
@@ -58,7 +58,7 @@ pub fn App() -> impl IntoView {
                 </header>
                 <main>
                     <Routes fallback=|| "Page not found.".into_view()>
-                        <Route path=StaticSegment("") view=Home/>
+                        <Route path=StaticSegment("") view=HomePage/>
                         <Route path=StaticSegment("rules") view=Rules/>
 
                         <Route path=StaticSegment("privacy-policy") view=Privacy/>

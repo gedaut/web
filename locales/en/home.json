@@ -1,17 +1,53 @@
 {
   "hero": {
-    "title_1": "BE THE LAST ONE STANDING. ",
-    "title_2": "RULE THE POOL.",
-    "welcome": "WELCOME TO GEDAUT.",
-    "subtitle": "Tournament management & Live tracking"
+    "label": "Team ball sport",
+    "title": "One ball. Teams competing. A game full of surprises.",
+    "description": "A dynamic team sport where awareness, teamwork and timing make the difference. In the pool or outside it.",
+    "rules": "Explore the rules",
+    "learn_more": "What is Gedaut?",
+    "environment_label": "Environment",
+    "environment_value": "Water and land",
+    "principle_label": "What matters",
+    "principle_value": "Teamwork"
   },
-  "info": {
-    "title": "WHAT'S IT ABOUT?",
-    "game_goal_title": "1. Game Goal:",
-    "game_goal_desc": "Last one in the pool.",
-    "equipment_title": "2. Equipment:",
-    "equipment_desc": "Circular pool & special ball.",
-    "fouls_title": "3. Fouls:",
-    "fouls_desc": "Fast action, strict rules."
+  "about": {
+    "label": "Discover Gedaut",
+    "title": "A sport where every moment matters.",
+    "paragraph_1": "Gedaut is a team ball sport combining speed, accuracy, tactics and teamwork. Players must stay aware of their surroundings, react quickly and make the most of opportunities.",
+    "paragraph_2": "It takes more than simply playing the ball well. Understanding the game, working together and anticipating what comes next are just as important."
+  },
+  "benefits": {
+    "label": "More than just a ball",
+    "title": "Why play Gedaut?",
+    "teamwork": {
+      "title": "Teamwork",
+      "description": "Success is not just about individuals. Stay aware of your team, communicate and play together."
+    },
+    "reflexes": {
+      "title": "Awareness and speed",
+      "description": "Situations change constantly, and you need to be ready to react."
+    },
+    "tactics": {
+      "title": "Tactics and decisions",
+      "description": "It is not just what you do that matters, but also when and how you do it."
+    }
+  },
+  "environments": {
+    "label": "Beyond the pool",
+    "title": "Gedaut adapts to its environment.",
+    "description": "Gedaut is not limited to aquatic environments. You can play it in a pool or outside one.",
+    "water": {
+      "title": "In the water",
+      "description": "The pool offers its own dynamics and a distinctive way of moving during the game."
+    },
+    "land": {
+      "title": "Outside the pool",
+      "description": "Gedaut can also be played on land. You don't need access to a swimming pool to play."
+    }
+  },
+  "cta": {
+    "title": "Ready to discover Gedaut?",
+    "description": "Find out how to play, explore the rules and get ready for your first game.",
+    "button": "Explore the rules"
   }
 }

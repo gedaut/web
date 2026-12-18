@@ -1,7 +1,7 @@
-use leptos::prelude::*;
-use leptos_router::components::A;
 use crate::components::layout::logo::Logo;
 use crate::i18n::*;
+use leptos::prelude::*;
+use leptos_router::components::A;
 
 #[component]
 pub fn Footer() -> impl IntoView {
@@ -15,10 +15,10 @@ pub fn Footer() -> impl IntoView {
             text-[var(--color-text)]
         ">
             <div class="max-w-6xl mx-auto px-4 py-8">
-                
+
                 // ================= TOP: LOGO & SOCIAL NETWORKS =================
                 <div class="flex flex-col sm:flex-row items-center justify-between gap-4 pb-8">
-                    
+
                     // Logo
                     <Logo />
 
@@ -30,7 +30,7 @@ pub fn Footer() -> impl IntoView {
 
                 // ================= BOTTOM: LEGISLATION & COPYRIGHT =================
                 <div class="pt-6 border-t border-[var(--color-border)] flex flex-col md:flex-row items-center justify-between gap-4 text-xs opacity-60">
-                    
+
                     // Legal links
                 <div class="flex flex-wrap justify-center gap-x-6 gap-y-2">
                     <A href="/privacy-policy" attr:class="hover:underline">

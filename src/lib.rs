@@ -1,6 +1,8 @@
+#![forbid(unsafe_code)]
+
 pub mod app;
-pub mod pages;
 pub mod components;
+pub mod pages;
 
 pub mod i18n;
 
