@@ -9,9 +9,11 @@ pub fn Benefits() -> impl IntoView {
         <section class="
             border-y border-white/5
             bg-[var(--color-surface-900)]
-            px-6 py-24
         ">
-            <div class="mx-auto max-w-6xl">
+            <div class="
+                mx-auto w-full max-w-7xl
+                px-6 py-24
+            ">
                 <div class="mb-14 text-center">
                     <p class="
                         text-sm font-bold uppercase

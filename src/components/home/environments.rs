@@ -6,7 +6,7 @@ pub fn Environments() -> impl IntoView {
     let i18n = use_i18n();
 
     view! {
-        <section class="mx-auto max-w-6xl px-6 py-24">
+        <section class="mx-auto w-full max-w-7xl px-6 py-24">
             <div class="mb-14 text-center">
                 <p class="
                     text-sm font-bold uppercase

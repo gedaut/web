@@ -1,6 +1,6 @@
 use leptos::prelude::*;
 
-use crate::components::layout::page_container::PageContainer;
+use crate::components::layout::reading_container::ReadingContainer;
 use crate::components::markdown::co_markdown::COMarkdown;
 use crate::i18n::*;
 
@@ -14,12 +14,12 @@ pub fn Privacy() -> impl IntoView {
     };
 
     view! {
-        <PageContainer>
+        <ReadingContainer>
             {move || {
                 view! {
                     <COMarkdown markdown=markdown() />
                 }
             }}
-        </PageContainer>
+        </ReadingContainer>
     }
 }

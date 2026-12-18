@@ -7,8 +7,8 @@ pub fn About() -> impl IntoView {
 
     view! {
         <section
-            id="o-hre"
-            class="mx-auto max-w-6xl px-6 py-24"
+            id="about-game"
+            class="mx-auto w-full max-w-7xl px-6 py-24"
         >
             <div class="mx-auto max-w-3xl text-center">
                 <p class="

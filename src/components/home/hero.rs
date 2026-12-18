@@ -1,5 +1,6 @@
 use crate::i18n::*;
 use leptos::prelude::*;
+use leptos_router::components::A;
 
 #[component]
 pub fn Hero() -> impl IntoView {
@@ -83,9 +84,9 @@ pub fn Hero() -> impl IntoView {
                         mt-9 flex flex-col justify-center
                         gap-4 sm:flex-row lg:justify-start
                     ">
-                        <a
+                        <A
                             href="/rules"
-                            class="
+                            attr:class="
                                 inline-flex items-center justify-center
                                 gap-3 rounded-xl
                                 bg-[var(--color-primary)]
@@ -96,10 +97,10 @@ pub fn Hero() -> impl IntoView {
                         >
                             {t!(i18n, home.hero.rules)}
                             <span aria-hidden="true">"→"</span>
-                        </a>
+                        </A>
 
-                        <a
-                            href="#o-hre"
+                        <a // TODO: maybe make a dedicated page to this and use A element
+                            href="#about-game"
                             class="
                                 inline-flex items-center justify-center
                                 rounded-xl border border-white/15
