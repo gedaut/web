@@ -4,7 +4,7 @@ pub mod app;
 pub mod components;
 pub mod pages;
 
-pub mod i18n;
+include!(concat!(env!("OUT_DIR"), "/i18n/mod.rs"));
 
 #[cfg(feature = "hydrate")]
 #[wasm_bindgen::prelude::wasm_bindgen]
