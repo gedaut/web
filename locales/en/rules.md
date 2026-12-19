@@ -51,7 +51,7 @@ A *participant* (with equipment) who is playing in the current *game*.
 ## *Ghost*
 A *participant* (with equipment) designated as a *ghost* in the current *round*.
 
-* **End:** All *players* on their *team* have been eliminated.
+* **Expiration:** All *players* on their *team* have been eliminated.
 
 ## *Team*
 A group consisting of one or more *participants*.
@@ -80,7 +80,7 @@ A set of *games*, including breaks.
 # *Game* States
 
 ## Immunity
-* **Condition:** If a *player* (or their *team*) is immune, they cannot be selected by the Last Touch rule. The consequence is the end of the *game*.
+* **Condition:** If a *player* (or their *team*) is immune, they must not be selected by the Last Touch rule. The consequence is the end of the *game*.
 * **Expiration:** The ball is touching the bottom boundary of the *space*.
 
 ## Freeze
@@ -128,17 +128,17 @@ Initiation of a *game* by playing the ball.
 * **Fouled:** The *team* restricted by the foul. Unless specified otherwise for a particular foul, all other *teams* in the *game* are considered fouled.
 
 ## Types
-* **Illegal Serve:** Violation of the condition of the *serve* action.
+* **Incorrect Serve:** Violation of the condition of the *serve* action.
 * **Immunity Violation:** Violation of the condition of one's own *immunity* state.
-* **Illegal Unfreeze:** Violation of the condition of one's own *freeze* state.
-* **Traveling:** A *player* swims, walks, or runs while holding the ball in an upper limb (from the shoulder down).
-* **Delay of *Game*:** A *player* spends too long either entirely outside the interior of the *space* or holding the ball (approximately 5 seconds in either case), or a *team* prevents another *team* from touching the ball for too long (approximately 50 seconds).
+* **Forbidden Unfreeze:** Violation of the condition of one's own *freeze* state.
+* **Traveling:** A *player* swims, walks, or runs with the ball in an upper limb (from the shoulder down).
+* **Delay of *Game*:** A *player* remains for a long time either entirely outside the interior of the *space* or holding the ball (approximately 5 seconds in either case), or a *team* does not allow another *team* to touch the ball for a long time (approximately 50 seconds).
 * **Illegal Contact:** A *player* holds, pushes, presses, or otherwise actively restricts an opponent's movement. The fouled *team* is restricted by this foul.
 * **Eye Contamination:** A *player* uses any substance in such a way that it gets into an opponent's eyes. The fouled *team* is restricted by this foul.
 
 ## Penalties
-* **Immediate Consequence:** Each fouled *team* gains *Immunity*.
-* **End of the *Game*:** If the ball is touching the bottom boundary of the *space*, the *game* ends.
+* **Immediate Consequence:** Each fouled *team* gains *immunity*.
+* **End of the *Game*:** The *game* ends when immunity expires.
 * **Consequence:** During the *serve* of the next *game* in the same *round*, the fouled *teams* gain *immunity* when the ball is played, and all fouling *teams* gain *freeze* immediately after the ball is played. The first non-eliminated *player* from among the fouling *teams* becomes the server.
 * **Major Penalty:** An intentional foul results in the elimination of the *player* who committed it from the current *round*.
 
