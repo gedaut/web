@@ -81,11 +81,11 @@ A set of *games*, including breaks.
 
 ## Immunity
 * **Condition:** If a *player* (or their *team*) is immune, they cannot be selected by the *Last Touch* rule. The consequence is the end of the *game*.
-* **Expiration:** The ball touches the bottom boundary of the *space*.
+* **Expiration:** The ball is touching the bottom boundary of the *space*.
 
 ## Freeze
 * **Condition:** If a *player* (or their *team*) is frozen, they must not touch the ball with an upper limb (from the shoulder down).
-* **Expiration:** The ball touches a side boundary of the *space* or another *player*.
+* **Expiration:** The ball is touching a side boundary of the *space* or another *player*.
 
 ---
 
@@ -98,8 +98,8 @@ Initiation of a *game* by playing the ball.
 * **Consequence:** All *teams* gain *Immunity* when the ball is played, and the *team* of the serving *player* gains *Freeze* immediately after the ball is played, unless otherwise specified.
 
 ## Last Touch
-* **Condition:** The *player* who most recently touched the ball before the ball next touches another object outside the *space* is identified. Contact with a *ghost*, a *player*, gas, liquid, or the *space* itself does not count as such contact.
-* **Consequence:** This *player* is eliminated from the *round*, unless otherwise specified. If the touch is disputed, the *game* may be replayed.
+* **Condition:** Determine the *player* who last touched the ball before the next touching of the ball with another object outside the *space*, other than a *ghost*, a *player*, gas, liquid, or the *space*.
+* **Consequence:** This *player* is eliminated from the *round*, unless otherwise specified. If the touch is disputed or nonexistent, a technical stoppage occurs.
 
 ## Save
 * **Condition:** A *ghost* takes control of the ball (by touching it repeatedly or continuously for approximately 1 second).
@@ -112,7 +112,7 @@ Initiation of a *game* by playing the ball.
 * **Condition:** *Player* A and *Player* B must be from different *teams*.
 
 ## Zapping
-* **Condition:** The ball touches *Player* A, then *Player* B (excluding the hands, from the wrist down), and then the bottom boundary of the *space*, without touching any other object in between, except for gas, liquid, or the *space* itself.
+* **Condition:** The ball touches *Player* A, then *Player* B, excluding the hands (from the wrist down), and then the bottom boundary of the *space*, without touching any other object in between, except for gas, liquid, or the interior of the *space*.
 * **Consequence:** *Player* B gains *Freeze*.
 
 ## Shielding
@@ -138,7 +138,7 @@ Initiation of a *game* by playing the ball.
 
 ## Penalties
 * **Immediate Consequence:** Each fouled *team* gains *Immunity*.
-* **End of the *Game*:** The *game* ends when the ball touches the bottom boundary of the *space*. If all fouled *teams* also commit a foul at the same time, the *game* continues unchanged.
+* **End of the *Game*:** If the ball is touching the bottom boundary of the *space*, the *game* ends. If all fouled *teams* have also fouled, the *game* continues unchanged.
 * **Consequence:** During the *Serve* of the next *game* in the same *round*, the fouled *teams* gain *Immunity* when the ball is played, and all fouling *teams* gain *Freeze* immediately after the ball is played. The first non-eliminated *player* from among the fouling *teams* becomes the server.
 * **Major Penalty:** An intentional foul results in the elimination of the *player* who committed it from the current *round*.
 
@@ -152,7 +152,7 @@ Disciplinary fouls are assessed and penalized regardless of whether a *game* or 
 * **Dangerous Conduct:** A *participant* intentionally or through gross negligence endangers the health of people or damages game equipment.
 * **Obstructing the *Game*:** A *participant* intentionally disrupts or delays the start, course, or end of a *game* (e.g. refusing to perform a *Serve*).
 * ***Space* Interference:** A *participant* who is not a *player* intrudes into the *space* during a *game*.
-* ***Ghost* Restriction:** A *participant* other than the *ghost* making a *save* actively restricts a *ghost* during a *game*.
+* ***Ghost* Restriction:** A *participant* actively restricts a *ghost* during a *game*.
 * **Unsportsmanlike Conduct:** A *participant* violates fair play, provokes or insults others, or intentionally disrupts the sporting course of the competition.
 
 ## Penalties

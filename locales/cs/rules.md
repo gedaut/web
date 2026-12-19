@@ -81,11 +81,11 @@ Soubor her (s přestávkami).
 
 ## Imunita
 * **Podmínka:** Pokud je *hráč* (nebo jeho *tým*) imunní, nesmí být určeným pravidlem posledního doteku, následkem je konec *hry*.
-* **Zánik:** Míč se dotkne spodní hranice *prostoru*.
+* **Zánik:** Míč se dotýká spodní hranice *prostoru*.
 
 ## Zmražení
 * **Podmínka:** Pokud je *hráč* (nebo jeho *tým*) zmražený, nesmí se dotknout míče horní končetinou (od ramene dolů).
-* **Zánik:** Míč se dotkne boční hranice *prostoru* nebo jiného *hráče*.
+* **Zánik:** Míč se dotýká boční hranice *prostoru* nebo jiného *hráče*.
 
 ---
 
@@ -98,8 +98,8 @@ Zahájení *hry* odehráním míče.
 * **Následek:** Všechny *týmy* získávají při odehrání stav imunita a *tým* rozehrávajícího *hráče* získává ihned po odehrání stav zmražení, není-li stanoveno jinak.
 
 ## Poslední dotek
-* **Podmínka:** Určí se *hráč*, který se míče dotkl jako poslední před následujícím dotekem míče s jiným objektem mimo *prostor* kromě *ducha*, *hráče*, plynu, kapaliny a *prostoru*.
-* **Následek:** Tento *hráč* je vyřazen z *kola*, není-li stanoveno jinak. V případě sporného doteku se může *hra* opakovat.
+* **Podmínka:** Určí se *hráč*, který se míče dotkl jako poslední před následujícím dotýkáním míče s jiným objektem mimo *prostor* kromě *ducha*, *hráče*, plynu, kapaliny a *prostoru*.
+* **Následek:** Tento *hráč* je vyřazen z *kola*, není-li stanoveno jinak. V případě sporného nebo žádného doteku nastane technické přerušení.
 
 ## Záchrana
 * **Podmínka:** *Duch* zpracuje míč (dotkne se ho opakovaně nebo souvisle po dobu přibližně 1 sekundy).
@@ -111,7 +111,7 @@ Zahájení *hry* odehráním míče.
 * **Podmínka:** *Hráč* A a *Hráč* B musí být z jiného *týmu*.
 
 ## Vybití
-* **Podmínka:** Míč se dotkne *hráče* A, následně *hráče* B s výjimkou rukou (od zápěstí dolů) a poté spodní hranice *prostoru* bez mezidoteku s jiným objektem kromě plynu, kapaliny a *prostoru*.
+* **Podmínka:** Míč se dotkne *hráče* A, následně *hráče* B s výjimkou rukou (od zápěstí dolů) a poté spodní hranice *prostoru* bez mezidoteku s jiným objektem kromě plynu, kapaliny a vnitřkem *prostoru*.
 * **Následek:** *Hráč* B získává stav zmražení.
 
 ## Stínění
@@ -137,7 +137,7 @@ Zahájení *hry* odehráním míče.
 
 ## Tresty
 * **Okamžitý důsledek:** Každý faulovaný *tým* získává stav imunita.
-* **Konec *hry*:** *Hra* končí dotekem míče se spodní hranicí *prostoru*. Pokud všechny faulované *týmy* zároveň faulovaly, *hra* pokračuje beze změny.
+* **Konec *hry*:** Dotýka-li se míč spodní hranice *prostoru*, končí hra. Pokud všechny faulované *týmy* zároveň faulovaly, *hra* pokračuje beze změny.
 * **Následek:** Při rozehrávce následující *hry* téhož *kola* získávají faulované *týmy* při odehrání stav imunita a všechny faulující *týmy* získávají ihned po odehrání stav zmražení. První nevyřazený faulující *hráč* se stává rozehrávajícím.
 * **Vyšší:** Úmyslný faul znamená vyřazení faulujícího *hráče* z daného *kola*.
 
@@ -150,7 +150,7 @@ Disciplinární fauly se posuzují a trestají bez ohledu na to, zda probíhá *
 * **Nebezpečné chování:** *Účastník* úmyslně nebo hrubou nedbalostí ohrožuje zdraví osob nebo poškozuje herní vybavení.
 * **Maření *hry*:** *Účastník* úmyslně narušuje nebo zdržuje zahájení, průběh nebo ukončení *hry* (např. odmítnutí rozehrávky).
 * **Narušení *prostoru*:** *Účastník* mimo *hráče* zasahuje během *hry* do *prostoru*.
-* **Omezení *ducha*:** *Účastník* kromě *zachraňujícího* *ducha* aktivně omezuje *ducha* během *hry*.
+* **Omezení *ducha*:** *Účastník* aktivně omezuje *ducha* během *hry*.
 * **Nesportovní chování:** *Účastník* porušuje fair play, provokuje, uráží ostatní nebo záměrně narušuje sportovní průběh soutěže.
 
 ## Tresty
