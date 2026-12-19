@@ -115,7 +115,7 @@ Zahájení *hry* odehráním míče.
 * **Následek:** *Hráč* B získává stav zmražení.
 
 ## Stínění
-* **Podmínka:** Míč se dotýká *Hráče* A a současně se *hráč* B s výjimkou rukou (od zápěstí dolů) dotýká *hráče* A. Oba doteky musí probíhat ve vnitřku *prostoru*.
+* **Podmínka:** Míč se dotýká *hráče* A a současně se *hráč* B s výjimkou rukou (od zápěstí dolů) dotýká *hráče* A. Oba doteky musí probíhat ve vnitřku *prostoru*.
 * **Následek:** *Hráč* B získává stav imunita.
 
 ---
@@ -148,7 +148,7 @@ Disciplinární fauly se posuzují a trestají bez ohledu na to, zda probíhá *
 
 ## Druhy
 * **Nebezpečné chování:** *Účastník* úmyslně nebo hrubou nedbalostí ohrožuje zdraví osob nebo poškozuje herní vybavení.
-* **Maření *hry*:** *Účastník* úmyslně narušuje nebo zdržuje zahájení, průběh nebo ukončení *hry* (např. odmítnutí rozehrávky).
+* **Maření *hry*:** *Účastník* úmyslně narušuje nebo zdržuje zahájení, průběh nebo ukončení *hry*.
 * **Narušení *prostoru*:** *Účastník* mimo *hráče* zasahuje během *hry* do *prostoru*.
 * **Omezení *ducha*:** *Účastník* aktivně omezuje *ducha* během *hry*.
 * **Nesportovní chování:** *Účastník* porušuje fair play, provokuje, uráží ostatní nebo záměrně narušuje sportovní průběh soutěže.

@@ -80,7 +80,7 @@ A set of *games*, including breaks.
 # *Game* States
 
 ## Immunity
-* **Condition:** If a *player* (or their *team*) is immune, they cannot be selected by the *Last Touch* rule. The consequence is the end of the *game*.
+* **Condition:** If a *player* (or their *team*) is immune, they cannot be selected by the Last Touch rule. The consequence is the end of the *game*.
 * **Expiration:** The ball is touching the bottom boundary of the *space*.
 
 ## Freeze
@@ -95,7 +95,7 @@ A set of *games*, including breaks.
 Initiation of a *game* by playing the ball.
 
 * **Condition:** The serving *player* allows the other *players* to take their positions and then plays the ball along a trajectory passing approximately through the vertical axis running through the center of the bottom boundary of the *space*.
-* **Consequence:** All *teams* gain *Immunity* when the ball is played, and the *team* of the serving *player* gains *Freeze* immediately after the ball is played, unless otherwise specified.
+* **Consequence:** All *teams* gain *immunity* when the ball is played, and the *team* of the serving *player* gains *freeze* immediately after the ball is played, unless otherwise specified.
 
 ## Last Touch
 * **Condition:** Determine the *player* who last touched the ball before the next touching of the ball with another object outside the *space*, other than a *ghost*, a *player*, gas, liquid, or the *space*.
@@ -109,15 +109,15 @@ Initiation of a *game* by playing the ball.
 
 # *Game* Interactions
 
-* **Condition:** *Player* A and *Player* B must be from different *teams*.
+* **Condition:** *Player* A and *player* B must be from different *teams*.
 
 ## Zapping
-* **Condition:** The ball touches *Player* A, then *Player* B, excluding the hands (from the wrist down), and then the bottom boundary of the *space*, without touching any other object in between, except for gas, liquid, or the interior of the *space*.
-* **Consequence:** *Player* B gains *Freeze*.
+* **Condition:** The ball touches *player* A, then *player* B, excluding the hands (from the wrist down), and then the bottom boundary of the *space*, without touching any other object in between, except for gas, liquid, or the interior of the *space*.
+* **Consequence:** *Player* B gains *freeze*.
 
 ## Shielding
-* **Condition:** The ball touches *Player* A while *Player* B simultaneously touches *Player* A, excluding the hands (from the wrist down). Both contacts must take place in the interior of the *space*.
-* **Consequence:** *Player* B gains *Immunity*.
+* **Condition:** The ball touches *player* A while *player* B simultaneously touches *player* A, excluding the hands (from the wrist down). Both contacts must take place in the interior of the *space*.
+* **Consequence:** *Player* B gains *immunity*.
 
 ---
 
@@ -128,9 +128,9 @@ Initiation of a *game* by playing the ball.
 * **Fouled:** The *team* restricted by the foul. Unless specified otherwise for a particular foul, all other *teams* in the *game* are considered fouled.
 
 ## Types
-* **Illegal Serve:** Violation of the condition of the *Serve* action.
-* **Immunity Violation:** Violation of the condition of one's own *Immunity* state.
-* **Illegal Unfreeze:** Violation of the condition of one's own *Freeze* state.
+* **Illegal Serve:** Violation of the condition of the *serve* action.
+* **Immunity Violation:** Violation of the condition of one's own *immunity* state.
+* **Illegal Unfreeze:** Violation of the condition of one's own *freeze* state.
 * **Traveling:** A *player* swims, walks, or runs while holding the ball in an upper limb (from the shoulder down).
 * **Delay of *Game*:** A *player* spends too long either entirely outside the interior of the *space* or holding the ball (approximately 5 seconds in either case), or a *team* prevents another *team* from touching the ball for too long (approximately 50 seconds).
 * **Illegal Contact:** A *player* holds, pushes, presses, or otherwise actively restricts an opponent's movement. The fouled *team* is restricted by this foul.
@@ -139,7 +139,7 @@ Initiation of a *game* by playing the ball.
 ## Penalties
 * **Immediate Consequence:** Each fouled *team* gains *Immunity*.
 * **End of the *Game*:** If the ball is touching the bottom boundary of the *space*, the *game* ends. If all fouled *teams* have also fouled, the *game* continues unchanged.
-* **Consequence:** During the *Serve* of the next *game* in the same *round*, the fouled *teams* gain *Immunity* when the ball is played, and all fouling *teams* gain *Freeze* immediately after the ball is played. The first non-eliminated *player* from among the fouling *teams* becomes the server.
+* **Consequence:** During the *serve* of the next *game* in the same *round*, the fouled *teams* gain *immunity* when the ball is played, and all fouling *teams* gain *freeze* immediately after the ball is played. The first non-eliminated *player* from among the fouling *teams* becomes the server.
 * **Major Penalty:** An intentional foul results in the elimination of the *player* who committed it from the current *round*.
 
 ---
@@ -150,7 +150,7 @@ Disciplinary fouls are assessed and penalized regardless of whether a *game* or 
 
 ## Types
 * **Dangerous Conduct:** A *participant* intentionally or through gross negligence endangers the health of people or damages game equipment.
-* **Obstructing the *Game*:** A *participant* intentionally disrupts or delays the start, course, or end of a *game* (e.g. refusing to perform a *Serve*).
+* **Obstructing the *Game*:** A *participant* intentionally disrupts or delays the start, course, or end of a *game*.
 * ***Space* Interference:** A *participant* who is not a *player* intrudes into the *space* during a *game*.
 * ***Ghost* Restriction:** A *participant* actively restricts a *ghost* during a *game*.
 * **Unsportsmanlike Conduct:** A *participant* violates fair play, provokes or insults others, or intentionally disrupts the sporting course of the competition.
