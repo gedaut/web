@@ -65,7 +65,7 @@ Objem ohraničený spodní a boční hranicí včetně jejich objemů, jehož vn
 ## *Hra*
 Základní hrací jednotka, během níž se vyhodnocují *herní* stavy, akce, interakce a fauly.
 
-* **Začátek:** Zahájení vhazováním, které v předchozí *hře* téhož *kola* provádí první vyřazený *hráč* nebo *duch*, který provedl záchranu. Není-li stanoveno jinak.
+* **Začátek:** Zahájení vhazováním, které v předchozí *hře* téhož *kola* provádí první vyřazený *hráč* nebo *duch*, který provedl záchranu, není-li stanoveno jinak.
 * **Vhazování:** Osoba odehraje míč zvenčí *prostoru* tak, aby se dotkl spodní hranice *prostoru*, tímto dotekem začne *hra*.
 * **Konec:** Vyřazení *hráče* z kola nebo technické přerušení. *Hráči* ztratí své stavy. Vyřazení *hráči* se stávají *duchy*.
 
