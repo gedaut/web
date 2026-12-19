@@ -46,10 +46,10 @@ Míč musí být vyroben z vhodného materiálu a naplněn vzduchem na přiměř
 Fyzická osoba účastnící se v nejširším kontextu soutěže.
 
 ## *Hráč*
-Účastník a jeho vybavení hrající v aktuální *hře*.
+Účastník (s vybavením) hrající v aktuální *hře*.
 
 ## *Duch*
-Účastník a jeho vybavení určený jako duch v aktuálním *kole*.
+Účastník (s vybavením) určený jako duch v aktuálním *kole*.
 
 * **Zánik:** Byli vyřazeni všichni *hráči* jeho *týmu*.
 

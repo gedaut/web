@@ -46,10 +46,10 @@ The ball must be made of a suitable material and inflated with air to an appropr
 A natural person participating in the competition in the broadest sense.
 
 ## *Player*
-A *participant*, together with their equipment, who is playing in the current *game*.
+A *participant* (with equipment) who is playing in the current *game*.
 
 ## *Ghost*
-A *participant*, together with their equipment, designated as a *ghost* in the current *round*.
+A *participant* (with equipment) designated as a *ghost* in the current *round*.
 
 * **End:** All *players* on their *team* have been eliminated.
 
