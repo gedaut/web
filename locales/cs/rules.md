@@ -137,7 +137,7 @@ Zahájení *hry* odehráním míče.
 
 ## Tresty
 * **Okamžitý důsledek:** Každý faulovaný *tým* získává stav imunita.
-* **Konec *hry*:** Dotýka-li se míč spodní hranice *prostoru*, končí hra. Pokud všechny faulované *týmy* zároveň faulovaly, *hra* pokračuje beze změny.
+* **Konec *hry*:** Dotýka-li se míč spodní hranice *prostoru*, končí hra.
 * **Následek:** Při rozehrávce následující *hry* téhož *kola* získávají faulované *týmy* při odehrání stav imunita a všechny faulující *týmy* získávají ihned po odehrání stav zmražení. První nevyřazený faulující *hráč* se stává rozehrávajícím.
 * **Vyšší:** Úmyslný faul znamená vyřazení faulujícího *hráče* z daného *kola*.
 

@@ -138,7 +138,7 @@ Initiation of a *game* by playing the ball.
 
 ## Penalties
 * **Immediate Consequence:** Each fouled *team* gains *Immunity*.
-* **End of the *Game*:** If the ball is touching the bottom boundary of the *space*, the *game* ends. If all fouled *teams* have also fouled, the *game* continues unchanged.
+* **End of the *Game*:** If the ball is touching the bottom boundary of the *space*, the *game* ends.
 * **Consequence:** During the *serve* of the next *game* in the same *round*, the fouled *teams* gain *immunity* when the ball is played, and all fouling *teams* gain *freeze* immediately after the ball is played. The first non-eliminated *player* from among the fouling *teams* becomes the server.
 * **Major Penalty:** An intentional foul results in the elimination of the *player* who committed it from the current *round*.
 
