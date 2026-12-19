@@ -57,10 +57,10 @@ A *participant*, together with their equipment, designated as a *ghost* in the c
 A group consisting of one or more *participants*.
 
 ## *Space*
-A volume bounded by a bottom boundary and side boundaries, including the volumes of those boundaries. The interior of the *space* excludes these boundary volumes.
+A volume bounded by a bottom boundary and a side boundary, including the volumes of those boundaries. The interior of the *space* excludes these boundary volumes.
 
 * **Bottom boundary:** The water surface or the ground, including the volume below it.
-* **Side boundary:** A wall or boundary line, including the volume above and below it.
+* **Side boundary:** The wall or boundary line, including the volume above and below it.
 
 ## *Game*
 The basic playing unit during which *game* states, actions, interactions, and fouls are evaluated.
@@ -85,7 +85,7 @@ A set of *games*, including breaks.
 
 ## Freeze
 * **Condition:** If a *player* (or their *team*) is frozen, they must not touch the ball with an upper limb (from the shoulder down).
-* **Expiration:** The ball is touching a side boundary of the *space* or another *player*.
+* **Expiration:** The ball is touching the side boundary of the *space* or another *player*.
 
 ---
 
