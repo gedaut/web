@@ -51,7 +51,7 @@ A *participant* (with equipment) who is playing in the current *game*.
 ## *Ghost*
 A *participant* (with equipment) designated as a *ghost* in the current *round*.
 
-* **Expiration:** All *players* on their *team* have been eliminated.
+* **Expiration:** The start of a *game* after all *players* on their *team* have been eliminated.
 
 ## *Team*
 A group consisting of one or more *participants*.
@@ -65,7 +65,7 @@ A volume bounded by a bottom boundary and a side boundary, including the volumes
 ## *Game*
 The basic playing unit during which *game* states, actions, interactions, and fouls are evaluated.
 
-* **Start:** A *game* begins with a *throw-in* performed by the first *player* eliminated in the preceding *game* of the same *round*, or by a *ghost* who made a *save*, unless otherwise specified.
+* **Start:** Initiation by a serve, otherwise by a throw-in by the *ghost* who ended the previous game by their own elimination or by a save, otherwise by a technical stoppage.
 * **Throw-in:** A person outside the *space* plays the ball so that it touches the bottom boundary of the *space*. This contact starts the *game*.
 * **End:** A *game* ends when a *player* is eliminated from the *round* or due to a technical stoppage. *Players* lose their states. Eliminated *players* become *ghosts*.
 
