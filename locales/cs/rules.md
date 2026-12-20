@@ -51,10 +51,12 @@ Fyzická osoba účastnící se v nejširším kontextu soutěže.
 ## *Duch*
 Účastník (s vybavením) určený jako duch v aktuálním *kole*.
 
-* **Zánik:** Začátek *hry* po vyřazení všech *hráčů* jeho *týmu*.
+* **Zánik:** Začátek *hry* po vyřazení jeho *týmu*.
 
 ## *Tým*
 Seskupení jednoho nebo více *účastníků*.
+
+* **Vyřazení:** Byli vyřazeni všichni jeho *hráči*.
 
 ## *Prostor*
 Objem ohraničený spodní a boční hranicí včetně jejich objemů, jehož vnitřek tyto objemy nezahrnuje.
@@ -73,7 +75,7 @@ Základní hrací jednotka, během níž se vyhodnocují *herní* stavy, akce, i
 Soubor her (s přestávkami).
 
 * **Začátek:** Zahájení první *hry*.
-* **Konec:** Zbývá jeden nebo žádný *tým*.
+* **Konec:** Vyřazením celého předposledního *týmu*.
 
 ---
 

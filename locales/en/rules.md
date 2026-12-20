@@ -51,10 +51,12 @@ A *participant* (with equipment) who is playing in the current *game*.
 ## *Ghost*
 A *participant* (with equipment) designated as a *ghost* in the current *round*.
 
-* **Expiration:** The start of a *game* after all *players* on their *team* have been eliminated.
+* **Expiration:** The start of a *game* after the elimination of its *team*.
 
 ## *Team*
 A group consisting of one or more *participants*.
+
+* **Elimination:** All its *players* have been eliminated.
 
 ## *Space*
 A volume bounded by a bottom boundary and a side boundary, including the volumes of those boundaries. The interior of the *space* excludes these boundary volumes.
@@ -73,7 +75,7 @@ The basic playing unit during which *game* states, actions, interactions, and fo
 A set of *games*, including breaks.
 
 * **Start:** The start of the first *game*.
-* **End:** Only one or no *teams* remain.
+* **End:** Elimination of the second-to-last *team*.
 
 ---
 
