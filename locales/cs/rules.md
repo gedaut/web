@@ -133,7 +133,7 @@ Zahájení *hry* odehráním míče.
 * **Dotknutí imunity:** Porušení podmínky svého stavu imunita.
 * **Zakázané odmražení:** Porušení podmínky svého stavu zmražení.
 * **Pohyb s míčem:** *Hráč* plave, chodí nebo běhá s míčem v horní končetině (od ramene dolů).
-* **Zdržování *hry*:** *Hráč* je dlouho buď celým tělem mimo vnitřek *prostoru*, nebo drží míč (obojí přibližně 5 sekund), nebo *tým* dlouho neumožní jinému *týmu* dotknout se míče (přibližně 50 sekund).
+* **Zdržování *hry*:** *Hráč* je dlouho buď celým tělem mimo vnitřek *prostoru*, nebo drží míč (obojí přibližně 5 sekund), nebo dlouho neumožní jinému *týmu* dotknout se míče (přibližně 50 sekund).
 * **Nedovolený kontakt:** *Hráč* drží, strká, přitlačuje nebo jinak aktivně omezuje soupeře v pohybu. Faulovaný *tým* je omezen tímto faulem.
 * **Zasažení očí:** *Hráč* použije jakoukoli látku tak, aby se dostala do očí soupeře. Faulovaný *tým* je omezen tímto faulem.
 

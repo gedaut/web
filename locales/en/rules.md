@@ -133,7 +133,7 @@ Initiation of a *game* by playing the ball.
 * **Immunity Violation:** Violation of the condition of one's own immunity state.
 * **Forbidden Unfreeze:** Violation of the condition of one's own freeze state.
 * **Traveling:** A *player* swims, walks, or runs with the ball in an upper limb (from the shoulder down).
-* **Delay of *Game*:** A *player* remains for a long time either entirely outside the interior of the *space* or holding the ball (approximately 5 seconds in either case), or a *team* does not allow another *team* to touch the ball for a long time (approximately 50 seconds).
+* **Delay of *Game*:** A *player* remains for a long time either entirely outside the interior of the *space* or holding the ball (approximately 5 seconds in either case), or does not allow another *team* to touch the ball for a long time (approximately 50 seconds).
 * **Illegal Contact:** A *player* holds, pushes, presses, or otherwise actively restricts an opponent's movement. The fouled *team* is restricted by this foul.
 * **Eye Contamination:** A *player* uses any substance in such a way that it gets into an opponent's eyes. The fouled *team* is restricted by this foul.
 
