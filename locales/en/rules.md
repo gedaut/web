@@ -82,7 +82,7 @@ A set of *games* (including breaks).
 # *Game* States
 
 ## Shield
-* **Condition:** If a *player* (or their *team*) has shield, they must not be selected by the Last Touch rule. The consequence is the end of the *game*.
+* **Condition:** If a *player* (or their *team*) has shield, they must not be selected by the Last Touch rule; otherwise, the only consequence of that rule is the end of the *game*.
 * **Expiration:** The ball is touching the bottom boundary of the *space*.
 
 ## Bind

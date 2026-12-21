@@ -82,7 +82,7 @@ Soubor *her* (s přestávkami).
 # *Herní* stavy
 
 ## Imunita
-* **Podmínka:** Pokud je *hráč* (nebo jeho *tým*) imunní, nesmí být určeným pravidlem posledního doteku, následkem je konec *hry*.
+* **Podmínka:** Pokud je *hráč* (nebo jeho *tým*) imunní, nesmí být určen pravidlem posledního doteku, jinak je následkem tohoto pravidla pouze konec *hry*.
 * **Zánik:** Míč se dotýká spodní hranice *prostoru*.
 
 ## Zmražení
