@@ -61,8 +61,8 @@ A group consisting of one or more *participants*.
 ## *Space*
 A volume bounded by a bottom boundary and a side boundary, including the volumes of those boundaries. The interior of the *space* excludes these boundary volumes.
 
-* **Bottom boundary:** The water surface or the ground, including the volume below it.
 * **Side boundary:** The wall or boundary line, including the volume above and below it.
+* **Bottom boundary:** The water surface or the ground bounded by the side boundary, including the volume below it.
 
 ## *Game*
 The basic playing unit during which *game* states, actions, interactions, and fouls are evaluated.
@@ -80,13 +80,14 @@ A set of *games* (including breaks).
 ---
 
 # *Game* States
+A *team’s* state applies to all its *players*.
 
 ## Shield
-* **Condition:** If a *player* (or their *team*) has shield, they must not be selected by the Last Touch rule; otherwise, the only consequence of that rule is the end of the *game*.
-* **Expiration:** The ball is touching the bottom boundary of the *space*.
+* **Condition:** If a *player* has shield, they must not be selected by the Last Touch rule.
+* **Expiration:** The ball is touching the bottom boundary of the *space*, or immediately after the consequence of the Last Touch rule is evaluated.
 
 ## Bind
-* **Condition:** If a *player* (or their *team*) has bind, they must not touch the ball with an upper limb (from the shoulder down).
+* **Condition:** If a *player* has bind, they must not touch the ball with an upper limb (from the shoulder down).
 * **Expiration:** The ball is touching the side boundary of the *space* or another *player*.
 
 ---
@@ -100,8 +101,8 @@ Initiation of a *game* by playing the ball.
 * **Consequence:** All *teams* gain shield when the ball is played, and the *team* of the serving *player* gains bind immediately after the ball is played, unless otherwise specified.
 
 ## Last Touch
-* **Condition:** Determine the *player* who last touched the ball before the next touching of the ball with another object outside the *space*, other than a *ghost* and a *player*.
-* **Consequence:** This *player* is eliminated from the *round*, unless otherwise specified. If the touch is disputed or nonexistent, a technical stoppage occurs.
+* **Condition:** Determine the *player* who last touched the ball before the ball, entirely outside the *space*, touches an object other than a *ghost* or a *player*.
+* **Consequence:** If no *player* can be determined, a technical stoppage occurs; otherwise a *player* without shield is eliminated from the *round*.
 
 ## Save
 * **Condition:** A *ghost* takes control of the ball (by touching it repeatedly or continuously for approximately 1 second).
@@ -140,7 +141,7 @@ Initiation of a *game* by playing the ball.
 ## Penalties
 * **Immediate Consequence:** Each fouled *team* gains shield.
 * **End of the *Game*:** The *game* ends when the shield state expires.
-* **Consequence:** During the serve of the next *game* in the same *round*, the fouled *teams* gain shield when the ball is played, and all fouling *teams* gain bind immediately after the ball is played. The first non-eliminated *player* from among the fouling *teams* becomes the server.
+* **Consequence:** During the serve of the next *game* in the same *round*, the fouled *teams* gain shield when the ball is played, and all fouling *teams* gain bind immediately after the ball is played. The non-eliminated *player* who committed a foul first becomes the server.
 * **Major Penalty:** An intentional foul results in the elimination of the *player* who committed it from the current *round*.
 
 ---
