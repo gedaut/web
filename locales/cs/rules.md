@@ -112,13 +112,13 @@ Zahájení *hry* odehráním míče.
 # *Herní* interakce
 * **Podmínka:** *Hráč* A a *hráč* B musí být z jiného *týmu*.
 
-## Vybití
-* **Podmínka:** Míč se dotkne *hráče* A, následně *hráče* B s výjimkou rukou (od zápěstí dolů) a poté spodní hranice *prostoru* bez mezidoteku s jiným objektem kromě plynu, kapaliny a vnitřku *prostoru*.
-* **Následek:** *Hráč* B získává stav zmražení.
-
 ## Stínění
 * **Podmínka:** Míč se dotýká *hráče* A a současně se *hráč* B s výjimkou rukou (od zápěstí dolů) dotýká *hráče* A. Oba doteky musí probíhat ve vnitřku *prostoru*.
 * **Následek:** *Hráč* B získává stav imunita.
+
+## Vybití
+* **Podmínka:** Míč se dotkne *hráče* A, následně *hráče* B s výjimkou rukou (od zápěstí dolů) a poté spodní hranice *prostoru* bez mezidoteku s jiným objektem kromě plynu, kapaliny a vnitřku *prostoru*.
+* **Následek:** *Hráč* B získává stav zmražení.
 
 ---
 
