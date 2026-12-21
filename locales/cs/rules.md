@@ -126,7 +126,7 @@ Zahájení *hry* odehráním míče.
 
 ## *Týmy*
 * **Faulující:** *Tým*, který se dopustil faulu.
-* **Faulovaný:** *Tým*, který byl omezen faulem. Pokud u konkrétního faulu není uvedeno jinak, faulovanými jsou všichni ostatní *týmy* ve *hře*.
+* **Faulovaný:** *Tým*, který byl omezen faulem. Pokud u konkrétního faulu není uvedeno jinak, faulovanými jsou všechny ostatní *týmy* ve *hře*.
 
 ## Druhy
 * **Nesprávná rozehrávka:** Porušení podmínky akce rozehrávka.
