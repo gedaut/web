@@ -61,8 +61,8 @@ Seskupení jednoho nebo více *účastníků*.
 ## *Prostor*
 Objem ohraničený spodní a boční hranicí včetně jejich objemů, jehož vnitřek tyto objemy nezahrnuje.
 
-* **Spodní hranice:** Hladina vody nebo zem včetně objemu pod ní.
 * **Boční hranice:** Stěna nebo hraniční čára včetně objemu nad a pod ní.
+* **Spodní hranice:** Hladina vody nebo zem ohraničena boční hranicí včetně objemu pod ní.
 
 ## *Hra*
 Základní hrací jednotka, během níž se vyhodnocují *herní* stavy, akce, interakce a fauly.
@@ -80,13 +80,14 @@ Soubor *her* (s přestávkami).
 ---
 
 # *Herní* stavy
+Stav *týmu* platí pro všechny jeho *hráče*.
 
 ## Imunita
-* **Podmínka:** Pokud je *hráč* (nebo jeho *tým*) imunní, nesmí být určen pravidlem posledního doteku, jinak je následkem tohoto pravidla pouze konec *hry*.
-* **Zánik:** Míč se dotýká spodní hranice *prostoru*.
+* **Podmínka:** Pokud je *hráč* imunní, nesmí být určen pravidlem posledního doteku.
+* **Zánik:** Míč se dotýká spodní hranice *prostoru* nebo hned po vyhodnocení následku posledního doteku.
 
 ## Zmražení
-* **Podmínka:** Pokud je *hráč* (nebo jeho *tým*) zmražený, nesmí se dotknout míče horní končetinou (od ramene dolů).
+* **Podmínka:** Pokud je *hráč* zmražený, nesmí se dotknout míče horní končetinou (od ramene dolů).
 * **Zánik:** Míč se dotýká boční hranice *prostoru* nebo jiného *hráče*.
 
 ---
@@ -100,8 +101,8 @@ Zahájení *hry* odehráním míče.
 * **Následek:** Všechny *týmy* získávají při odehrání stav imunita a *tým* rozehrávajícího *hráče* získává ihned po odehrání stav zmražení, není-li stanoveno jinak.
 
 ## Poslední dotek
-* **Podmínka:** Určí se *hráč*, který se míče dotkl jako poslední před následujícím dotýkáním míče s jiným objektem mimo *prostor* kromě *ducha* a *hráče*.
-* **Následek:** Tento *hráč* je vyřazen z *kola*, není-li stanoveno jinak. V případě sporného nebo žádného doteku nastane technické přerušení.
+* **Podmínka:** Určí se *hráč*, který se míče dotkl jako poslední před tím, než se míč zcela mimo *prostor* dotkne jiného objektu kromě *ducha* a *hráče*.
+* **Následek:** Nelze-li *hráče* určit, nastane technické přerušení, jinak je neimunní *hráč* vyřazen z *kola*.
 
 ## Záchrana
 * **Podmínka:** *Duch* zpracuje míč (dotkne se ho opakovaně nebo souvisle po dobu přibližně 1 sekundy).
@@ -130,8 +131,8 @@ Zahájení *hry* odehráním míče.
 
 ## Druhy
 * **Nesprávná rozehrávka:** Porušení podmínky akce rozehrávka.
-* **Dotknutí imunity:** Porušení podmínky svého stavu imunita.
-* **Zakázané odmražení:** Porušení podmínky svého stavu zmražení.
+* **Porušení imunity:** Porušení podmínky svého stavu imunita.
+* **Porušení zmražení:** Porušení podmínky svého stavu zmražení.
 * **Pohyb s míčem:** *Hráč* plave, chodí nebo běhá s míčem v horní končetině (od ramene dolů).
 * **Zdržování *hry*:** *Hráč* je dlouho buď celým tělem mimo vnitřek *prostoru*, nebo drží míč (obojí přibližně 5 sekund), nebo dlouho neumožní jinému *týmu* dotknout se míče (přibližně 50 sekund).
 * **Nedovolený kontakt:** *Hráč* drží, strká, přitlačuje nebo jinak aktivně omezuje soupeře v pohybu. Faulovaný *tým* je omezen tímto faulem.
@@ -140,7 +141,7 @@ Zahájení *hry* odehráním míče.
 ## Tresty
 * **Okamžitý důsledek:** Každý faulovaný *tým* získává stav imunita.
 * **Konec *hry*:** *Hra* končí zánikem imunity.
-* **Následek:** Při rozehrávce následující *hry* téhož *kola* získávají faulované *týmy* při odehrání stav imunita a všechny faulující *týmy* získávají ihned po odehrání stav zmražení. První nevyřazený faulující *hráč* se stává rozehrávajícím.
+* **Následek:** Při rozehrávce následující *hry* téhož *kola* získávají faulované *týmy* při odehrání stav imunita a všechny faulující *týmy* získávají ihned po odehrání stav zmražení. Rozehrávajícím se stává nevyřazený *hráč*, který se faulu dopustil jako první.
 * **Vyšší:** Úmyslný faul znamená vyřazení faulujícího *hráče* z daného *kola*.
 
 ---
