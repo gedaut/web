@@ -100,7 +100,7 @@ Zahájení *hry* odehráním míče.
 * **Následek:** Všechny *týmy* získávají při odehrání stav imunita a *tým* rozehrávajícího *hráče* získává ihned po odehrání stav zmražení, není-li stanoveno jinak.
 
 ## Poslední dotek
-* **Podmínka:** Určí se *hráč*, který se míče dotkl jako poslední před následujícím dotýkáním míče s jiným objektem mimo *prostor* kromě *ducha*, *hráče*, plynu, kapaliny a *prostoru*.
+* **Podmínka:** Určí se *hráč*, který se míče dotkl jako poslední před následujícím dotýkáním míče s jiným objektem mimo *prostor* kromě *ducha* a *hráče*.
 * **Následek:** Tento *hráč* je vyřazen z *kola*, není-li stanoveno jinak. V případě sporného nebo žádného doteku nastane technické přerušení.
 
 ## Záchrana
@@ -117,7 +117,7 @@ Zahájení *hry* odehráním míče.
 * **Následek:** *Hráč* B získává stav imunita.
 
 ## Vybití
-* **Podmínka:** Míč se dotkne *hráče* A, následně *hráče* B s výjimkou rukou (od zápěstí dolů) a poté spodní hranice *prostoru* bez mezidoteku s jiným objektem kromě plynu, kapaliny a vnitřku *prostoru*.
+* **Podmínka:** Míč se dotkne *hráče* A, následně *hráče* B s výjimkou rukou (od zápěstí dolů) a poté spodní hranice *prostoru* bez mezidoteku s jiným *hráčem* nebo hranicí *prostoru*.
 * **Následek:** *Hráč* B získává stav zmražení.
 
 ---

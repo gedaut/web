@@ -100,7 +100,7 @@ Initiation of a *game* by playing the ball.
 * **Consequence:** All *teams* gain shield when the ball is played, and the *team* of the serving *player* gains bind immediately after the ball is played, unless otherwise specified.
 
 ## Last Touch
-* **Condition:** Determine the *player* who last touched the ball before the next touching of the ball with another object outside the *space*, other than a *ghost*, a *player*, gas, liquid, or the *space*.
+* **Condition:** Determine the *player* who last touched the ball before the next touching of the ball with another object outside the *space*, other than a *ghost* and a *player*.
 * **Consequence:** This *player* is eliminated from the *round*, unless otherwise specified. If the touch is disputed or nonexistent, a technical stoppage occurs.
 
 ## Save
@@ -117,7 +117,7 @@ Initiation of a *game* by playing the ball.
 * **Consequence:** *Player* B gains shield.
 
 ## Chain
-* **Condition:** The ball touches *player* A, then *player* B, excluding the hands (from the wrist down), and then the bottom boundary of the *space*, without touching any other object in between, except for gas, liquid, or the interior of the *space*.
+* **Condition:** The ball touches *player* A, then *player* B, excluding the hands (from the wrist down), and then the bottom boundary of the *space*, without touching another *player* or the boundary of the *space* in between.
 * **Consequence:** *Player* B gains bind.
 
 ---
