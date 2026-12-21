@@ -81,12 +81,12 @@ A set of *games* (including breaks).
 
 # *Game* States
 
-## AAA
-* **Condition:** If a *player* (or their *team*) is AAA, they must not be selected by the Last Touch rule. The consequence is the end of the *game*.
+## Shield
+* **Condition:** If a *player* (or their *team*) has shield, they must not be selected by the Last Touch rule. The consequence is the end of the *game*.
 * **Expiration:** The ball is touching the bottom boundary of the *space*.
 
-## BBB
-* **Condition:** If a *player* (or their *team*) is BBB, they must not touch the ball with an upper limb (from the shoulder down).
+## Bind
+* **Condition:** If a *player* (or their *team*) has bind, they must not touch the ball with an upper limb (from the shoulder down).
 * **Expiration:** The ball is touching the side boundary of the *space* or another *player*.
 
 ---
@@ -97,7 +97,7 @@ A set of *games* (including breaks).
 Initiation of a *game* by playing the ball.
 
 * **Condition:** The serving *player* allows the other *players* to take their positions and then plays the ball along a trajectory passing approximately through the vertical axis running through the center of the bottom boundary of the *space*.
-* **Consequence:** All *teams* gain AAA when the ball is played, and the *team* of the serving *player* gains BBB immediately after the ball is played, unless otherwise specified.
+* **Consequence:** All *teams* gain shield when the ball is played, and the *team* of the serving *player* gains bind immediately after the ball is played, unless otherwise specified.
 
 ## Last Touch
 * **Condition:** Determine the *player* who last touched the ball before the next touching of the ball with another object outside the *space*, other than a *ghost*, a *player*, gas, liquid, or the *space*.
@@ -112,13 +112,13 @@ Initiation of a *game* by playing the ball.
 # *Game* Interactions
 * **Condition:** *Player* A and *player* B must be from different *teams*.
 
-## CCC
+## Fuse
 * **Condition:** The ball touches *player* A while *player* B simultaneously touches *player* A, excluding the hands (from the wrist down). Both contacts must take place in the interior of the *space*.
-* **Consequence:** *Player* B gains AAA.
+* **Consequence:** *Player* B gains shield.
 
-## DDD
+## Chain
 * **Condition:** The ball touches *player* A, then *player* B, excluding the hands (from the wrist down), and then the bottom boundary of the *space*, without touching any other object in between, except for gas, liquid, or the interior of the *space*.
-* **Consequence:** *Player* B gains BBB.
+* **Consequence:** *Player* B gains bind.
 
 ---
 
@@ -130,17 +130,17 @@ Initiation of a *game* by playing the ball.
 
 ## Types
 * **Incorrect Serve:** Violation of the condition of the serve action.
-* **AAA Violation:** Violation of the condition of one's own AAA state.
-* **BBB Violation:** Violation of the condition of one's own BBB state.
+* **Shield Violation:** Violation of the condition of one's own shield state.
+* **Bind Violation:** Violation of the condition of one's own bind state.
 * **Traveling:** A *player* swims, walks, or runs with the ball in an upper limb (from the shoulder down).
 * **Delay of *Game*:** A *player* remains for a long time either entirely outside the interior of the *space* or holding the ball (approximately 5 seconds in either case), or does not allow another *team* to touch the ball for a long time (approximately 50 seconds).
 * **Illegal Contact:** A *player* holds, pushes, presses, or otherwise actively restricts an opponent's movement. The fouled *team* is restricted by this foul.
 * **Eye Contamination:** A *player* uses any substance in such a way that it gets into an opponent's eyes. The fouled *team* is restricted by this foul.
 
 ## Penalties
-* **Immediate Consequence:** Each fouled *team* gains AAA.
-* **End of the *Game*:** The *game* ends when AAA expires.
-* **Consequence:** During the serve of the next *game* in the same *round*, the fouled *teams* gain AAA when the ball is played, and all fouling *teams* gain BBB immediately after the ball is played. The first non-eliminated *player* from among the fouling *teams* becomes the server.
+* **Immediate Consequence:** Each fouled *team* gains shield.
+* **End of the *Game*:** The *game* ends when the shield state expires.
+* **Consequence:** During the serve of the next *game* in the same *round*, the fouled *teams* gain shield when the ball is played, and all fouling *teams* gain bind immediately after the ball is played. The first non-eliminated *player* from among the fouling *teams* becomes the server.
 * **Major Penalty:** An intentional foul results in the elimination of the *player* who committed it from the current *round*.
 
 ---
