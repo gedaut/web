@@ -64,12 +64,17 @@ Objem ohraničený spodní a boční hranicí včetně jejich objemů, jehož vn
 * **Boční hranice:** Stěna nebo hraniční čára včetně objemu nad a pod ní.
 * **Spodní hranice:** Hladina vody nebo zem ohraničena boční hranicí včetně objemu pod ní.
 
+## *Objekt*
+*Prostor* nebo hmota pevného skupenství kromě aerosolu.
+
+* **Dotek:** Kdyby si hmota nepřekážela, objemy by se v příštím okamžiku protínaly.
+
 ## *Hra*
 Základní hrací jednotka, během níž se vyhodnocují *herní* stavy, akce, interakce a fauly.
 
 * **Začátek:** Zahájení rozehrávkou, jinak vhazováním *ducha*, který předchozí *hru* ukončil svým vyřazením nebo záchranou, jinak technickým přerušením.
 * **Vhazování:** Osoba odehraje míč zvenčí *prostoru* tak, aby se dotkl spodní hranice *prostoru*, tímto dotekem začne *hra*.
-* **Konec:** Vyřazení *hráče* z *kola* nebo technické přerušení. *Hráči* ztratí své stavy. Vyřazení *hráči* se stávají *duchy*.
+* **Konec:** Nastává i vyřazením *hráče* z *kola* nebo technickým přerušením. *Hráči* ztratí své stavy. Vyřazení *hráči* se stávají *duchy*.
 
 ## *Kolo*
 Soubor *her* (s přestávkami).
@@ -83,11 +88,11 @@ Soubor *her* (s přestávkami).
 Stav *týmu* platí pro všechny jeho *hráče*.
 
 ## Imunita
-* **Požadavek:** Nesmí být určen pravidlem posledního doteku.
-* **Zánik:** Míč se dotýká spodní hranice *prostoru* nebo hned po vyhodnocení následku posledního doteku.
+* **Požadavek:** *Hráč* nesmí být určen pravidlem posledního doteku.
+* **Zánik:** Míč se dotýká spodní hranice *prostoru* nebo po vyhodnocení posledního doteku.
 
 ## Zmražení
-* **Požadavek:** Nesmí se dotknout míče horní končetinou (od ramene dolů).
+* **Požadavek:** *Hráč* se nesmí dotknout míče horní končetinou (od ramene dolů).
 * **Zánik:** Míč se dotýká boční hranice *prostoru* nebo jiného *hráče*.
 
 ---
@@ -98,11 +103,12 @@ Stav *týmu* platí pro všechny jeho *hráče*.
 Zahájení *hry* odehráním míče.
 
 * **Požadavek:** Rozehrávající *hráč* umožní ostatním *hráčům* zaujmout postavení a následně odehraje míč s trajektorií přibližně přes svislou osu procházející středem spodní hranice *prostoru*.
-* **Následek:** Všechny *týmy* získávají při odehrání stav imunita a *tým* rozehrávajícího *hráče* získává ihned po odehrání stav zmražení, není-li stanoveno jinak.
+* **Následek:** Všechny *týmy* získávají při odehrání stav imunita a *tým* rozehrávajícího *hráče* získává ihned po odehrání stav zmražení, není-li stanoveno jiné rozdělení stavů.
 
 ## Poslední dotek
-* **Spouštěč:** Určí se *hráč*, který se míče dotkl jako poslední před tím, než se míč zcela mimo *prostor* dotkne jiného objektu kromě *ducha* a *hráče*.
-* **Následek:** Nelze-li *hráče* určit, nastane technické přerušení, jinak je neimunní *hráč* vyřazen z *kola*.
+* **Spouštěč:** Míč se zcela mimo *prostor* dotkne *objektu* kromě *ducha* a *hráče*.
+* **Určený *hráč*:** Dotkl se míče jako poslední před spouštěčem. Nelze-li *hráče* určit, nastane technické přerušení.
+* **Následek:** Pokud je určený *hráč* v okamžiku určení neimunní, je vyřazen z *kola*.
 
 ## Záchrana
 * **Spouštěč:** *Duch* zpracuje míč (dotkne se ho opakovaně nebo souvisle po dobu přibližně 1 sekundy).
