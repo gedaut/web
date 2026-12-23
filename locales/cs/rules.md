@@ -9,7 +9,7 @@ Cílem je zůstat jako poslední *tým* v *kole*.
 ## Rozsah pravidel
 Pravidla definují průběh *kola* a *her*.
 
-Neřeší organizaci soutěže, rozhodčí, technické přerušení ani tresty a jiné záležitosti nad rámec *kola*.
+Neřeší organizaci soutěže, rozhodčí, technická přerušení ani tresty a jiné záležitosti nad rámec *kola*.
 
 ---
 
@@ -62,18 +62,18 @@ Seskupení jednoho nebo více *účastníků*.
 Objem ohraničený spodní a boční hranicí včetně jejich objemů, jehož vnitřek tyto objemy nezahrnuje.
 
 * **Boční hranice:** Stěna nebo hraniční čára včetně objemu nad a pod ní.
-* **Spodní hranice:** Hladina vody nebo zem ohraničena boční hranicí včetně objemu pod ní.
+* **Spodní hranice:** Hladina vody nebo zem ohraničená boční hranicí včetně objemu pod ní.
 
 ## *Objekt*
 *Prostor*, hmota pevného skupenství kromě aerosolu nebo hladina kapaliny.
 
-* **Dotek:** Kdyby si hmota nepřekážela, objemy by se v příštím okamžiku protínaly.
+* **Dotek:** Kdyby si hmoty nepřekážely, jejich objemy by se v příštím okamžiku protínaly.
 
 ## *Hra*
 Základní hrací jednotka. *Herní* stavy, akce, interakce a fauly vznikají, vyhodnocují se a nejpozději s jejím koncem zanikají, není-li stanoveno jinak.
 
 * **Začátek:** Zahájení rozehrávkou, jinak vhazováním *ducha*, který předchozí *hru* ukončil svým vyřazením nebo záchranou, jinak technickým přerušením.
-* **Vhazování:** Osoba odehraje míč zvenčí *prostoru* tak, aby se dotkl spodní hranice *prostoru*, tímto dotekem začne *hra*.
+* **Vhazování:** Osoba odehraje míč zvenčí *prostoru* tak, aby se dotkl spodní hranice *prostoru*. Tímto dotekem začne *hra*.
 * **Konec:** Nastává i vyřazením *hráče* z *kola* nebo technickým přerušením. Vyřazení *hráči* se stávají *duchy*.
 
 ## *Kolo*
@@ -89,7 +89,7 @@ Stav *týmu* platí pro všechny jeho *hráče*.
 
 ## Imunita
 * **Porušení:** *Hráč* je určen pravidlem posledního doteku.
-* **Zánik:** Míč se dotýká spodní hranice *prostoru* nebo již proběhlo vyhodnocení posledního doteku.
+* **Zánik:** Míč se dotýká spodní hranice *prostoru*.
 
 ## Zmražení
 * **Porušení:** *Hráč* se dotýká míče horní končetinou (od ramene dolů).
@@ -133,21 +133,21 @@ Zahájení *hry* odehráním míče.
 
 ## *Týmy*
 * **Faulující:** *Tým*, který se dopustil faulu.
-* **Faulovaný:** *Tým*, který byl omezen faulem. Pokud u konkrétního faulu není uvedeno jinak, faulovanými jsou všechny ostatní *týmy* ve *hře*.
+* **Faulovaný:** Každý jiný *tým*, u omezujícího faulu jen omezený *tým* tímto faulem.
 
 ## Druhy
-* **Nesprávná rozehrávka:** Porušení požadavku akce rozehrávka.
-* **Porušení imunity:** Porušení svého stavu imunita.
+* **Nesprávná rozehrávka (ukončující):** Porušení požadavku akce rozehrávka.
+* **Porušení imunity (ukončující):** Porušení svého stavu imunita.
 * **Porušení zmražení:** Porušení svého stavu zmražení.
 * **Pohyb s míčem:** *Hráč* plave, chodí nebo běhá s míčem v horní končetině (od ramene dolů).
 * **Zdržování *hry*:** *Hráč* je dlouho buď celým tělem mimo vnitřek *prostoru*, nebo drží míč (obojí přibližně 5 sekund), nebo dlouho neumožní jinému *týmu* dotknout se míče (přibližně 50 sekund).
-* **Nedovolený kontakt:** *Hráč* drží, strká, přitlačuje nebo jinak aktivně omezuje soupeře v pohybu. Faulovaný *tým* je omezen tímto faulem.
-* **Zasažení očí:** *Hráč* použije jakoukoli látku tak, aby se dostala do očí soupeře. Faulovaný *tým* je omezen tímto faulem.
+* **Nedovolený kontakt (omezující):** *Hráč* drží, strká, přitlačuje nebo jinak aktivně omezuje soupeře v pohybu.
+* **Zasažení očí (omezující):** *Hráč* použije jakoukoli látku tak, aby se dostala do očí soupeře.
 
 ## Tresty
 * **Úmyslný faul:** Faulující *hráč* je vyřazen z *kola* a následující body se neuplatní.
 * **Okamžitý důsledek:** Každý faulovaný *tým* získává stav imunita.
-* **Konec *hry*:** Zánikem imunity.
+* **Konec *hry*:** Zánikem takto udělené imunity; u ukončujícího faulu ihned.
 * **Následek:** Při rozehrávce následující *hry* získávají faulované *týmy* při odehrání stav imunita a všechny faulující *týmy* získávají ihned po odehrání stav zmražení. Rozehrávajícím se stává nevyřazený *hráč*, který se faulu dopustil jako první.
 
 ---
