@@ -65,19 +65,19 @@ A volume bounded by a bottom boundary and a side boundary, including the volumes
 * **Bottom boundary:** The water surface or the ground bounded by the side boundary, including the volume below it.
 
 ## *Object*
-*Space* or matter in a solid state, excluding aerosol.
+*Space*, matter in a solid state excluding aerosol, or the surface of a liquid.
 
 * **Touch:** If the matter did not obstruct itself, the volumes would intersect in the next instant.
 
 ## *Game*
-The basic playing unit during which *game* states, actions, interactions, and fouls are evaluated.
+The basic playing unit. *Game* states, actions, interactions, and fouls arise, are evaluated, and expire at the latest at its end, unless specified otherwise.
 
 * **Start:** Initiation by a serve, otherwise by a throw-in by the *ghost* who ended the previous *game* by their own elimination or by a save, otherwise by a technical stoppage.
 * **Throw-in:** A person outside the *space* plays the ball so that it touches the bottom boundary of the *space*. This contact starts the *game*.
-* **End:** Also occurs by the elimination of a *player* from the *round* or by a technical stoppage. *Players* lose their states. Eliminated *players* become *ghosts*.
+* **End:** Also occurs by the elimination of a *player* from the *round* or by a technical stoppage. Eliminated *players* become *ghosts*.
 
 ## *Round*
-A set of *games* (including breaks).
+A set of *games* (including breaks). No *game* consequences carry over into the next *round*.
 
 * **Start:** The start of the first *game*.
 * **End:** Elimination of the second-to-last *team*.
@@ -88,11 +88,11 @@ A set of *games* (including breaks).
 A *team’s* state applies to all its *players*.
 
 ## Shield
-* **Requirement:** The *player* must not be selected by the Last Touch rule.
-* **Expiration:** The ball is touching the bottom boundary of the *space*, or after the evaluation of the Last Touch.
+* **Violation:** The *player* is selected by the Last Touch rule.
+* **Expiration:** The ball is touching the bottom boundary of the *space*, or the evaluation of the Last Touch has already taken place.
 
 ## Bind
-* **Requirement:** The *player* must not touch the ball with an upper limb (from the shoulder down).
+* **Violation:** The *player* touches the ball with an upper limb (from the shoulder down).
 * **Expiration:** The ball is touching the side boundary of the *space* or another *player*.
 
 ---
@@ -137,18 +137,18 @@ Initiation of a *game* by playing the ball.
 
 ## Types
 * **Incorrect Serve:** Violation of the requirement of the serve action.
-* **Shield Violation:** Violation of the requirement of one's own shield state.
-* **Bind Violation:** Violation of the requirement of one's own bind state.
+* **Shield Violation:** Violation of one's own shield state.
+* **Bind Violation:** Violation of one's own bind state.
 * **Traveling:** A *player* swims, walks, or runs with the ball in an upper limb (from the shoulder down).
 * **Delay of *Game*:** A *player* remains for a long time either entirely outside the interior of the *space* or holding the ball (approximately 5 seconds in either case), or does not allow another *team* to touch the ball for a long time (approximately 50 seconds).
 * **Illegal Contact:** A *player* holds, pushes, presses, or otherwise actively restricts an opponent's movement. The fouled *team* is restricted by this foul.
 * **Eye Contamination:** A *player* uses any substance in such a way that it gets into an opponent's eyes. The fouled *team* is restricted by this foul.
 
 ## Penalties
+* **Intentional foul:** The fouling *player* is eliminated from the *round*, and the points below do not apply.
 * **Immediate Consequence:** Each fouled *team* gains shield.
-* **End of the *Game*:** The *game* ends when the shield state expires.
-* **Consequence:** During the serve of the next *game* in the same *round*, the fouled *teams* gain shield when the ball is played, and all fouling *teams* gain bind immediately after the ball is played. The non-eliminated *player* who committed a foul first becomes the server.
-* **Major Penalty:** An intentional foul results in the elimination of the *player* who committed it from the current *round*.
+* **End of the *Game*:** By the expiration of shield.
+* **Consequence:** During the serve of the next *game*, the fouled *teams* gain shield when the ball is played, and all fouling *teams* gain bind immediately after the ball is played. The non-eliminated *player* who committed a foul first becomes the server.
 
 ---
 
