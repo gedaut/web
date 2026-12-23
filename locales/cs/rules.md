@@ -48,15 +48,15 @@ Fyzická osoba účastnící se v nejširším kontextu soutěže.
 ## *Hráč*
 *Účastník* (s vybavením) hrající v aktuální *hře*.
 
-## *Duch*
-*Účastník* (s vybavením) určený jako *duch* v aktuálním *kole*.
-
-* **Zánik:** Začátek *hry* po vyřazení jeho *týmu*.
-
 ## *Tým*
 Seskupení jednoho nebo více *účastníků*.
 
 * **Vyřazení:** Byli vyřazeni všichni jeho *hráči*.
+
+## *Duch*
+*Účastník* (s vybavením) určený jako *duch* v aktuálním *kole*.
+
+* **Zánik:** Začátek *hry* po vyřazení jeho *týmu*.
 
 ## *Prostor*
 Objem ohraničený spodní a boční hranicí včetně jejich objemů, jehož vnitřek tyto objemy nezahrnuje.

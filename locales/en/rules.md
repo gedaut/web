@@ -48,15 +48,15 @@ A natural person participating in the competition in the broadest sense.
 ## *Player*
 A *participant* (with equipment) who is playing in the current *game*.
 
-## *Ghost*
-A *participant* (with equipment) designated as a *ghost* in the current *round*.
-
-* **Expiration:** The start of a *game* after the elimination of its *team*.
-
 ## *Team*
 A group consisting of one or more *participants*.
 
 * **Elimination:** All its *players* have been eliminated.
+
+## *Ghost*
+A *participant* (with equipment) designated as a *ghost* in the current *round*.
+
+* **Expiration:** The start of a *game* after the elimination of its *team*.
 
 ## *Space*
 A volume bounded by a bottom boundary and a side boundary, including the volumes of those boundaries. The interior of the *space* excludes these boundary volumes.
