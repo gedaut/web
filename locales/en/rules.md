@@ -69,6 +69,11 @@ A volume bounded by a bottom boundary and a side boundary, including the volumes
 
 * **Touch:** If the matter did not obstruct itself, the volumes would intersect in the next instant.
 
+## *Ball*
+The only ball being played with.
+
+* **out:** Entirely outside the *space*, touches an *object* other than a *ghost* or a *player*.
+
 ## *Game*
 The basic playing unit. *Game* states, actions, interactions, and fouls arise, are evaluated, and expire at the latest at its end, unless specified otherwise.
 
@@ -89,29 +94,29 @@ A *team’s* state applies to all its *players*.
 
 ## Shield
 * **Violation:** The *player* is selected by the Last Touch rule.
-* **Expiration:** The ball is touching the bottom boundary of the *space*, or the evaluation of the Last Touch has already taken place.
+* **Expiration:** The *ball* is touching the bottom boundary of the *space*, or after *ball* out.
 
 ## Bind
 * **Violation:** The *player* touches the ball with an upper limb (from the shoulder down).
-* **Expiration:** The ball is touching the side boundary of the *space* or another *player*.
+* **Expiration:** The *ball* is touching the side boundary of the *space* or another *player*.
 
 ---
 
 # *Game* Actions
 
 ## Serve
-Initiation of a *game* by playing the ball.
+Initiation of a *game* by playing the *ball*.
 
-* **Requirement:** The serving *player* allows the other *players* to take their positions and then plays the ball along a trajectory passing approximately through the vertical axis running through the center of the bottom boundary of the *space*.
+* **Requirement:** The serving *player* allows the other *players* to take their positions and then plays the *ball* along a trajectory passing approximately through the vertical axis running through the center of the bottom boundary of the *space*.
 * **Consequence:** All *teams* gain shield when the ball is played, and the *team* of the serving *player* gains bind immediately after the ball is played, unless a different distribution of states is specified.
 
 ## Last Touch
-* **Trigger:** The ball, entirely outside the *space*, touches an *object* other than a *ghost* or a *player*.
-* **Selected *player*:** Last touched the ball before the trigger. If no *player* can be determined, a technical stoppage occurs.
+* **Trigger:** *Ball* out.
+* **Selected *player*:** Last touched the *ball* before the trigger. If no *player* can be determined, a technical stoppage occurs.
 * **Consequence:** If the selected *player* does not have shield at the moment of selection, they are eliminated from the *round*.
 
 ## Save
-* **Trigger:** A *ghost* takes control of the ball (by touching it repeatedly or continuously for approximately 1 second).
+* **Trigger:** A *ghost* takes control of the *ball* (by touching it repeatedly or continuously for approximately 1 second).
 * **Consequence:** The *game* ends.
 
 ---
@@ -120,11 +125,11 @@ Initiation of a *game* by playing the ball.
 *Player* A and *player* B must be from different *teams*.
 
 ## Fuse
-* **Trigger:** The ball touches *player* A while *player* B simultaneously touches *player* A, excluding the hands (from the wrist down). Both contacts must take place in the interior of the *space*.
+* **Trigger:** The *ball* touches *player* A while *player* B simultaneously touches *player* A, excluding the hands (from the wrist down). Both contacts must take place in the interior of the *space*.
 * **Consequence:** *Player* B gains shield.
 
 ## Chain
-* **Trigger:** The ball touches *player* A, then *player* B, excluding the hands (from the wrist down), and then the bottom boundary of the *space*, without touching another *player* or the boundary of the *space* in between.
+* **Trigger:** The *ball* touches *player* A, then *player* B, excluding the hands (from the wrist down), and then the bottom boundary of the *space*, without touching another *player* or the boundary of the *space* in between.
 * **Consequence:** *Player* B gains bind.
 
 ---
@@ -133,16 +138,16 @@ Initiation of a *game* by playing the ball.
 
 ## *Teams*
 * **Fouling:** The *team* that committed the foul.
-* **Fouled:** The *team* restricted by the foul. Unless specified otherwise for a particular foul, all other *teams* in the *game* are considered fouled.
+* **Fouled:** Every other *team*; for a restricting foul, only the *team* restricted by that foul.
 
 ## Types
 * **Incorrect Serve:** Violation of the requirement of the serve action.
 * **Shield Violation:** Violation of one's own shield state.
 * **Bind Violation:** Violation of one's own bind state.
-* **Traveling:** A *player* swims, walks, or runs with the ball in an upper limb (from the shoulder down).
-* **Delay of *Game*:** A *player* remains for a long time either entirely outside the interior of the *space* or holding the ball (approximately 5 seconds in either case), or does not allow another *team* to touch the ball for a long time (approximately 50 seconds).
-* **Illegal Contact:** A *player* holds, pushes, presses, or otherwise actively restricts an opponent's movement. The fouled *team* is restricted by this foul.
-* **Eye Contamination:** A *player* uses any substance in such a way that it gets into an opponent's eyes. The fouled *team* is restricted by this foul.
+* **Traveling with the *Ball*:** A *player* swims, walks, or runs with the *ball* in an upper limb (from the shoulder down).
+* **Delay of *Game*:** A *player* remains for a long time either entirely outside the interior of the *space* or holding the *ball* (approximately 5 seconds in either case), or does not allow another *team* to touch the *ball* for a long time (approximately 50 seconds).
+* **Illegal Contact (restricting):** A *player* holds, pushes, presses, or otherwise actively restricts an opponent's movement.
+* **Eye Contamination (restricting):** A *player* uses any substance in such a way that it gets into an opponent's eyes.
 
 ## Penalties
 * **Intentional foul:** The fouling *player* is eliminated from the *round*, and the points below do not apply.

@@ -70,7 +70,7 @@ Objem ohraničený spodní a boční hranicí včetně jejich objemů, jehož vn
 * **Dotek:** Kdyby si hmoty nepřekážely, jejich objemy by se v příštím okamžiku protínaly.
 
 ## *Míč*
-Vybavení definované v sekci Herní vybavení.
+Jediný míč, se kterým se hraje.
 
 * **mimo:** Zcela mimo *prostor* se dotkne *objektu* kromě *ducha* a *hráče*.
 
@@ -94,7 +94,7 @@ Stav *týmu* platí pro všechny jeho *hráče*.
 
 ## Imunita
 * **Porušení:** *Hráč* je určen pravidlem posledního doteku.
-* **Zánik:** *Míč* se dotýká spodní hranice *prostoru* nebo již nastal *míč* mimo.
+* **Zánik:** *Míč* se dotýká spodní hranice *prostoru* nebo po *míči* mimo.
 
 ## Zmražení
 * **Porušení:** *Hráč* se dotýká míče horní končetinou (od ramene dolů).
