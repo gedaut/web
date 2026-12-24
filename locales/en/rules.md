@@ -61,7 +61,7 @@ A *participant* (with equipment) designated as a *ghost* in the current *round*.
 * **Expiration:** The start of a *game* after the elimination of its *team*.
 
 ## *Touch*
-Volumes would intersect in the next instant if matter did not prevent it.
+Volumes would begin to intersect in the next instant if matter did not prevent it.
 
 ## *Space*
 A volume bounded by a bottom boundary and a side boundary, including the volumes of those boundaries. The interior of the *space* excludes these boundary volumes.
@@ -121,14 +121,14 @@ Initiation of a *game* by playing the *ball*.
 ---
 
 # *Game* Interactions
-*Player* A and *player* B must be from different *teams*.
+*Player* A and *player* B are from different *teams*. The hands of *player* B (from the wrist down) do not count as part of that *player*.
 
 ## Fuse
-* **Trigger:** The *ball* *touches* *player* A while *player* B simultaneously *touches* *player* A, excluding the hands (from the wrist down). Both *touches* must take place in the interior of the *space*.
+* **Trigger:** The *ball* is *touching* *player* A, who is simultaneously *touching* *player* B. Both *touches* take place in the interior of the *space*.
 * **Consequence:** *Player* B gains shield.
 
 ## Chain
-* **Trigger:** The *ball* *touches* *player* A, then *player* B, excluding the hands (from the wrist down), and then the bottom boundary of the *space*, without *touching* another *player* or the boundary of the *space* in between.
+* **Trigger:** The *ball* *touches* *player* A, *player* B, and the bottom boundary of the *space* in immediate succession.
 * **Consequence:** *Player* B gains bind.
 
 ---

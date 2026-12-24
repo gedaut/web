@@ -61,7 +61,7 @@ Seskupení jednoho nebo více *účastníků*.
 * **Zánik:** Začátek *hry* po vyřazení jeho *týmu*.
 
 ## *Dotek*
-Objemy by se v příštím okamžiku protínaly, kdyby tomu nebránila hmota.
+Objemy by se v příštím okamžiku začaly protínat, kdyby tomu nebránila hmota.
 
 ## *Prostor*
 Objem ohraničený spodní a boční hranicí včetně jejich objemů, jehož vnitřek tyto objemy nezahrnuje.
@@ -121,14 +121,14 @@ Zahájení *hry* odehráním *míče*.
 ---
 
 # *Herní* interakce
-*Hráč* A a *hráč* B musí být z jiného *týmu*.
+*Hráč* A a *hráč* B jsou z jiných *týmů*. Ruce *hráče* B (od zápěstí dolů) se nepočítají jako jeho součást.
 
 ## Stínění
-* **Spouštěč:** *Míč* se *dotýká* *hráče* A a současně se *hráč* B s výjimkou rukou (od zápěstí dolů) *dotýká* *hráče* A. Oba *doteky* musí probíhat ve vnitřku *prostoru*.
+* **Spouštěč:** *Míč* se *dotýká* *hráče* A a ten se současně *dotýká* *hráče* B. Oba *doteky* probíhají ve vnitřku *prostoru*.
 * **Následek:** *Hráč* B získává stav imunita.
 
 ## Vybití
-* **Spouštěč:** *Míč* se *dotkne* *hráče* A, následně *hráče* B s výjimkou rukou (od zápěstí dolů) a poté spodní hranice *prostoru* bez *mezidoteku* s jiným *hráčem* nebo hranicí *prostoru*.
+* **Spouštěč:** *Míč* se bezprostředně po sobě *dotkne* *hráče* A, *hráče* B a spodní hranice *prostoru*.
 * **Následek:** *Hráč* B získává stav zmražení.
 
 ---
