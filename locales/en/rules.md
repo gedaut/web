@@ -78,7 +78,7 @@ The only ball being played with.
 The basic playing unit. *Game* states, actions, interactions, and fouls arise, are evaluated, and expire at the latest at its end, unless specified otherwise.
 
 * **Start:** Initiation by a serve, otherwise by a throw-in by the *ghost* who ended the previous *game* by their own elimination or by a save, otherwise by a technical stoppage.
-* **Throw-in:** A person outside the *space* plays the ball so that it *touches* the bottom boundary of the *space*. This *touch* starts the *game*.
+* **Throw-in:** A person outside the *space* plays the *ball* so that it *touches* the bottom boundary of the *space*. This *touch* starts the *game*.
 * **End:** Also occurs by the elimination of a *player* from the *round* or by a technical stoppage. Eliminated *players* become *ghosts*.
 
 ## *Round*
@@ -97,7 +97,7 @@ A *team’s* state applies to all its *players*.
 * **Expiration:** The *ball* is *touching* the bottom boundary of the *space*, or after *ball* out.
 
 ## Bind
-* **Violation:** The *player* *touches* the ball with an upper limb (from the shoulder down).
+* **Violation:** The *player* *touches* the *ball* with an upper limb (from the shoulder down).
 * **Expiration:** The *ball* is *touching* the side boundary of the *space* or another *player*.
 
 ---
@@ -108,7 +108,7 @@ A *team’s* state applies to all its *players*.
 Initiation of a *game* by playing the *ball*.
 
 * **Requirement:** The serving *player* allows the other *players* to take their positions and then plays the *ball* along a trajectory passing approximately through the vertical axis running through the center of the bottom boundary of the *space*.
-* **Consequence:** All *teams* gain shield when the ball is played, and the *team* of the serving *player* gains bind immediately after the ball is played, unless a different distribution of states is specified.
+* **Consequence:** All *teams* gain shield when the *ball* is played, and the *team* of the serving *player* gains bind immediately after the *ball* is played, unless a different distribution of states is specified.
 
 ## Last *Touch*
 * **Trigger:** *Ball* out.
@@ -152,7 +152,7 @@ Initiation of a *game* by playing the *ball*.
 * **Intentional foul:** The fouling *player* is eliminated from the *round*, and the points below do not apply.
 * **Immediate Consequence:** Each fouled *team* gains shield.
 * **End of the *Game*:** By the expiration of shield.
-* **Consequence:** During the serve of the next *game*, the fouled *teams* gain shield when the ball is played, and all fouling *teams* gain bind immediately after the ball is played. The non-eliminated *player* who committed a foul first becomes the server.
+* **Consequence:** During the serve of the next *game*, the fouled *teams* gain shield when the *ball* is played, and all fouling *teams* gain bind immediately after the *ball* is played. The non-eliminated *player* who committed a foul first becomes the server.
 
 ---
 

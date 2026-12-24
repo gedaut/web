@@ -78,7 +78,7 @@ Jediný míč, se kterým se hraje.
 Základní hrací jednotka. *Herní* stavy, akce, interakce a fauly vznikají, vyhodnocují se a nejpozději s jejím koncem zanikají, není-li stanoveno jinak.
 
 * **Začátek:** Zahájení rozehrávkou, jinak vhazováním *ducha*, který předchozí *hru* ukončil svým vyřazením nebo záchranou, jinak technickým přerušením.
-* **Vhazování:** Osoba odehraje míč zvenčí *prostoru* tak, aby se *dotkl* spodní hranice *prostoru*. Tímto *dotekem* začne *hra*.
+* **Vhazování:** Osoba odehraje *míč* zvenčí *prostoru* tak, aby se *dotkl* spodní hranice *prostoru*. Tímto *dotekem* začne *hra*.
 * **Konec:** Nastává i vyřazením *hráče* z *kola* nebo technickým přerušením. Vyřazení *hráči* se stávají *duchy*.
 
 ## *Kolo*
@@ -97,7 +97,7 @@ Stav *týmu* platí pro všechny jeho *hráče*.
 * **Zánik:** *Míč* se *dotýká* spodní hranice *prostoru* nebo po *míči* mimo.
 
 ## Zmražení
-* **Porušení:** *Hráč* se *dotýká* míče horní končetinou (od ramene dolů).
+* **Porušení:** *Hráč* se *dotýká* *míče* horní končetinou (od ramene dolů).
 * **Zánik:** *Míč* se *dotýká* boční hranice *prostoru* nebo jiného *hráče*.
 
 ---
