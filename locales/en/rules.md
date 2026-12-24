@@ -48,7 +48,7 @@ A natural person participating in the competition in the broadest sense.
 ## *Player*
 A *participant* (with equipment) who is playing in the current *game*.
 
-* **gedauted:** Last *touched* the *ball* before *ball* out.
+* **gedauted:** Last *touched* the *ball* before *ball* out. If they cannot be determined, a technical stoppage occurs.
 
 ## *Team*
 A group consisting of one or more *participants*.
@@ -111,8 +111,8 @@ Initiation of a *game* by playing the *ball*.
 * **Consequence:** All *teams* gain shield when the *ball* is played, and the *team* of the serving *player* gains bind immediately after the *ball* is played, unless a different distribution of states is specified.
 
 ## Last *Touch*
-* **Trigger:** *Ball* out.
-* **Consequence:** If the gedauted *player* does not have shield at the moment of the trigger, they are eliminated from the *round*. If the gedauted *player* cannot be determined, a technical stoppage occurs.
+* **Trigger:** *Ball* out and the gedauted *player* does not have shield.
+* **Consequence:** The gedauted *player* is eliminated from the *round*.
 
 ## Save
 * **Trigger:** A *ghost* takes control of the *ball* (by *touching* it repeatedly or continuously for approximately 1 second).
