@@ -48,6 +48,8 @@ Fyzická osoba účastnící se v nejširším kontextu soutěže.
 ## *Hráč*
 *Účastník* (s vybavením) hrající v aktuální *hře*.
 
+* **vygedautovaný:** Dotkl se *míče* jako poslední před *míčem* mimo.
+
 ## *Tým*
 Seskupení jednoho nebo více *účastníků*.
 
@@ -91,7 +93,7 @@ Soubor *her* (s přestávkami). Žádné *herní* následky nepřecházejí do d
 Stav *týmu* platí pro všechny jeho *hráče*.
 
 ## Imunita
-* **Porušení:** *Hráč* je určen pravidlem posledního *doteku*.
+* **Porušení:** *Hráč* je vygedautovaný.
 * **Zánik:** *Míč* se *dotýká* spodní hranice *prostoru* nebo po *míči* mimo.
 
 ## Zmražení
@@ -110,8 +112,7 @@ Zahájení *hry* odehráním *míče*.
 
 ## Poslední *dotek*
 * **Spouštěč:** *Míč* mimo.
-* **Určený *hráč*:** *Dotkl* se *míče* jako poslední před spouštěčem. Nelze-li *hráče* určit, nastane technické přerušení.
-* **Následek:** Pokud je určený *hráč* v okamžiku určení neimunní, je vyřazen z *kola*.
+* **Následek:** Pokud je vygedautovaný *hráč* v okamžiku spuštění neimunní, je vyřazen z *kola*. Nelze-li vygedautovaného *hráče* určit, nastane technické přerušení.
 
 ## Záchrana
 * **Spouštěč:** *Duch* zpracuje *míč* (*dotkne* se ho opakovaně nebo souvisle po dobu přibližně 1 sekundy).
