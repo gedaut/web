@@ -90,7 +90,7 @@ Soubor *her* (s přestávkami). Žádné *herní* následky nepřecházejí do d
 ---
 
 # *Herní* stavy
-Stav *týmu* platí pro všechny jeho *hráče*.
+Stav *týmu* přebírá každý jeho *hráč*.
 
 ## Imunita
 * **Porušení:** *Hráč* je vygedautovaný.

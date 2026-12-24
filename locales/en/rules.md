@@ -90,7 +90,7 @@ A set of *games* (including breaks). No *game* consequences carry over into the 
 ---
 
 # *Game* States
-A *team’s* state applies to all its *players*.
+A *team's* state is inherited by each of its *players*.
 
 ## Shield
 * **Violation:** The *player* is gedauted.
