@@ -61,7 +61,7 @@ A *participant* (with equipment) designated as a *ghost* in the current *round*.
 * **Expiration:** The start of a *game* after the elimination of its *team*.
 
 ## *Touch*
-Volumes would begin to intersect in the next instant if matter did not prevent it.
+Volumes of matter (solid or liquid) or of the boundaries of the *space* would begin to intersect in the next instant if matter did not prevent it. Loose particles and drops do not count.
 
 ## *Space*
 A volume bounded by a bottom boundary and a side boundary, including the volumes of those boundaries. The interior of the *space* excludes these boundary volumes.
@@ -72,7 +72,7 @@ A volume bounded by a bottom boundary and a side boundary, including the volumes
 ## *Ball*
 The only ball being played with.
 
-* **out:** Entirely outside the *space*, *touches* solid matter or the surface of a liquid. Aerosol, a *ghost*, and a *player* do not count.
+* **out:** Entirely outside the *space*, *touches* matter other than a *ghost* or a *player*.
 
 ## *Game*
 The basic playing unit. *Game* states, actions, interactions, and fouls arise, are evaluated, and expire at the latest at its end, unless specified otherwise.
