@@ -7,9 +7,9 @@ Sport se jmenuje Gedaut.
 Cílem je zůstat jako poslední *tým* v *kole*.
 
 ## Rozsah pravidel
-Pravidla definují průběh *kola* a *her*.
+Zdroj pravdy pro průběh *kola* a jeho *her*, nikoli manuál.
 
-Neřeší organizaci soutěže, rozhodčí, technická přerušení ani tresty a jiné záležitosti nad rámec *kola*.
+Bez organizace soutěže, rozhodčích, technických přerušení a trestů nad rámec *kola*.
 
 ---
 

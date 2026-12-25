@@ -7,9 +7,9 @@ The sport is called Gedaut.
 The goal is to remain the last *team* in the *round*.
 
 ## Scope of the Rules
-These rules define the course of a *round* and its *games*.
+A source of truth for the course of a *round* and its *games*, not a manual.
 
-They do not cover the organization of competitions, referees, technical stoppages, or penalties and other matters beyond the scope of a *round*.
+Excludes competition organization, referees, technical stoppages, and penalties beyond a *round*.
 
 ---
 
@@ -77,8 +77,8 @@ The only ball being played with.
 ## *Game*
 The basic playing unit. *Game* states, actions, interactions, and fouls arise, are evaluated, and expire at the latest at its end, unless specified otherwise.
 
-* **Start:** Initiation by a serve, otherwise by a throw-in by the *ghost* who ended the previous *game* by their own elimination or by a save, otherwise by a technical stoppage.
-* **Throw-in:** A person outside the *space* plays the *ball* so that it *touches* the bottom boundary of the *space*. This *touch* starts the *game*.
+* **Start:** Initiation by a serve, otherwise by a drop-in by the *ghost* who ended the previous *game* by their own elimination or by a save, otherwise by a technical stoppage.
+* **Drop-in:** A person outside the *space* plays the *ball* so that it *touches* the bottom boundary of the *space*. This *touch* starts the *game*.
 * **End:** Also occurs by the elimination of a *player* from the *round* or by a technical stoppage. Eliminated *players* become *ghosts*.
 
 ## *Round*
