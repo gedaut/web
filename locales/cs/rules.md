@@ -144,8 +144,7 @@ Zahájení *hry* odehráním *míče*.
 
 ## Tresty
 * **Úmyslný faul:** Faulující *hráč* je vyřazen z *kola* a následující body se neuplatní.
-* **Okamžitý důsledek:** Každý faulovaný *tým* získává stav imunita.
-* **Konec *hry*:** Zánikem imunity.
+* **Okamžitý důsledek:** Každý faulovaný *tým* získává stav imunita, jejímž zánikem *hra* končí.
 * **Následek:** Při rozehrávce následující *hry* získávají imunitu faulované a zmražení faulující *týmy*. Rozehrává nevyřazený *hráč*, který se faulu dopustil jako první.
 
 ---

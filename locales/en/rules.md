@@ -144,8 +144,7 @@ Initiation of a *game* by playing the *ball*.
 
 ## Penalties
 * **Intentional foul:** The fouling *player* is eliminated from the *round*, and the points below do not apply.
-* **Immediate Consequence:** Each fouled *team* gains shield.
-* **End of the *Game*:** By the expiration of shield.
+* **Immediate Consequence:** Each fouled *team* gains shield, and its expiration ends the *game*.
 * **Consequence:** During the serve of the next *game*, the fouled *teams* gain shield and the fouling *teams* gain bind. The non-eliminated *player* who committed a foul first serves.
 
 ---
