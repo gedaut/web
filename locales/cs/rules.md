@@ -29,14 +29,8 @@ Míč musí být koulovitého tvaru o průměru přibližně 15 cm až 30 cm.
 Míč musí být vyroben z vhodného materiálu a naplněn vzduchem na přiměřený tlak. Nesmí způsobit zranění ani při prudkých střelách.
 
 ## Výstroj hráčů
-
-### Povinná výstroj
-* Spodní díl oblečení.
-
-### Zakázaná výstroj
-* Šperky, hodinky, fitness náramky a jiné pevné či ostré předměty.
-* Jakékoli předměty, které by mohly mechanicky poškodit míč nebo hřiště.
-* Jakákoli výstroj, která má za cíl ovlivňovat trajektorii míče ve prospěch daného *hráče*.
+* **Povinná:** Spodní díl oblečení.
+* **Zakázaná:** Výstroj, která může zranit, poškodit vybavení nebo má ovlivňovat trajektorii *míče*.
 
 ---
 

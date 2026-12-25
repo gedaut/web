@@ -29,14 +29,8 @@ The ball must be spherical, with a diameter of approximately 15 cm to 30 cm.
 The ball must be made of a suitable material and inflated with air to an appropriate pressure. It must not cause injury, even when struck forcefully.
 
 ## Player Equipment
-
-### Mandatory Equipment
-* Lower-body clothing.
-
-### Forbidden Equipment
-* Jewelry, watches, fitness trackers, and other solid or sharp objects.
-* Any objects that could mechanically damage the ball or the playing field.
-* Any equipment designed to influence the trajectory of the ball in favor of a given *player*.
+* **Mandatory:** Lower-body clothing.
+* **Forbidden:** Equipment that can cause injury, damage game equipment, or is designed to influence the trajectory of the *ball*.
 
 ---
 
