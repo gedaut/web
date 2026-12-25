@@ -107,7 +107,7 @@ Stav *týmu* přebírá každý jeho *hráč*.
 ## Rozehrávka
 Zahájení *hry* odehráním *míče*.
 
-* **Požadavek:** Rozehrávající *hráč* umožní ostatním *hráčům* zaujmout postavení a následně odehraje *míč* s trajektorií přibližně přes svislou osu procházející středem spodní hranice *prostoru*.
+* **Požadavek:** Rozehrávající *hráč* umožní ostatním *hráčům* zaujmout postavení a následně odehraje *míč* z vnitřku *prostoru* s trajektorií přibližně přes svislou osu procházející středem spodní hranice *prostoru*.
 * **Následek:** Všechny *týmy* získávají při odehrání stav imunita a *tým* rozehrávajícího *hráče* získává ihned po odehrání stav zmražení, není-li stanoveno jiné rozdělení stavů.
 
 ## Poslední *dotek*

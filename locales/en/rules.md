@@ -107,7 +107,7 @@ A *team's* state is inherited by each of its *players*.
 ## Serve
 Initiation of a *game* by playing the *ball*.
 
-* **Requirement:** The serving *player* allows the other *players* to take their positions and then plays the *ball* along a trajectory passing approximately through the vertical axis running through the center of the bottom boundary of the *space*.
+* **Requirement:** The serving *player* allows the other *players* to take their positions and then plays the *ball* from the interior of the *space* along a trajectory passing approximately through the vertical axis running through the center of the bottom boundary of the *space*.
 * **Consequence:** All *teams* gain shield when the *ball* is played, and the *team* of the serving *player* gains bind immediately after the *ball* is played, unless a different distribution of states is specified.
 
 ## Last *Touch*
