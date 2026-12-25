@@ -108,7 +108,7 @@ Stav *týmu* přebírá každý jeho *hráč*.
 Zahájení *hry* odehráním *míče*.
 
 * **Požadavek:** Rozehrávající *hráč* umožní ostatním *hráčům* zaujmout postavení a následně odehraje *míč* z vnitřku *prostoru* s trajektorií přibližně přes svislou osu procházející středem spodní hranice *prostoru*.
-* **Následek:** Všechny *týmy* získávají při odehrání stav imunita a *tým* rozehrávajícího *hráče* získává ihned po odehrání stav zmražení, není-li stanoveno jiné rozdělení stavů.
+* **Následek:** Imunita se uděluje při odehrání a zmražení ihned po něm. Není-li stanoveno jinak, imunitu získávají všechny *týmy* a zmražení *tým* rozehrávajícího *hráče*.
 
 ## Poslední *dotek*
 * **Spouštěč:** *Míč* mimo a vygedautovaný *hráč* je neimunní.
@@ -152,7 +152,7 @@ Zahájení *hry* odehráním *míče*.
 * **Úmyslný faul:** Faulující *hráč* je vyřazen z *kola* a následující body se neuplatní.
 * **Okamžitý důsledek:** Každý faulovaný *tým* získává stav imunita.
 * **Konec *hry*:** Zánikem imunity.
-* **Následek:** Při rozehrávce následující *hry* získávají faulované *týmy* při odehrání stav imunita a všechny faulující *týmy* získávají ihned po odehrání stav zmražení. Rozehrávajícím se stává nevyřazený *hráč*, který se faulu dopustil jako první.
+* **Následek:** Při rozehrávce následující *hry* získávají imunitu faulované a zmražení faulující *týmy*. Rozehrává nevyřazený *hráč*, který se faulu dopustil jako první.
 
 ---
 

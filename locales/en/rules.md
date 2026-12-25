@@ -108,7 +108,7 @@ A *team's* state is inherited by each of its *players*.
 Initiation of a *game* by playing the *ball*.
 
 * **Requirement:** The serving *player* allows the other *players* to take their positions and then plays the *ball* from the interior of the *space* along a trajectory passing approximately through the vertical axis running through the center of the bottom boundary of the *space*.
-* **Consequence:** All *teams* gain shield when the *ball* is played, and the *team* of the serving *player* gains bind immediately after the *ball* is played, unless a different distribution of states is specified.
+* **Consequence:** Shield is granted when the *ball* is played and bind immediately after. Unless specified otherwise, all *teams* gain shield and the *team* of the serving *player* gains bind.
 
 ## Last *Touch*
 * **Trigger:** *Ball* out and the gedauted *player* does not have shield.
@@ -152,7 +152,7 @@ Initiation of a *game* by playing the *ball*.
 * **Intentional foul:** The fouling *player* is eliminated from the *round*, and the points below do not apply.
 * **Immediate Consequence:** Each fouled *team* gains shield.
 * **End of the *Game*:** By the expiration of shield.
-* **Consequence:** During the serve of the next *game*, the fouled *teams* gain shield when the *ball* is played, and all fouling *teams* gain bind immediately after the *ball* is played. The non-eliminated *player* who committed a foul first becomes the server.
+* **Consequence:** During the serve of the next *game*, the fouled *teams* gain shield and the fouling *teams* gain bind. The non-eliminated *player* who committed a foul first serves.
 
 ---
 
