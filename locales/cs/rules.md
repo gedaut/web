@@ -61,7 +61,7 @@ Seskupení jednoho nebo více *účastníků*.
 * **Zánik:** Začátek *hry* po vyřazení jeho *týmu*.
 
 ## *Dotek*
-Objemy hmoty (pevné či kapalné) nebo hranic *prostoru* by se v příštím okamžiku začaly protínat, kdyby tomu nebránila hmota. Volné částice a kapky se nepočítají.
+Objemy hmoty (pevné či kapalné) nebo hranic *prostoru* by se v příštím okamžiku protínaly, kdyby tomu nebránila hmota. Volné částice a kapky se nepočítají.
 
 ## *Prostor*
 Objem ohraničený spodní a boční hranicí včetně jejich objemů, jehož vnitřek tyto objemy nezahrnuje.

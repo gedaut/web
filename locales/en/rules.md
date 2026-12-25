@@ -61,7 +61,7 @@ A *participant* (with equipment) designated as a *ghost* in the current *round*.
 * **Expiration:** The start of a *game* after the elimination of its *team*.
 
 ## *Touch*
-Volumes of matter (solid or liquid) or of the boundaries of the *space* would begin to intersect in the next instant if matter did not prevent it. Loose particles and drops do not count.
+Volumes of matter (solid or liquid) or of the boundaries of the *space* would intersect in the next instant if matter did not prevent it. Loose particles and drops do not count.
 
 ## *Space*
 A volume bounded by a bottom boundary and a side boundary, including the volumes of those boundaries. The interior of the *space* excludes these boundary volumes.
