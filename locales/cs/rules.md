@@ -71,7 +71,7 @@ Jediný míč, se kterým se hraje.
 ## *Hra*
 Základní hrací jednotka. *Herní* stavy, akce, interakce a fauly vznikají, vyhodnocují se a nejpozději s jejím koncem zanikají, není-li stanoveno jinak.
 
-* **Začátek:** Zahájení rozehrávkou, jinak vhazováním *ducha*, který předchozí *hru* ukončil svým vyřazením nebo záchranou, jinak technickým přerušením.
+* **Začátek:** Zahájení podáním, jinak vhazováním *ducha*, který předchozí *hru* ukončil svým vyřazením nebo záchranou, jinak technickým přerušením.
 * **Vhazování:** Osoba odehraje *míč* zvenčí *prostoru* tak, aby se *dotkl* spodní hranice *prostoru*. Tímto *dotekem* začne *hra*.
 * **Konec:** Nastává i vyřazením *hráče* z *kola* nebo technickým přerušením. Vyřazení *hráči* se stávají *duchy*.
 
@@ -98,11 +98,11 @@ Stav *týmu* přebírá každý jeho *hráč*.
 
 # *Herní* akce
 
-## Rozehrávka
+## Podání
 Zahájení *hry* odehráním *míče*.
 
-* **Požadavek:** Rozehrávající *hráč* umožní ostatním *hráčům* zaujmout postavení a následně odehraje *míč* z vnitřku *prostoru* s trajektorií přibližně přes svislou osu procházející středem spodní hranice *prostoru*.
-* **Následek:** Imunita se uděluje při odehrání a zmražení ihned po něm. Není-li stanoveno jinak, imunitu získávají všechny *týmy* a zmražení *tým* rozehrávajícího *hráče*.
+* **Požadavek:** Podávající *hráč* umožní ostatním *hráčům* zaujmout postavení a následně odehraje *míč* z vnitřku *prostoru* s trajektorií přibližně přes svislou osu procházející středem spodní hranice *prostoru*.
+* **Následek:** Imunita se uděluje při odehrání a zmražení ihned po něm. Není-li stanoveno jinak, imunitu získávají všechny *týmy* a zmražení *tým* podávajícího *hráče*.
 
 ## Poslední *dotek*
 * **Spouštěč:** *Míč* mimo a gedautovaný *hráč* je neimunní.
@@ -134,7 +134,7 @@ Zahájení *hry* odehráním *míče*.
 * **Faulovaný:** Každý jiný *tým*, u omezujícího faulu jen omezený *tým* tímto faulem.
 
 ## Druhy
-* **Nesprávná rozehrávka:** Porušení požadavku akce rozehrávka.
+* **Nesprávné podání:** Porušení požadavku akce podání.
 * **Porušení imunity:** Porušení svého stavu imunita.
 * **Porušení zmražení:** Porušení svého stavu zmražení.
 * **Pohyb s *míčem*:** *Hráč* plave, chodí nebo běhá s *míčem* v horní končetině (od ramene dolů).
@@ -145,7 +145,7 @@ Zahájení *hry* odehráním *míče*.
 ## Tresty
 * **Úmyslný faul:** Faulující *hráč* je vyřazen z *kola* a následující body se neuplatní.
 * **Okamžitý důsledek:** Každý faulovaný *tým* získává stav imunita, jejímž zánikem *hra* končí.
-* **Následek:** Při rozehrávce následující *hry* získávají imunitu faulované a zmražení faulující *týmy*. Rozehrává nevyřazený *hráč*, který se faulu dopustil jako první.
+* **Následek:** Při podání následující *hry* získávají imunitu faulované a zmražení faulující *týmy*. Podává nevyřazený *hráč*, který se faulu dopustil jako první.
 
 ---
 
