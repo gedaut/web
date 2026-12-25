@@ -118,7 +118,7 @@ Zahájení *hry* odehráním *míče*.
 *Hráč* A a *hráč* B jsou z jiných *týmů*. Ruce *hráče* B (od zápěstí dolů) se nepočítají jako jeho součást.
 
 ## Stínění
-* **Spouštěč:** *Míč* se *dotýká* *hráče* A a ten se současně *dotýká* *hráče* B. Oba *doteky* probíhají ve vnitřku *prostoru*.
+* **Spouštěč:** *Míč* se *dotýká* *hráče* A, který se současně *dotýká* *hráče* B. Oba *doteky* probíhají ve vnitřku *prostoru*.
 * **Následek:** *Hráč* B získává stav imunita.
 
 ## Vybití
