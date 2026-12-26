@@ -78,7 +78,7 @@ Základní hrací jednotka. *Herní* stavy, akce, interakce a fauly vznikají, v
 ## *Kolo*
 Soubor *her* (s přestávkami). Žádné *herní* následky nepřecházejí do dalšího *kola*.
 
-* **Začátek:** Zahájení první *hry*.
+* **Začátek:** Zahájení první *hry* podáním, při němž získávají imunitu všechny *týmy* a zmražení *tým* podávajícího *hráče*.
 * **Konec:** Vyřazení předposledního *týmu*.
 
 ---
@@ -102,7 +102,7 @@ Stav *týmu* přebírá každý jeho *hráč*.
 Zahájení *hry* odehráním *míče*.
 
 * **Požadavek:** Podávající *hráč* umožní ostatním *hráčům* zaujmout postavení a následně odehraje *míč* z vnitřku *prostoru* s trajektorií přibližně přes svislou osu procházející středem spodní hranice *prostoru*.
-* **Následek:** Imunita se uděluje při odehrání a zmražení ihned po něm. Není-li stanoveno jinak, imunitu získávají všechny *týmy* a zmražení *tým* podávajícího *hráče*.
+* **Následek:** Imunita se uděluje při odehrání a zmražení ihned po něm.
 
 ## Poslední *dotek*
 * **Spouštěč:** *Míč* mimo a gedautovaný *hráč* je neimunní.

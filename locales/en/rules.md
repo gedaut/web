@@ -78,7 +78,7 @@ The basic playing unit. *Game* states, actions, interactions, and fouls arise, a
 ## *Round*
 A set of *games* (including breaks). No *game* consequences carry over into the next *round*.
 
-* **Start:** The start of the first *game*.
+* **Start:** The start of the first *game* by a serve, in which all *teams* gain shield and the *team* of the serving *player* gains bind.
 * **End:** Elimination of the second-to-last *team*.
 
 ---
@@ -102,7 +102,7 @@ A *team's* state is inherited by each of its *players*.
 Initiation of a *game* by playing the *ball*.
 
 * **Requirement:** The serving *player* allows the other *players* to take their positions and then plays the *ball* from the interior of the *space* along a trajectory passing approximately through the vertical axis running through the center of the bottom boundary of the *space*.
-* **Consequence:** Shield is granted when the *ball* is played and bind immediately after. Unless specified otherwise, all *teams* gain shield and the *team* of the serving *player* gains bind.
+* **Consequence:** Shield is granted when the *ball* is played and bind immediately after.
 
 ## Last *Touch*
 * **Trigger:** *Ball* out and the gedauted *player* does not have shield.
