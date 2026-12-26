@@ -101,7 +101,7 @@ Stav *týmu* přebírá každý jeho *hráč*.
 ## Podání
 Zahájení *hry* odehráním *míče*.
 
-* **Požadavek:** Podávající *hráč* umožní ostatním *hráčům* zaujmout postavení a následně odehraje *míč* z vnitřku *prostoru* s trajektorií přibližně přes svislou osu procházející středem spodní hranice *prostoru*.
+* **Požadavek:** Podávající *hráč* umožní ostatním *hráčům* zaujmout postavení a následně odehraje *míč* z vnitřku *prostoru* směrem a rychlostí na průlet přibližně svislou osou procházející středem spodní hranice *prostoru*.
 * **Následek:** Imunita se uděluje při odehrání a zmražení ihned po něm.
 
 ## Poslední *dotek*
