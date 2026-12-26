@@ -1,3 +1,8 @@
+---
+title: Rules
+description: The complete rules of Gedaut, a ball sport.
+label: Rules
+---
 # Basic Provisions
 
 ## Name of the Sport

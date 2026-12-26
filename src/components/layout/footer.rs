@@ -1,6 +1,7 @@
 use crate::components::layout::logo::Logo;
 use crate::components::ui::localized_a::LocalizedA;
 use crate::i18n::*;
+use crate::site::{Place, TEXT_PAGES};
 use leptos::prelude::*;
 
 #[component]
@@ -33,15 +34,15 @@ pub fn Footer() -> impl IntoView {
 
                     // Legal links
                 <div class="flex flex-wrap justify-center gap-x-6 gap-y-2">
-                    <LocalizedA href="/privacy-policy" attr:class="hover:underline">
-                        {t!(i18n, layout.footer.privacy_policy)}
-                    </LocalizedA>
-                    <LocalizedA href="/terms" attr:class="hover:underline">
-                        {t!(i18n, layout.footer.terms_of_service)}
-                    </LocalizedA>
-                    <LocalizedA href="/cookies" attr:class="hover:underline">
-                        {t!(i18n, layout.footer.cookies)}
-                    </LocalizedA>
+                    {TEXT_PAGES
+                        .iter()
+                        .filter(|page| page.place == Place::Footer)
+                        .map(|page| view! {
+                            <LocalizedA href=page.slug attr:class="hover:underline">
+                                {move || page.doc(i18n.get_locale()).label}
+                            </LocalizedA>
+                        })
+                        .collect_view()}
                 </div>
 
                     // Copyright

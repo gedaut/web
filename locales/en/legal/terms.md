@@ -1,3 +1,8 @@
+---
+title: Terms of Service
+description: Terms of use of the Gedaut website.
+label: Terms of Service
+---
 # GEDAUT Platform Terms of Service
 
 Welcome to the GEDAUT website. This platform serves to support and organize our new sport. Since this is a non-commercial, hobby project currently in development, by using this website you agree to the following rules:

@@ -1,3 +1,8 @@
+---
+title: Cookies
+description: How the Gedaut website uses cookies.
+label: Manage cookie preferences
+---
 # Manage Cookie Preferences
 
 This website does not use any tracking, advertising, or analytical third-party cookies (such as Google Analytics or Facebook Pixel). We do not track you across the internet.

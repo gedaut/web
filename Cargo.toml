@@ -54,14 +54,6 @@ ssr = [
 ]
 
 ssg = ["ssr"]
-
-csr = [
-    "leptos/csr",
-    "dep:console_error_panic_hook",
-    "dep:wasm-bindgen",
-    "leptos_i18n/csr",
-    "leptos_i18n_build/csr",
-]
 # Defines a size-optimized profile for the WASM bundle in release mode
 [profile.wasm-release]
 inherits = "release"
