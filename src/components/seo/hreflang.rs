@@ -1,56 +1,76 @@
 use leptos::prelude::*;
 use leptos_i18n::Locale as LocaleTrait;
-use leptos_meta::Link as HeadLink;
+use leptos_meta::{Link as HeadLink, Meta, Title};
 use leptos_router::hooks::use_location;
 
 use crate::i18n::Locale;
 
+fn url(lang: &str, page: &str) -> String {
+    if page.is_empty() {
+        format!("https://gedaut.org/{lang}")
+    } else {
+        format!("https://gedaut.org/{lang}/{page}")
+    }
+}
+
+fn texts(lang: &str, page: &str) -> (&'static str, &'static str) {
+    match (lang, page) {
+        ("cs", "rules") => (
+            "Pravidla | Gedaut",
+            "Úplná pravidla míčového sportu Gedaut.",
+        ),
+        ("cs", "privacy-policy") => (
+            "Ochrana osobních údajů | Gedaut",
+            "Jak Gedaut nakládá s osobními údaji.",
+        ),
+        ("cs", "terms") => ("Podmínky užití | Gedaut", "Podmínky užití webu Gedaut."),
+        ("cs", "cookies") => ("Cookies | Gedaut", "Jak web Gedaut používá cookies."),
+        ("cs", _) => (
+            "Gedaut – míčový sport",
+            "Gedaut je míčový sport pro bazén i kruhové hřiště.",
+        ),
+        (_, "rules") => (
+            "Rules | Gedaut",
+            "The complete rules of Gedaut, a ball sport.",
+        ),
+        (_, "privacy-policy") => (
+            "Privacy Policy | Gedaut",
+            "How Gedaut handles personal data.",
+        ),
+        (_, "terms") => (
+            "Terms of Service | Gedaut",
+            "Terms of use of the Gedaut website.",
+        ),
+        (_, "cookies") => ("Cookies | Gedaut", "How the Gedaut website uses cookies."),
+        _ => (
+            "Gedaut – a ball sport",
+            "Gedaut is a ball sport for a pool or a circular field.",
+        ),
+    }
+}
+
 #[component]
 pub fn HreflangLinks() -> impl IntoView {
-    let location = use_location();
+    // ("cs", "rules") z adresy /cs/rules
+    let pathname = use_location().pathname.get_untracked();
+    let path = pathname.trim_matches('/');
+    let (lang, page) = path.split_once('/').unwrap_or((path, ""));
 
-    let locales: Vec<String> = <Locale as LocaleTrait>::get_all()
+    let (title, description) = texts(lang, page);
+
+    let alternates = <Locale as LocaleTrait>::get_all()
         .iter()
-        .map(|locale| locale.as_str().to_owned())
-        .collect();
-
-    let alternate_links = move || {
-        let pathname = location.pathname.get();
-
-        let page_path = pathname
-            .trim_start_matches('/')
-            .split_once('/')
-            .map(|(_, path)| path.trim_matches('/'))
-            .unwrap_or("");
-
-        locales
-            .iter()
-            .map(|lang| {
-                let href = if page_path.is_empty() {
-                    format!("https://gedaut.org/{lang}/")
-                } else {
-                    format!("https://gedaut.org/{lang}/{page_path}")
-                };
-
-                (lang.clone(), href)
-            })
-            .collect::<Vec<_>>()
-    };
+        .map(|l| {
+            let code = l.as_str().to_owned();
+            let href = url(l.as_str(), page);
+            view! { <HeadLink rel="alternate" hreflang=code href=href/> }
+        })
+        .collect_view();
 
     view! {
-        <For
-            each=move || alternate_links()
-            key=|(lang, href)| (lang.clone(), href.clone())
-            children=move |(lang, href)| {
-                view! {
-                    <HeadLink
-                        id=format!("hreflang-{lang}")
-                        rel="alternate"
-                        hreflang=lang
-                        href=href
-                    />
-                }
-            }
-        />
+        <Title text=title/>
+        <Meta name="description" content=description/>
+        <HeadLink rel="canonical" href=url(lang, page)/>
+        {alternates}
     }
 }

@@ -13,7 +13,7 @@ pub fn LocalizedA(href: &'static str, children: Children) -> impl IntoView {
         let path = href.trim_start_matches('/');
 
         if path.is_empty() {
-            format!("/{lang}/")
+            format!("/{lang}")
         } else {
             format!("/{lang}/{path}")
         }

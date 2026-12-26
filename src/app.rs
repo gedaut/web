@@ -1,8 +1,8 @@
 use leptos::prelude::*;
-use leptos_meta::{MetaTags, Stylesheet, Title, provide_meta_context};
+use leptos_meta::{Meta, MetaTags, Stylesheet, Title, provide_meta_context};
 use leptos_router::{
     ParamSegment, SsrMode, StaticSegment,
-    components::{Outlet, ParentRoute, Redirect, Route, Router, Routes},
+    components::{Outlet, ParentRoute, Route, Router, Routes},
     hooks::use_params_map,
     static_routes::{StaticParamsMap, StaticRoute},
 };
@@ -44,6 +44,7 @@ pub fn App() -> impl IntoView {
                     <Route
                         path=StaticSegment("")
                         view=RootRedirect
+                        ssr=SsrMode::Static(StaticRoute::new())
                     />
 
                     // /:lang/...
@@ -77,7 +78,7 @@ pub fn App() -> impl IntoView {
 pub fn shell(options: LeptosOptions) -> impl IntoView {
     view! {
         <!DOCTYPE html>
-        <html lang="cs">
+        <html>
             <head>
                 <meta charset="utf-8"/>
                 <meta name="viewport" content="width=device-width, initial-scale=1"/>
@@ -102,11 +103,11 @@ pub fn shell(options: LeptosOptions) -> impl IntoView {
 
 #[component]
 fn RootRedirect() -> impl IntoView {
-    let default_locale = Locale::default();
-    let destination = format!("/{}/", default_locale.as_str());
+    let destination = format!("/{}", Locale::default().as_str());
 
     view! {
-        <Redirect path=destination/>
+        <Meta http_equiv="refresh" content=format!("0; url={destination}")/>
+        <a href=destination>"Gedaut"</a>
     }
 }
 
@@ -131,13 +132,9 @@ fn LocaleLayout() -> impl IntoView {
     }
 
     // Keep the locale synchronized during client-side navigation.
-    Effect::new({
-        let locale = locale.clone();
-
-        move |_| {
-            if let Some(locale) = locale.get() {
-                i18n.set_locale(locale);
-            }
+    Effect::new(move |_| {
+        if let Some(locale) = locale.get() {
+            i18n.set_locale(locale);
         }
     });
 
