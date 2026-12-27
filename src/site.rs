@@ -33,7 +33,7 @@ macro_rules! page {
             slug: $slug,
             place: Place::$place,
             view: $view,
-            
+
             source: |locale| match locale {
                 Locale::cs => include_str!(concat!(
                     env!("CARGO_MANIFEST_DIR"),
