@@ -1,2 +1,4 @@
+pub mod article;
 pub mod home;
-pub mod text;
+pub mod page;
+pub mod tutorial;

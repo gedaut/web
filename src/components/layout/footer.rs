@@ -1,7 +1,7 @@
 use crate::components::layout::logo::Logo;
 use crate::components::ui::localized_a::LocalizedA;
 use crate::i18n::*;
-use crate::site::{Place, TEXT_PAGES};
+use crate::site::{PAGES, Place};
 use leptos::prelude::*;
 
 #[component]
@@ -34,7 +34,7 @@ pub fn Footer() -> impl IntoView {
 
                     // Legal links
                 <div class="flex flex-wrap justify-center gap-x-6 gap-y-2">
-                    {TEXT_PAGES
+                    {PAGES
                         .iter()
                         .filter(|page| page.place == Place::Footer)
                         .map(|page| view! {

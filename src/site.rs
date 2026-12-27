@@ -1,6 +1,8 @@
+use leptos::prelude::AnyView;
 use leptos_i18n::Locale as LocaleTrait;
 
 use crate::i18n::Locale;
+use crate::pages::{article::article, home::home, tutorial::tutorial};
 
 pub const DOMAIN: &str = "https://gedaut.org";
 pub const SITE_NAME: &str = "Gedaut";
@@ -11,10 +13,11 @@ pub enum Place {
     Footer,
 }
 
-pub struct TextPage {
+pub struct Page {
     pub slug: &'static str,
     pub place: Place,
     source: fn(Locale) -> &'static str,
+    pub view: fn(&'static str) -> AnyView,
 }
 
 pub struct Doc {
@@ -24,11 +27,12 @@ pub struct Doc {
     pub body: &'static str,
 }
 
-macro_rules! text_page {
-    ($slug:literal, $file:literal, $place:ident) => {
-        TextPage {
+macro_rules! page {
+    ($slug:literal, $file:literal, $place:ident, $view:expr) => {
+        Page {
             slug: $slug,
             place: Place::$place,
+            view: $view,
             // nový jazyk bez obsahu = chyba překladu
             source: |locale| match locale {
                 Locale::cs => include_str!(concat!(
@@ -49,14 +53,16 @@ macro_rules! text_page {
 }
 
 // NOVÁ STRÁNKA = jeden řádek zde + Markdown pro každý jazyk
-pub static TEXT_PAGES: &[TextPage] = &[
-    text_page!("rules", "rules", Menu),
-    text_page!("privacy-policy", "legal/privacy", Footer),
-    text_page!("terms", "legal/terms", Footer),
-    text_page!("cookies", "legal/cookies", Footer),
+pub static PAGES: &[Page] = &[
+    page!("", "home", Menu, home),
+    page!("tutorial", "tutorial", Menu, tutorial),
+    page!("rules", "rules", Menu, article),
+    page!("privacy-policy", "legal/privacy", Footer, article),
+    page!("terms", "legal/terms", Footer, article),
+    page!("cookies", "legal/cookies", Footer, article),
 ];
 
-impl TextPage {
+impl Page {
     pub fn doc(&self, locale: Locale) -> Doc {
         let (head, body) = (self.source)(locale)
             .strip_prefix("---\n")
@@ -87,7 +93,7 @@ pub fn url(locale: Locale, slug: &str) -> String {
 }
 
 pub fn sitemap() -> String {
-    let slugs = std::iter::once("").chain(TEXT_PAGES.iter().map(|page| page.slug));
+    let slugs = PAGES.iter().map(|page| page.slug);
     let urls: String = slugs
         .flat_map(|slug| {
             <Locale as LocaleTrait>::get_all()

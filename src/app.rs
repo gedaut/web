@@ -11,9 +11,8 @@ use leptos_router::{
 use crate::components::layout::footer::Footer;
 use crate::components::layout::navbar::Navbar;
 use crate::i18n::{I18nContextProvider, Locale, use_i18n};
-use crate::pages::home::HomePage;
-use crate::pages::text::TextPageView;
-use crate::site::{SITE_NAME, TEXT_PAGES};
+use crate::pages::page::PageView;
+use crate::site::{PAGES, SITE_NAME};
 
 fn prerender(with_pages: bool) -> SsrMode {
     SsrMode::Static(StaticRoute::new().prerender_params(move || async move {
@@ -24,8 +23,9 @@ fn prerender(with_pages: bool) -> SsrMode {
             .collect::<Vec<_>>();
         params.insert("lang", locales);
         if with_pages {
-            let slugs = TEXT_PAGES
+            let slugs = PAGES
                 .iter()
+                .filter(|p| !p.slug.is_empty())
                 .map(|p| p.slug.to_owned())
                 .collect::<Vec<_>>();
             params.insert("page", slugs);
@@ -51,8 +51,8 @@ pub fn App() -> impl IntoView {
                         ssr=SsrMode::Static(StaticRoute::new())
                     />
                     <ParentRoute path=ParamSegment("lang") view=LocaleLayout>
-                        <Route path=StaticSegment("") view=HomePage ssr=prerender(false)/>
-                        <Route path=ParamSegment("page") view=TextPageView ssr=prerender(true)/>
+                        <Route path=StaticSegment("") view=PageView ssr=prerender(false)/>
+                        <Route path=ParamSegment("page") view=PageView ssr=prerender(true)/>
                     </ParentRoute>
                 </Routes>
             </Router>

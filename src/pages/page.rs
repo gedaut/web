@@ -2,20 +2,18 @@ use leptos::prelude::*;
 use leptos_router::hooks::use_params_map;
 
 use crate::app::NotFound;
-use crate::components::layout::reading_container::ReadingContainer;
-use crate::components::markdown::co_markdown::COMarkdown;
 use crate::components::seo::meta::Seo;
 use crate::i18n::use_i18n;
-use crate::site::{SITE_NAME, TEXT_PAGES};
+use crate::site::{PAGES, SITE_NAME};
 
 #[component]
-pub fn TextPageView() -> impl IntoView {
+pub fn PageView() -> impl IntoView {
     let i18n = use_i18n();
     let params = use_params_map();
 
     move || {
-        let slug = params.read().get_str("page").map(str::to_owned);
-        let Some(page) = TEXT_PAGES.iter().find(|p| Some(p.slug) == slug.as_deref()) else {
+        let slug = params.read().get_str("page").unwrap_or_default().to_owned();
+        let Some(page) = PAGES.iter().find(|p| p.slug == slug) else {
             return view! { <NotFound/> }.into_any();
         };
         let locale = i18n.get_locale();
@@ -25,12 +23,10 @@ pub fn TextPageView() -> impl IntoView {
             <Seo
                 locale=locale
                 slug=page.slug
-                title=format!("{} | {SITE_NAME}", doc.title)
+                title=if page.slug.is_empty() { doc.title.to_owned() } else { format!("{} | {SITE_NAME}", doc.title) }
                 description=doc.description
             />
-            <ReadingContainer>
-                <COMarkdown markdown=doc.body/>
-            </ReadingContainer>
+            {(page.view)(doc.body)}
         }
         .into_any()
     }
