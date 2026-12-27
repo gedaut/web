@@ -1,5 +1,5 @@
 use leptos::prelude::*;
-use leptos_i18n::Locale as LocaleTrait;
+use leptos_i18n::{Locale as LocaleTrait, td_string};
 use leptos_meta::{Meta, MetaTags, Stylesheet, Title, provide_meta_context};
 use leptos_router::{
     ParamSegment, SsrMode, StaticSegment,
@@ -124,9 +124,21 @@ fn LocaleLayout() -> impl IntoView {
 
 #[component]
 pub fn NotFound() -> impl IntoView {
+    let links = <Locale as LocaleTrait>::get_all()
+        .iter()
+        .map(|locale| {
+            view! {
+                <a href=format!("/{}", locale.as_str()) class="underline">
+                    {td_string!(*locale, layout.not_found)}
+                </a>
+            }
+        })
+        .collect_view();
+
     view! {
-        <div class="min-h-screen flex items-center justify-center">
-            <h1 class="text-3xl font-bold">"404 – Page not found"</h1>
+        <div class="min-h-screen flex flex-col items-center justify-center gap-4 bg-[var(--color-bg)] text-[var(--color-text)]">
+            <h1 class="text-6xl font-black text-[var(--color-primary)]">"404"</h1>
+            {links}
         </div>
     }
 }
