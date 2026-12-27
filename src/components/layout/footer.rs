@@ -23,7 +23,7 @@ pub fn Footer() -> impl IntoView {
                     // Logo
                     <Logo />
 
-                    // Ikony sociálních sítí
+                    // Social media icons
                     <div class="flex items-center gap-5 text-lg opacity-60">
                         <a href="https://www.youtube.com/@gedaut" target="_blank" rel="noopener noreferrer" class="hover:text-[var(--color-primary)] transition-colors">"YouTube"</a>
                     </div>

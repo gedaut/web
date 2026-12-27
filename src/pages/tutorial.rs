@@ -3,7 +3,6 @@ use leptos::prelude::*;
 use crate::components::layout::reading_container::ReadingContainer;
 use crate::components::markdown::co_markdown::COMarkdown;
 
-// soubory patří do složky public/
 const PHOTOS: &[&str] = &["/favicon.svg"];
 
 pub fn tutorial(body: &'static str) -> AnyView {

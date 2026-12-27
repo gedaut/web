@@ -33,7 +33,7 @@ macro_rules! page {
             slug: $slug,
             place: Place::$place,
             view: $view,
-            // nový jazyk bez obsahu = chyba překladu
+            
             source: |locale| match locale {
                 Locale::cs => include_str!(concat!(
                     env!("CARGO_MANIFEST_DIR"),
@@ -52,7 +52,6 @@ macro_rules! page {
     };
 }
 
-// NOVÁ STRÁNKA = jeden řádek zde + Markdown pro každý jazyk
 pub static PAGES: &[Page] = &[
     page!("", "home", Menu, home),
     page!("tutorial", "tutorial", Menu, tutorial),
