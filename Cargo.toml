@@ -11,6 +11,11 @@ name = "web"
 path = "src/main.rs"
 required-features = ["ssr"]
 
+[[bin]]
+name = "prerender"
+path = "src/bin/prerender.rs"
+required-features = ["ssg"]
+
 [dependencies]
 leptos = { version = "0.8.0" }
 leptos_router = { version = "0.8.0" }
@@ -27,6 +32,8 @@ pulldown-cmark = "0.13.4"
 leptos_i18n_build = "0.6.2"
 
 [features]
+default = []
+
 hydrate = [
     "leptos/hydrate",
     "dep:console_error_panic_hook",
@@ -34,6 +41,7 @@ hydrate = [
     "leptos_i18n/hydrate",
     "leptos_i18n_build/hydrate",
 ]
+
 ssr = [
     "dep:axum",
     "dep:tokio",
@@ -44,14 +52,8 @@ ssr = [
     "leptos_i18n/axum",
     "leptos_i18n_build/ssr",
 ]
-csr = [
-    "leptos/csr",
-    "dep:console_error_panic_hook",
-    "dep:wasm-bindgen",
-    "leptos_i18n/csr",
-    "leptos_i18n_build/csr",
-]
 
+ssg = ["ssr"]
 # Defines a size-optimized profile for the WASM bundle in release mode
 [profile.wasm-release]
 inherits = "release"
@@ -125,3 +127,5 @@ lib-default-features = false
 #
 # Optional. Defaults to "release".
 lib-profile-release = "wasm-release"
+
+bin-target = "web"

@@ -53,6 +53,9 @@ pub fn COMarkdown(#[prop(into)] markdown: &'static str) -> impl IntoView {
                 [&_a]:text-[var(--color-primary)]
                 [&_a:hover]:text-[var(--color-primary-hover)]
                 [&_a]:underline
+                [&_img]:rounded-xl
+                [&_img]:my-6
+                [&_img]:max-w-full
             "
             inner_html=html_output.get()
             />

@@ -1,3 +1,8 @@
+---
+title: Privacy Policy
+description: How Gedaut handles personal data.
+label: Privacy Policy
+---
 # Privacy Policy (GDPR)
 
 Security and privacy are highly important to us. Currently, this website **does not collect, store, or process any of your personal data** (such as names, emails, phone numbers, or addresses).

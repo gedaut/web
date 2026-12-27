@@ -15,12 +15,12 @@ use hero::Hero;
 #[component]
 pub fn Home() -> impl IntoView {
     view! {
-        <main class="overflow-hidden pb-20">
+        <div class="overflow-hidden pb-20">
             <Hero />
             <About />
             <Benefits />
             <Environments />
             <Cta />
-        </main>
+        </div>
     }
 }

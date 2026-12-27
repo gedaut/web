@@ -1,7 +1,8 @@
 use crate::components::layout::logo::Logo;
+use crate::components::ui::localized_a::LocalizedA;
 use crate::i18n::*;
+use crate::site::{PAGES, Place};
 use leptos::prelude::*;
-use leptos_router::components::A;
 
 #[component]
 pub fn Footer() -> impl IntoView {
@@ -22,7 +23,7 @@ pub fn Footer() -> impl IntoView {
                     // Logo
                     <Logo />
 
-                    // Ikony sociálních sítí
+                    // Social media icons
                     <div class="flex items-center gap-5 text-lg opacity-60">
                         <a href="https://www.youtube.com/@gedaut" target="_blank" rel="noopener noreferrer" class="hover:text-[var(--color-primary)] transition-colors">"YouTube"</a>
                     </div>
@@ -33,15 +34,15 @@ pub fn Footer() -> impl IntoView {
 
                     // Legal links
                 <div class="flex flex-wrap justify-center gap-x-6 gap-y-2">
-                    <A href="/privacy-policy" attr:class="hover:underline">
-                        {t!(i18n, layout.footer.privacy_policy)}
-                    </A>
-                    <A href="/terms" attr:class="hover:underline">
-                        {t!(i18n, layout.footer.terms_of_service)}
-                    </A>
-                    <A href="/cookies" attr:class="hover:underline">
-                        {t!(i18n, layout.footer.cookies)}
-                    </A>
+                    {PAGES
+                        .iter()
+                        .filter(|page| page.place == Place::Footer)
+                        .map(|page| view! {
+                            <LocalizedA href=page.slug attr:class="hover:underline">
+                                {move || page.doc(i18n.get_locale()).label}
+                            </LocalizedA>
+                        })
+                        .collect_view()}
                 </div>
 
                     // Copyright

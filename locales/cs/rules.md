@@ -1,3 +1,8 @@
+---
+title: Pravidla
+description: Úplná pravidla míčového sportu Gedaut.
+label: Pravidla
+---
 # Základní ustanovení
 
 ## Název sportu

@@ -1,3 +1,8 @@
+---
+title: Cookies
+description: Jak web Gedaut používá cookies.
+label: Spravovat předvolby cookies
+---
 # Správa předvoleb cookies
 
 Tento web nevyužívá žádné sledovací, reklamní ani analytické cookies třetích stran (jako je Google Analytics nebo Facebook Pixel). Nesledujeme vás napříč internetem.

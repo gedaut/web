@@ -1,3 +1,4 @@
+pub mod article;
 pub mod home;
-pub mod legal;
-pub mod rules;
+pub mod page;
+pub mod tutorial;

@@ -1,3 +1,8 @@
+---
+title: Podmínky užití
+description: Podmínky užití webu Gedaut.
+label: Podmínky užití
+---
 # Podmínky užití platformy GEDAUT
 
 Vítejte na webu GEDAUT. Tato platforma slouží k podpoře a organizaci našeho nového sportu. Jelikož se jedná o nekomerční, hobby projekt ve fázi vývoje, používáním webu souhlasíte s následujícími pravidly:

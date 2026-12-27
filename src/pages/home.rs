@@ -1,9 +1,7 @@
-use crate::components::home::Home;
 use leptos::prelude::*;
 
-#[component]
-pub fn HomePage() -> impl IntoView {
-    view! {
-        <Home />
-    }
+use crate::components::home::Home;
+
+pub fn home(_body: &'static str) -> AnyView {
+    view! { <Home/> }.into_any()
 }

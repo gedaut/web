@@ -1,14 +1,11 @@
+use crate::components::layout::nav_links::NavLinks;
 use leptos::prelude::*;
-use leptos_router::components::A;
 
 use crate::components::layout::lang_toggler::LangToggle;
 use crate::components::layout::logo::Logo;
-use crate::components::ui::button::{Button, ButtonKind, Color};
-use crate::i18n::*;
 
 #[component]
 pub fn Navbar() -> impl IntoView {
-    let i18n = use_i18n();
     let open = RwSignal::new(false);
 
     let toggle = move |_| open.update(|v| *v = !*v);
@@ -35,17 +32,7 @@ pub fn Navbar() -> impl IntoView {
                 // ================= DESKTOP =================
                 <div class="hidden md:flex items-center gap-2">
 
-                    <A href="/">
-                        <Button kind=ButtonKind::Transparent(Color::Cyan)>
-                            {t!(i18n, layout.nav.home)}
-                        </Button>
-                    </A>
-
-                    <A href="/rules">
-                        <Button kind=ButtonKind::Transparent(Color::Cyan)>
-                            {t!(i18n, layout.nav.rules)}
-                        </Button>
-                    </A>
+                    <NavLinks/>
 
                     <div class="ml-2">
                         <LangToggle/>
@@ -86,17 +73,9 @@ pub fn Navbar() -> impl IntoView {
 
                 <div class="flex flex-col gap-2 px-6 py-3">
 
-                    <A href="/" on:click=close>
-                        <Button kind=ButtonKind::Transparent(Color::Cyan)>
-                            {t!(i18n, layout.nav.home)}
-                        </Button>
-                    </A>
-
-                    <A href="/rules" on:click=close>
-                        <Button kind=ButtonKind::Transparent(Color::Cyan)>
-                            {t!(i18n, layout.nav.rules)}
-                        </Button>
-                    </A>
+                    <div class="contents" on:click=close>
+                        <NavLinks/>
+                    </div>
 
                     <div class="pt-2">
                         <LangToggle/>
