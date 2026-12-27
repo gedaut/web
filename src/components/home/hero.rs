@@ -1,6 +1,6 @@
+use crate::components::ui::localized_a::LocalizedA;
 use crate::i18n::*;
 use leptos::prelude::*;
-use leptos_router::components::A;
 
 #[component]
 pub fn Hero() -> impl IntoView {
@@ -84,7 +84,7 @@ pub fn Hero() -> impl IntoView {
                         mt-9 flex flex-col justify-center
                         gap-4 sm:flex-row lg:justify-start
                     ">
-                        <A
+                        <LocalizedA
                             href="/rules"
                             attr:class="
                                 inline-flex items-center justify-center
@@ -97,7 +97,7 @@ pub fn Hero() -> impl IntoView {
                         >
                             {t!(i18n, home.hero.rules)}
                             <span aria-hidden="true">"→"</span>
-                        </A>
+                        </LocalizedA>
 
                         <a // TODO: maybe make a dedicated page to this and use A element
                             href="#about-game"

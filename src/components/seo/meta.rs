@@ -22,5 +22,6 @@ pub fn Seo(
         <Meta name="description" content=description/>
         <HeadLink rel="canonical" href=url(locale, slug)/>
         {alternates}
+        <HeadLink rel="alternate" hreflang="x-default" href=url(Locale::default(), slug)/>
     }
 }

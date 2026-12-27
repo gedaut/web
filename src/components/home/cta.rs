@@ -1,3 +1,4 @@
+use crate::components::ui::localized_a::LocalizedA;
 use crate::i18n::*;
 use leptos::prelude::*;
 
@@ -39,9 +40,8 @@ pub fn Cta() -> impl IntoView {
                         {t!(i18n, home.cta.description)}
                     </p>
 
-                    <a
-                        href="/rules"
-                        class="
+                    <LocalizedA href="/rules"
+                        attr:class="
                             mt-8 inline-flex items-center
                             justify-center gap-3
                             rounded-xl
@@ -53,7 +53,7 @@ pub fn Cta() -> impl IntoView {
                     >
                         {t!(i18n, home.cta.button)}
                         <span aria-hidden="true">"→"</span>
-                    </a>
+                    </LocalizedA>
                 </div>
             </div>
         </section>

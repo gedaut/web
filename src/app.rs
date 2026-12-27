@@ -117,7 +117,7 @@ fn LocaleLayout() -> impl IntoView {
         <Show when=move || locale.get().is_some() fallback=|| view! { <NotFound/> }>
             <header><Navbar/></header>
             <main><Outlet/></main>
-            <footer><Footer/></footer>
+            <Footer/>
         </Show>
     }
 }
