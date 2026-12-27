@@ -2,7 +2,7 @@ use leptos::prelude::AnyView;
 use leptos_i18n::Locale as LocaleTrait;
 
 use crate::i18n::Locale;
-use crate::pages::{article::article, home::home, tutorial::tutorial};
+use crate::pages::{article::article, home::home};
 
 pub const DOMAIN: &str = "https://gedaut.org";
 pub const SITE_NAME: &str = "Gedaut";
@@ -54,7 +54,7 @@ macro_rules! page {
 
 pub static PAGES: &[Page] = &[
     page!("", "home", Menu, home),
-    page!("tutorial", "tutorial", Menu, tutorial),
+    page!("tutorial", "tutorial", Menu, article),
     page!("rules", "rules", Menu, article),
     page!("privacy-policy", "legal/privacy", Footer, article),
     page!("terms", "legal/terms", Footer, article),
