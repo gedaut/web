@@ -66,12 +66,12 @@ impl Page {
         let (head, body) = (self.source)(locale)
             .strip_prefix("---\n")
             .and_then(|rest| rest.split_once("\n---\n"))
-            .unwrap_or_else(|| panic!("{}: chybí hlavička", self.slug));
+            .unwrap_or_else(|| panic!("{}: missing header", self.slug));
         let field = |key: &str| {
             head.lines()
                 .find_map(|line| line.strip_prefix(key)?.strip_prefix(':'))
                 .map(str::trim)
-                .unwrap_or_else(|| panic!("{}: chybí pole {key}", self.slug))
+                .unwrap_or_else(|| panic!("{}: missing field {key}", self.slug))
         };
         Doc {
             title: field("title"),
