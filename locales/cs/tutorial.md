@@ -5,4 +5,4 @@ label: Návod
 ---
 # Návod pro začátečníky
 
-Sem napište první kroky.
+TODO :)
