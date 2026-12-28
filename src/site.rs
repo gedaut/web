@@ -52,14 +52,14 @@ macro_rules! page {
     };
 }
 
-pub static PAGES: &[Page] = &[
-    page!("", "home", Menu, home),
-    page!("tutorial", "tutorial", Menu, article),
-    page!("rules", "rules", Menu, article),
-    page!("privacy-policy", "legal/privacy", Footer, article),
-    page!("terms", "legal/terms", Footer, article),
-    page!("cookies", "legal/cookies", Footer, article),
-];
+pub static HOME: Page = page!("", "home", Menu, home);
+pub static TUTORIAL: Page = page!("tutorial", "tutorial", Menu, article);
+pub static RULES: Page = page!("rules", "rules", Menu, article);
+pub static PRIVACY: Page = page!("privacy-policy", "legal/privacy", Footer, article);
+pub static TERMS: Page = page!("terms", "legal/terms", Footer, article);
+pub static COOKIES: Page = page!("cookies", "legal/cookies", Footer, article);
+
+pub static PAGES: &[&Page] = &[&HOME, &TUTORIAL, &RULES, &PRIVACY, &TERMS, &COOKIES];
 
 impl Page {
     pub fn doc(&self, locale: Locale) -> Doc {

@@ -3,12 +3,13 @@
     "label": "Team ball sport",
     "title": "One ball. Teams competing. A game full of surprises.",
     "description": "A dynamic team sport where awareness, teamwork and timing make the difference. In the pool or outside it.",
-    "rules": "Explore the rules",
+    "rules": "Full rules",
     "learn_more": "What is Gedaut?",
     "environment_label": "Environment",
     "environment_value": "Water and land",
     "principle_label": "What matters",
-    "principle_value": "Teamwork"
+    "principle_value": "Teamwork",
+    "tutorial": "Quick guide"
   },
   "about": {
     "label": "Discover Gedaut",
@@ -48,7 +49,8 @@
   "cta": {
     "title": "Ready to discover Gedaut?",
     "description": "Find out how to play, explore the rules and get ready for your first game.",
-    "button": "Explore the rules"
+    "button": "Full rules",
+    "tutorial": "Quick guide"
   },
   "seo_title": "Gedaut – a ball sport",
   "seo_description": "Gedaut is a ball sport for a pool or a circular field."

@@ -1,9 +1,9 @@
 ---
 title: Návod pro začátečníky
-description: Gedaut za 2 minuty: cíl hry, podání, imunita, zmražení, duchové a fauly.
+description: Gedaut ve zkratce: cíl hry, podání, imunita, zmražení, duchové a fauly.
 label: Návod
 ---
-# GEDAUT za 2 minuty 🏐💦
+# GEDAUT ve zkratce 🏐💦
 
 **Cíl:** Zůstat se svým týmem jako poslední.
 

@@ -3,12 +3,13 @@
     "label": "Týmový míčový sport",
     "title": "Jeden míč. Týmy proti sobě. Hra plná zvratů.",
     "description": "Dynamický týmový sport, ve kterém rozhoduje postřeh, spolupráce a správné načasování. Ať už jsi v bazénu, nebo mimo něj.",
-    "rules": "Poznat pravidla",
+    "rules": "Celá pravidla",
     "learn_more": "Co je Gedaut?",
     "environment_label": "Prostředí",
     "environment_value": "Voda i souš",
     "principle_label": "Rozhoduje",
-    "principle_value": "Týmová hra"
+    "principle_value": "Týmová hra",
+    "tutorial": "Rychlý návod"
   },
   "about": {
     "label": "Seznam se s Gedautem",
@@ -48,7 +49,8 @@
   "cta": {
     "title": "Chceš poznat Gedaut?",
     "description": "Zjisti, jak se hraje, poznej pravidla a připrav se na první hru.",
-    "button": "Přejít na pravidla"
+    "button": "Celá pravidla",
+    "tutorial": "Rychlý návod"
   },
   "seo_title": "Gedaut – míčový sport",
   "seo_description": "Gedaut je míčový sport pro bazén i kruhové hřiště."

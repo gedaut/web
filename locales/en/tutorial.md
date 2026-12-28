@@ -1,9 +1,9 @@
 ---
 title: Beginner’s guide
-description: Gedaut in 2 minutes: the goal, the serve, Shield, Bind, ghosts and fouls.
+description: Gedaut in short: the goal, the serve, Shield, Bind, ghosts and fouls.
 label: Guide
 ---
-# GEDAUT in 2 minutes 🏐💦
+# GEDAUT in short 🏐💦
 
 **Goal:** Be the last team standing.
 
