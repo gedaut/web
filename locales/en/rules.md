@@ -24,7 +24,7 @@ Excludes competition organization, referees, technical stoppages, and penalties 
 The playing field must be one of the following:
 
 * A circular pool, viewed from above, with a diameter of approximately 3 m to 9 m.
-* A circular playing area with a diameter of approximately 10 m to 50 m, bounded by a line.
+* A circular playing area with a diameter of approximately 10 m to 30 m, bounded by a line.
 
 The playing field must not contain any dangerous or sharp parts.
 

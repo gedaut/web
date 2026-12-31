@@ -1,7 +1,7 @@
 {
   "hero": {
     "label": "Týmový míčový sport",
-    "title": "Jeden míč. Nenech ho skončit venku po svém doteku.",
+    "title": "Jeden míč. Nepošli ho ven.",
     "lead": "Hraje se v kruhu, ve vodě i na suchu. Míč letí, stavy se mění a během okamžiku se z lovce stává cíl.",
     "tutorial": "Rychlý návod",
     "rules": "Celá pravidla",
@@ -35,31 +35,31 @@
     "lose": "Skončí",
     "shield": {
       "name": "Imunita",
-      "text": "Poslední dotek tě nevyřadí. Poslat míč ven je ale pořád faul.",
+      "text": "Poslední dotek tě nevyřadí. Poslat míč ven je ale faul.",
       "gain": "podáním na začátku kola, stíněním nebo po faulu soupeře",
       "lose": "dotekem míče s hladinou či zemí, nebo po míči venku"
     },
     "bind": {
       "name": "Zmražení",
       "text": "Na míč nesmíš rukama od ramen dolů. Zbývá hlava, tělo a nohy.",
-      "gain": "vybitím, vlastním faulem nebo podáním svého týmu na začátku kola",
+      "gain": "podáním svého týmu na začátku kola, vybitím nebo po vlastním faulu",
       "lose": "dotekem míče se stěnou, čárou nebo jiným hráčem"
     },
     "fuse": {
       "title": "Stínění",
-      "text": "Míč se dotýká soupeře a ty se ho dotkneš taky, ale ne rukou od zápěstí. Uvnitř kruhu tím získáš imunitu."
+      "text": "Dotkni se uvnitř kruhu soupeře, na kterém je zrovna míč (ne rukou od zápěstí), a získáš imunitu."
     },
     "chain": {
       "title": "Vybití",
-      "text": "Míč se dotkne hráče, hned soupeře a hned země či hladiny. Ten druhý je zmražený."
+      "text": "Míč se dotkne hráče, hned soupeře (ruce od zápěstí dolů se nepočítají) a hned země či hladiny. Ten druhý je zmražený."
     }
   },
   "practice": {
     "title": "Vyhrává, kdo čte hru",
     "lead": "Síla pomůže, ale rozhoduje, co uvidíš o vteřinu dřív.",
     "read": {
-      "title": "Čti stavy",
-      "text": "Než zahraješ, měj přehled, kdo je imunní a kdo zmražený. Podle toho se mění, na koho mířit."
+      "title": "Stavy jsou dočasné",
+      "text": "Máš-li míč v ruce, nikdo jiný už zmražený není a jedním dotekem o hladinu či zem smažeš všem imunitu."
     },
     "guess": {
       "title": "Předvídej",
@@ -75,15 +75,15 @@
     }
   },
   "ghost": {
-    "title": "Vypadl jsi? Hraješ dál.",
-    "text": "Jako duch hlídáš okraj kruhu. Zpracuješ-li míč, ukončíš hru dřív, než někoho ze svých vyřadí."
+    "title": "„Vypadneš, ale neodcházíš.“",
+    "text": "Duch vrací míč do hry a jeho zpracováním ji může ve správnou chvíli ukončit."
   },
   "field": {
     "title": "Stačí kruh a míč",
     "pool": "Ve vodě",
     "pool_text": "Kruhový bazén o průměru přibližně 3 až 9 m.",
     "land": "Na suchu",
-    "land_text": "Kruh ohraničený čárou o průměru přibližně 10 až 50 m.",
+    "land_text": "Kruh ohraničený čárou o průměru přibližně 10 až 30 m.",
     "ball": "Míč má 15 až 30 cm a nezraní ani při prudké střele."
   },
   "cta": {

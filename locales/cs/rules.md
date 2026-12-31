@@ -24,7 +24,7 @@ Bez organizace soutěže, rozhodčích, technických přerušení a trestů nad 
 Hřiště tvoří jedna z těchto možností:
 
 * Bazén kruhového půdorysu o průměru přibližně 3 m až 9 m.
-* Kruhová plocha o průměru přibližně 10 m až 50 m, ohraničená čárou.
+* Kruhová plocha o průměru přibližně 10 m až 30 m, ohraničená čárou.
 
 Hřiště nesmí obsahovat nebezpečné a ostré části.
 

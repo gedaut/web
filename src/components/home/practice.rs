@@ -19,7 +19,7 @@ pub fn Practice() -> impl IntoView {
     </Section>
     <section class="mx-auto max-w-5xl px-6">
         <div class="rounded-3xl bg-gradient-to-br from-[var(--color-primary)] to-[var(--color-accent)] px-8 py-14 text-center text-[var(--color-surface-950)]">
-            <h2 class="text-3xl font-black uppercase">{t!(i18n, home.ghost.title)}</h2>
+            <h2 class="text-3xl font-black italic sm:text-5xl">{t!(i18n, home.ghost.title)}</h2>
             <p class="mx-auto mt-4 max-w-2xl text-lg">{t!(i18n, home.ghost.text)}</p>
         </div>
     </section>

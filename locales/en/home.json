@@ -1,7 +1,7 @@
 {
   "hero": {
     "label": "A team ball sport",
-    "title": "One ball. Don’t let it end up outside off your touch.",
+    "title": "One ball. Don’t send it out.",
     "lead": "Played in a circle, in water or on dry land. The ball flies, states change and in a moment the hunter becomes the target.",
     "tutorial": "Quick guide",
     "rules": "Full rules",
@@ -35,31 +35,31 @@
     "lose": "Ends",
     "shield": {
       "name": "Shield",
-      "text": "Your last touch won’t eliminate you. Sending the ball out is still a foul.",
+      "text": "Your last touch won’t eliminate you. Sending the ball out is a foul.",
       "gain": "by the serve that starts a round, by a Fuse or after an opponent’s foul",
       "lose": "when the ball touches the water or ground, or after it goes out"
     },
     "bind": {
       "name": "Bind",
       "text": "No touching the ball with your arms. Use your head, body and legs.",
-      "gain": "by a Chain, your own foul or your team’s serve at the start of a round",
+      "gain": "by your team’s serve that starts a round, by a Chain or after your own foul",
       "lose": "when the ball touches the wall, the line or another player"
     },
     "fuse": {
       "title": "Fuse",
-      "text": "The ball is touching an opponent and you touch them too, not with your hand. Inside the circle that gives you Shield."
+      "text": "Touch an opponent inside the circle while the ball is on them (not with your hand) and you gain Shield."
     },
     "chain": {
       "title": "Chain",
-      "text": "The ball touches a player, then an opponent, then the ground or water. The second one gets Bind."
+      "text": "The ball touches a player, then an opponent (hands from the wrist down don’t count), then the ground or water. The second one gets Bind."
     }
   },
   "practice": {
     "title": "Read the game to win",
     "lead": "Power helps, but what you see a second early decides.",
     "read": {
-      "title": "Read the states",
-      "text": "Before you play, know who has Shield and who has Bind. It changes whom to target."
+      "title": "States are temporary",
+      "text": "With the ball in your hands, no one else is under Bind, and one touch on the water or ground wipes every Shield."
     },
     "guess": {
       "title": "Anticipate",
@@ -75,15 +75,15 @@
     }
   },
   "ghost": {
-    "title": "Eliminated? Keep playing.",
-    "text": "As a ghost you guard the edge. Take control of the ball and you end the game before a teammate goes out."
+    "title": "“You’re out, but you’re not gone.”",
+    "text": "A ghost brings the ball back and, by taking control of it, can end the game at the right moment."
   },
   "field": {
     "title": "All you need is a circle and a ball",
     "pool": "In water",
     "pool_text": "A circular pool about 3 to 9 m across.",
     "land": "On land",
-    "land_text": "A circle marked by a line, about 10 to 50 m across.",
+    "land_text": "A circle marked by a line, about 10 to 30 m across.",
     "ball": "The ball is 15 to 30 cm and doesn’t injure, even when struck hard."
   },
   "cta": {

@@ -9,7 +9,7 @@ pub fn Buttons() -> impl IntoView {
     let i18n = use_i18n();
     view! {
         <div class="mt-9 flex flex-col justify-center gap-4 sm:flex-row">
-            <LocalizedA href=TUTORIAL.slug attr:class="rounded-xl bg-gradient-to-r from-[var(--color-primary)] to-[var(--color-accent)] px-7 py-4 text-center font-bold text-[var(--color-surface-950)] transition hover:scale-[1.03]">
+            <LocalizedA href=TUTORIAL.slug attr:class="rounded-xl bg-[var(--color-primary)] px-7 py-4 text-center font-bold text-[var(--color-surface-950)] transition hover:scale-[1.03]">
                 {t!(i18n, home.hero.tutorial)}
             </LocalizedA>
             <LocalizedA href=RULES.slug attr:class="rounded-xl border border-white/15 px-7 py-4 text-center font-bold text-[var(--color-text)] transition hover:border-[var(--color-primary)]">
@@ -32,7 +32,7 @@ pub fn Hero() -> impl IntoView {
             <div class="mx-auto grid w-full max-w-7xl items-center gap-12 px-6 py-20 lg:grid-cols-2">
                 <div class="text-center">
                     <p class="text-sm font-bold uppercase tracking-[0.2em] text-[var(--color-primary)]">{t!(i18n, home.hero.label)}</p>
-                    <h1 class="mt-4 bg-gradient-to-r from-[var(--color-primary)] to-[var(--color-accent)] bg-clip-text text-6xl font-black uppercase text-transparent sm:text-8xl">{SITE_NAME.to_uppercase()}</h1>
+                    <h1 class="mt-4 text-6xl font-black uppercase text-[var(--color-accent)] sm:text-8xl">{SITE_NAME.to_uppercase()}</h1>
                     <p class="mt-6 text-2xl font-bold text-[var(--color-text)] sm:text-3xl">{t!(i18n, home.hero.title)}</p>
                     <p class="mx-auto mt-5 max-w-xl leading-relaxed text-[var(--color-text-muted)]">{t!(i18n, home.hero.lead)}</p>
                     <Buttons/>

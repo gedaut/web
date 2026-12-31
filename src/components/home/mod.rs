@@ -8,7 +8,7 @@ use leptos::prelude::*;
 #[component]
 fn Card(title: AnyView, children: Children) -> impl IntoView {
     view! {
-        <article class="rounded-2xl border border-white/10 bg-gradient-to-br from-white/5 to-transparent p-7">
+        <article class="rounded-2xl border border-white/10 bg-gradient-to-br from-white/5 to-transparent p-7 transition hover:-translate-y-1 hover:border-[var(--color-primary)]/50">
             <h3 class="text-xl font-black text-[var(--color-primary)]">{title}</h3>
             <div class="mt-3 leading-relaxed text-[var(--color-text-muted)]">{children()}</div>
         </article>
