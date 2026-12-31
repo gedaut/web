@@ -1,57 +1,93 @@
 {
   "hero": {
     "label": "Týmový míčový sport",
-    "title": "Jeden míč. Týmy proti sobě. Hra plná zvratů.",
-    "description": "Dynamický týmový sport, ve kterém rozhoduje postřeh, spolupráce a správné načasování. Ať už jsi v bazénu, nebo mimo něj.",
+    "title": "Jeden míč. Nenech ho skončit venku po svém doteku.",
+    "lead": "Hraje se v kruhu, ve vodě i na suchu. Míč letí, stavy se mění a během okamžiku se z lovce stává cíl.",
+    "tutorial": "Rychlý návod",
     "rules": "Celá pravidla",
-    "learn_more": "Co je Gedaut?",
-    "environment_label": "Prostředí",
-    "environment_value": "Voda i souš",
-    "principle_label": "Rozhoduje",
-    "principle_value": "Týmová hra",
-    "tutorial": "Rychlý návod"
+    "field": "Hřiště",
+    "field_value": "Kruh",
+    "goal": "Cíl",
+    "goal_value": "Zůstat poslední"
   },
-  "about": {
-    "label": "Seznam se s Gedautem",
-    "title": "Sport, ve kterém záleží na každém okamžiku.",
-    "paragraph_1": "Gedaut je týmový míčový sport, ve kterém se střetává rychlost, přesnost, taktika a spolupráce. Hráči musí sledovat dění kolem sebe, správně reagovat a využívat příležitosti, které se během hry naskytnou.",
-    "paragraph_2": "Nestačí jen dobře zahrát míč. Důležité je také porozumět hře, spolupracovat s týmem a předvídat následující situaci."
-  },
-  "benefits": {
-    "label": "Více než jen míč",
-    "title": "Proč hrát Gedaut?",
-    "teamwork": {
-      "title": "Týmová spolupráce",
-      "description": "Úspěch není jen o jednotlivci. Sleduj svůj tým, komunikuj a hraj společně."
+  "flow": {
+    "title": "Jak běží hra",
+    "s1": {
+      "title": "Podání",
+      "text": "Kolo začíná míčem poslaným zevnitř kruhu přes jeho střed."
     },
-    "reflexes": {
-      "title": "Postřeh a rychlost",
-      "description": "Situace se mění a ty musíš být připraven rychle reagovat."
+    "s2": {
+      "title": "Výměna",
+      "text": "Hraje se celým tělem, dokud to tvůj stav dovolí. S míčem v ruce se nechodí ani neplave."
     },
-    "tactics": {
-      "title": "Taktika a rozhodování",
-      "description": "Rozhoduje nejen to, co uděláš, ale také kdy a jak to uděláš."
+    "s3": {
+      "title": "Vypadnutí",
+      "text": "Míč celý venku se něčeho dotkne. Kdo ho hrál poslední a nemá imunitu, vypadává."
+    },
+    "s4": {
+      "title": "Vhazování",
+      "text": "Vyřazený se stává duchem, vhodí míč zpět a jede se dál."
     }
   },
-  "environments": {
-    "label": "Žádné hranice bazénu",
-    "title": "Gedaut se přizpůsobí prostředí.",
-    "description": "Gedaut není omezený pouze na vodní prostředí. Hrát ho můžeš v bazénu i mimo něj.",
-    "water": {
-      "title": "Ve vodě",
-      "description": "Bazénové prostředí nabízí vlastní dynamiku a specifický způsob pohybu při hře."
+  "states": {
+    "title": "Dva stavy, které otáčejí hru",
+    "gain": "Získáš",
+    "lose": "Skončí",
+    "shield": {
+      "name": "Imunita",
+      "text": "Poslední dotek tě nevyřadí. Poslat míč ven je ale pořád faul.",
+      "gain": "podáním na začátku kola, stíněním nebo po faulu soupeře",
+      "lose": "dotekem míče s hladinou či zemí, nebo po míči venku"
     },
-    "land": {
-      "title": "Mimo bazén",
-      "description": "Gedaut lze hrát i na suchu. K jeho hraní tedy nemusíš mít k dispozici bazén."
+    "bind": {
+      "name": "Zmražení",
+      "text": "Na míč nesmíš rukama od ramen dolů. Zbývá hlava, tělo a nohy.",
+      "gain": "vybitím, vlastním faulem nebo podáním svého týmu na začátku kola",
+      "lose": "dotekem míče se stěnou, čárou nebo jiným hráčem"
+    },
+    "fuse": {
+      "title": "Stínění",
+      "text": "Míč se dotýká soupeře a ty se ho dotkneš taky, ale ne rukou od zápěstí. Uvnitř kruhu tím získáš imunitu."
+    },
+    "chain": {
+      "title": "Vybití",
+      "text": "Míč se dotkne hráče, hned soupeře a hned země či hladiny. Ten druhý je zmražený."
     }
+  },
+  "practice": {
+    "title": "Vyhrává, kdo čte hru",
+    "lead": "Síla pomůže, ale rozhoduje, co uvidíš o vteřinu dřív.",
+    "read": {
+      "title": "Čti stavy",
+      "text": "Než zahraješ, měj přehled, kdo je imunní a kdo zmražený. Podle toho se mění, na koho mířit."
+    },
+    "guess": {
+      "title": "Předvídej",
+      "text": "Sleduj, kam soupeř natáčí tělo. Dobré postavení ušetří zoufalý skok."
+    },
+    "tempo": {
+      "title": "Měň tempo",
+      "text": "Rychlý odraz nedá čas na reakci, klidná přihrávka zase rozhýbe obranu."
+    },
+    "rescue": {
+      "title": "Nevzdávej míč",
+      "text": "Venku ještě není konec. Dotek hráče nebo ducha se nepočítá, takže se dá vracet."
+    }
+  },
+  "ghost": {
+    "title": "Vypadl jsi? Hraješ dál.",
+    "text": "Jako duch hlídáš okraj kruhu. Zpracuješ-li míč, ukončíš hru dřív, než někoho ze svých vyřadí."
+  },
+  "field": {
+    "title": "Stačí kruh a míč",
+    "pool": "Ve vodě",
+    "pool_text": "Kruhový bazén o průměru přibližně 3 až 9 m.",
+    "land": "Na suchu",
+    "land_text": "Kruh ohraničený čárou o průměru přibližně 10 až 50 m.",
+    "ball": "Míč má 15 až 30 cm a nezraní ani při prudké střele."
   },
   "cta": {
-    "title": "Chceš poznat Gedaut?",
-    "description": "Zjisti, jak se hraje, poznej pravidla a připrav se na první hru.",
-    "button": "Celá pravidla",
-    "tutorial": "Rychlý návod"
-  },
-  "seo_title": "Gedaut – míčový sport",
-  "seo_description": "Gedaut je míčový sport pro bazén i kruhové hřiště."
+    "title": "Vezmi míč a vyznač kruh",
+    "text": "Základy pochytíš rychle, finesy při hře."
+  }
 }

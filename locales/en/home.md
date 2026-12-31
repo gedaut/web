@@ -1,5 +1,5 @@
 ---
-title: Gedaut – a ball sport
-description: Gedaut is a ball sport for a pool or a circular field.
+title: Gedaut – an elimination ball sport
+description: Gedaut is a team ball sport: send the ball out of the circle and you’re out. Last team standing wins the round. Pool or dry land.
 label: Home
 ---

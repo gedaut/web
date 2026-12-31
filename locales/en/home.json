@@ -1,57 +1,93 @@
 {
   "hero": {
-    "label": "Team ball sport",
-    "title": "One ball. Teams competing. A game full of surprises.",
-    "description": "A dynamic team sport where awareness, teamwork and timing make the difference. In the pool or outside it.",
+    "label": "A team ball sport",
+    "title": "One ball. Don’t let it end up outside off your touch.",
+    "lead": "Played in a circle, in water or on dry land. The ball flies, states change and in a moment the hunter becomes the target.",
+    "tutorial": "Quick guide",
     "rules": "Full rules",
-    "learn_more": "What is Gedaut?",
-    "environment_label": "Environment",
-    "environment_value": "Water and land",
-    "principle_label": "What matters",
-    "principle_value": "Teamwork",
-    "tutorial": "Quick guide"
+    "field": "Field",
+    "field_value": "A circle",
+    "goal": "Goal",
+    "goal_value": "Be the last"
   },
-  "about": {
-    "label": "Discover Gedaut",
-    "title": "A sport where every moment matters.",
-    "paragraph_1": "Gedaut is a team ball sport combining speed, accuracy, tactics and teamwork. Players must stay aware of their surroundings, react quickly and make the most of opportunities.",
-    "paragraph_2": "It takes more than simply playing the ball well. Understanding the game, working together and anticipating what comes next are just as important."
-  },
-  "benefits": {
-    "label": "More than just a ball",
-    "title": "Why play Gedaut?",
-    "teamwork": {
-      "title": "Teamwork",
-      "description": "Success is not just about individuals. Stay aware of your team, communicate and play together."
+  "flow": {
+    "title": "How play flows",
+    "s1": {
+      "title": "Serve",
+      "text": "A round starts with the ball played from inside the circle across its centre."
     },
-    "reflexes": {
-      "title": "Awareness and speed",
-      "description": "Situations change constantly, and you need to be ready to react."
+    "s2": {
+      "title": "Rally",
+      "text": "Play with your whole body, as far as your state allows. No walking or swimming with the ball in your arm."
     },
-    "tactics": {
-      "title": "Tactics and decisions",
-      "description": "It is not just what you do that matters, but also when and how you do it."
+    "s3": {
+      "title": "Out",
+      "text": "A ball completely outside touches something. Whoever played it last without Shield is eliminated."
+    },
+    "s4": {
+      "title": "Drop-in",
+      "text": "The eliminated player becomes a ghost, drops the ball back in and play goes on."
     }
   },
-  "environments": {
-    "label": "Beyond the pool",
-    "title": "Gedaut adapts to its environment.",
-    "description": "Gedaut is not limited to aquatic environments. You can play it in a pool or outside one.",
-    "water": {
-      "title": "In the water",
-      "description": "The pool offers its own dynamics and a distinctive way of moving during the game."
+  "states": {
+    "title": "Two states that turn the game",
+    "gain": "Gained",
+    "lose": "Ends",
+    "shield": {
+      "name": "Shield",
+      "text": "Your last touch won’t eliminate you. Sending the ball out is still a foul.",
+      "gain": "by the serve that starts a round, by a Fuse or after an opponent’s foul",
+      "lose": "when the ball touches the water or ground, or after it goes out"
     },
-    "land": {
-      "title": "Outside the pool",
-      "description": "Gedaut can also be played on land. You don't need access to a swimming pool to play."
+    "bind": {
+      "name": "Bind",
+      "text": "No touching the ball with your arms. Use your head, body and legs.",
+      "gain": "by a Chain, your own foul or your team’s serve at the start of a round",
+      "lose": "when the ball touches the wall, the line or another player"
+    },
+    "fuse": {
+      "title": "Fuse",
+      "text": "The ball is touching an opponent and you touch them too, not with your hand. Inside the circle that gives you Shield."
+    },
+    "chain": {
+      "title": "Chain",
+      "text": "The ball touches a player, then an opponent, then the ground or water. The second one gets Bind."
     }
+  },
+  "practice": {
+    "title": "Read the game to win",
+    "lead": "Power helps, but what you see a second early decides.",
+    "read": {
+      "title": "Read the states",
+      "text": "Before you play, know who has Shield and who has Bind. It changes whom to target."
+    },
+    "guess": {
+      "title": "Anticipate",
+      "text": "Watch how opponents turn their bodies. Good position saves a desperate dive."
+    },
+    "tempo": {
+      "title": "Change tempo",
+      "text": "A quick deflection leaves no time to react, a calm pass gets the defence moving."
+    },
+    "rescue": {
+      "title": "Never give up the ball",
+      "text": "Outside isn’t over. Touching a player or a ghost doesn’t count, so it can come back."
+    }
+  },
+  "ghost": {
+    "title": "Eliminated? Keep playing.",
+    "text": "As a ghost you guard the edge. Take control of the ball and you end the game before a teammate goes out."
+  },
+  "field": {
+    "title": "All you need is a circle and a ball",
+    "pool": "In water",
+    "pool_text": "A circular pool about 3 to 9 m across.",
+    "land": "On land",
+    "land_text": "A circle marked by a line, about 10 to 50 m across.",
+    "ball": "The ball is 15 to 30 cm and doesn’t injure, even when struck hard."
   },
   "cta": {
-    "title": "Ready to discover Gedaut?",
-    "description": "Find out how to play, explore the rules and get ready for your first game.",
-    "button": "Full rules",
-    "tutorial": "Quick guide"
-  },
-  "seo_title": "Gedaut – a ball sport",
-  "seo_description": "Gedaut is a ball sport for a pool or a circular field."
+    "title": "Grab a ball, mark a circle",
+    "text": "You’ll get the basics fast and the finer points by playing."
+  }
 }
