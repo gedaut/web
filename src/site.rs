@@ -10,6 +10,7 @@ pub const SITE_NAME: &str = "Gedaut";
 pub const SOCIALS: &[(&str, &str)] = &[
     ("YouTube", "https://www.youtube.com/@gedaut"),
     ("Discord", "https://discord.gedaut.org"),
+    ("Instagram", "https://www.instagram.com/gedaut.sport"),
 ];
 
 #[derive(Clone, Copy, PartialEq)]
