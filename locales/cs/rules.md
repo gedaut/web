@@ -47,7 +47,9 @@ Fyzická osoba účastnící se v nejširším kontextu soutěže.
 ## *Hráč*
 *Účastník* (s vybavením) hrající v aktuální *hře*.
 
-* **gedautovaný:** Dotkl se *míče* jako poslední před *míčem* mimo. Pokud nejde určit, nastane technické přerušení.
+* **Gedautovaný:** Dotkl se *míče* jako poslední před *míčem* mimo. Pokud nejde určit, nastane technické přerušení.
+* **Horní končetina:** Od ramene dolů.
+* **Ruka:** Od zápěstí dolů.
 
 ## *Tým*
 Seskupení jednoho nebo více *účastníků*.
@@ -71,7 +73,7 @@ Objem ohraničený spodní a boční hranicí včetně jejich objemů, jehož vn
 ## *Míč*
 Jediný míč, se kterým se hraje.
 
-* **mimo:** Zcela mimo *prostor* se *dotkne* hmoty kromě *ducha* a *hráče*.
+* **Mimo:** Zcela mimo *prostor* se *dotkne* hmoty kromě *ducha* a *hráče*.
 
 ## *Hra*
 Základní hrací jednotka. *Herní* stavy, akce, interakce a fauly vznikají, vyhodnocují se a nejpozději s jejím koncem zanikají, není-li stanoveno jinak.
@@ -96,7 +98,7 @@ Stav *týmu* přebírá každý jeho *hráč*.
 * **Zánik:** *Míč* se *dotýká* spodní hranice *prostoru* nebo po *míči* mimo.
 
 ## Zmražení
-* **Porušení:** *Hráč* se *dotýká* *míče* horní končetinou (od ramene dolů).
+* **Porušení:** *Hráč* se *dotýká* *míče* horní končetinou.
 * **Zánik:** *Míč* se *dotýká* boční hranice *prostoru* nebo jiného *hráče*.
 
 ---
@@ -120,7 +122,7 @@ Zahájení *hry* odehráním *míče*.
 ---
 
 # *Herní* interakce
-*Hráč* A a *hráč* B jsou z jiných *týmů*. Ruce *hráče* B (od zápěstí dolů) se nepočítají jako jeho součást.
+*Hráč* A a *hráč* B jsou z jiných *týmů*. Ruce *hráče* B se nepočítají jako jeho součást.
 
 ## Stínění
 * **Spouštěč:** *Míč* se *dotýká* *hráče* A, který se současně *dotýká* *hráče* B. Oba *doteky* probíhají ve vnitřku *prostoru*.
@@ -142,7 +144,7 @@ Zahájení *hry* odehráním *míče*.
 * **Nesprávné podání:** Porušení požadavku akce podání.
 * **Porušení imunity:** Porušení svého stavu imunita.
 * **Porušení zmražení:** Porušení svého stavu zmražení.
-* **Pohyb s *míčem*:** *Hráč* plave, chodí nebo běhá s *míčem* v horní končetině (od ramene dolů).
+* **Pohyb s *míčem*:** *Hráč* plave, chodí nebo běhá s *míčem* v horní končetině.
 * **Zdržování *hry*:** *Hráč* je dlouho buď celým tělem mimo vnitřek *prostoru*, nebo drží *míč* (obojí přibližně 5 sekund), nebo dlouho neumožní jinému *týmu* *dotknout* se *míče* (přibližně 50 sekund).
 * **Nedovolený kontakt (omezující):** *Hráč* drží, strká, přitlačuje nebo jinak aktivně omezuje soupeře v pohybu.
 * **Zasažení očí (omezující):** *Hráč* použije jakoukoli látku tak, aby se dostala do očí soupeře.

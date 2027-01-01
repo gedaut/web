@@ -47,7 +47,9 @@ A natural person participating in the competition in the broadest sense.
 ## *Player*
 A *participant* (with equipment) who is playing in the current *game*.
 
-* **gedauted:** Last *touched* the *ball* before *ball* out. If they cannot be determined, a technical stoppage occurs.
+* **Gedauted:** Last *touched* the *ball* before *ball* out. If they cannot be determined, a technical stoppage occurs.
+* **Upper limb:** From the shoulder down.
+* **Hand:** From the wrist down.
 
 ## *Team*
 A group consisting of one or more *participants*.
@@ -71,7 +73,7 @@ A volume bounded by a bottom boundary and a side boundary, including the volumes
 ## *Ball*
 The only ball being played with.
 
-* **out:** Entirely outside the *space*, *touches* matter other than a *ghost* or a *player*.
+* **Out:** Entirely outside the *space*, *touches* matter other than a *ghost* or a *player*.
 
 ## *Game*
 The basic playing unit. *Game* states, actions, interactions, and fouls arise, are evaluated, and expire at the latest at its end, unless specified otherwise.
@@ -96,7 +98,7 @@ A *team's* state is inherited by each of its *players*.
 * **Expiration:** The *ball* is *touching* the bottom boundary of the *space*, or after *ball* out.
 
 ## Bind
-* **Violation:** The *player* *touches* the *ball* with an upper limb (from the shoulder down).
+* **Violation:** The *player* *touches* the *ball* with an upper limb.
 * **Expiration:** The *ball* is *touching* the side boundary of the *space* or another *player*.
 
 ---
@@ -120,7 +122,7 @@ Initiation of a *game* by playing the *ball*.
 ---
 
 # *Game* Interactions
-*Player* A and *player* B are from different *teams*. The hands of *player* B (from the wrist down) do not count as part of that *player*.
+*Player* A and *player* B are from different *teams*. The hands of *player* B do not count as part of that *player*.
 
 ## Fuse
 * **Trigger:** The *ball* is *touching* *player* A, who is simultaneously *touching* *player* B. Both *touches* take place in the interior of the *space*.
@@ -142,7 +144,7 @@ Initiation of a *game* by playing the *ball*.
 * **Incorrect Serve:** Violation of the requirement of the serve action.
 * **Shield Violation:** Violation of one's own shield state.
 * **Bind Violation:** Violation of one's own bind state.
-* **Traveling with the *Ball*:** A *player* swims, walks, or runs with the *ball* in an upper limb (from the shoulder down).
+* **Traveling with the *Ball*:** A *player* swims, walks, or runs with the *ball* in an upper limb.
 * **Delay of *Game*:** A *player* remains for a long time either entirely outside the interior of the *space* or holding the *ball* (approximately 5 seconds in either case), or does not allow another *team* to *touch* the *ball* for a long time (approximately 50 seconds).
 * **Illegal Contact (restricting):** A *player* holds, pushes, presses, or otherwise actively restricts an opponent's movement.
 * **Eye Contamination (restricting):** A *player* uses any substance in such a way that it gets into an opponent's eyes.
