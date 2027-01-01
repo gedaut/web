@@ -1,7 +1,7 @@
 use crate::components::layout::logo::Logo;
 use crate::components::ui::localized_a::LocalizedA;
 use crate::i18n::*;
-use crate::site::{PAGES, Place};
+use crate::site::{PAGES, Place, SOCIALS};
 use leptos::prelude::*;
 
 #[component]
@@ -23,9 +23,16 @@ pub fn Footer() -> impl IntoView {
                     // Logo
                     <Logo />
 
-                    // Social media icons
+                    // Social links
                     <div class="flex items-center gap-5 text-lg opacity-60">
-                        <a href="https://www.youtube.com/@gedaut" target="_blank" rel="noopener noreferrer" class="hover:text-[var(--color-primary)] transition-colors">"YouTube"</a>
+                        {SOCIALS
+                            .iter()
+                            .map(|&(name, url)| view! {
+                                <a href=url target="_blank" rel="noopener noreferrer" class="hover:text-[var(--color-primary)] transition-colors">
+                                    {name}
+                                </a>
+                            })
+                            .collect_view()}
                     </div>
                 </div>
 

@@ -7,6 +7,11 @@ use crate::pages::{article::article, home::home};
 pub const DOMAIN: &str = "https://gedaut.org";
 pub const SITE_NAME: &str = "Gedaut";
 
+pub const SOCIALS: &[(&str, &str)] = &[
+    ("YouTube", "https://www.youtube.com/@gedaut"),
+    ("Discord", "https://discord.gedaut.org"),
+];
+
 #[derive(Clone, Copy, PartialEq)]
 pub enum Place {
     Menu,
